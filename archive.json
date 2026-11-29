@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T22:53:12.288267+00:00",
-  "shamsi_generated": "1405/09/08 22:53:12 تهران",
+  "generated_at": "2026-11-29T23:04:00.931275+00:00",
+  "shamsi_generated": "1405/09/08 23:04:00 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,7 +37,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839376+00:00"
+      "archived_at": "2026-11-29T23:00:53.917023+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -55,7 +55,7 @@
       "media_local_path": "media/IranintlTV_369300_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369300_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157001+00:00"
+      "archived_at": "2026-11-29T23:00:54.298802+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,25 +73,25 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498245+00:00"
+      "archived_at": "2026-11-29T23:00:54.720359+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123728,
-      "message_link": "https://t.me/Mellig/123728",
-      "text": "",
+      "message_id": 123729,
+      "message_link": "https://t.me/Mellig/123729",
+      "text": "مادر جاوید نام حسام قنبری گفت نه میبخشیم نه فراموش میکنیم\n\nحسام قنبری جاوید نامی که با پرچم شیر خورشید جان فدای میهن شد🇮🇷",
       "shamsi_date": "1405/09/09",
-      "tehran_time": "02:11:15",
-      "gregorian_utc": "2026-11-29T22:41:15+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 641206,
-      "media_size_human": "626.18 KB",
+      "tehran_time": "02:28:01",
+      "gregorian_utc": "2026-11-29T22:58:01+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3151450,
+      "media_size_human": "3.01 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123728_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123728_photo.jpg",
+      "media_local_path": "media/Mellig_123729_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123729_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.798756+00:00"
+      "archived_at": "2026-11-29T23:00:55.112498+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,7 +109,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839413+00:00"
+      "archived_at": "2026-11-29T23:00:53.917055+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,7 +127,7 @@
       "media_local_path": "media/IranintlTV_369299_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369299_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157107+00:00"
+      "archived_at": "2026-11-29T23:00:54.298893+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,25 +145,25 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498278+00:00"
+      "archived_at": "2026-11-29T23:00:54.720392+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123727,
-      "message_link": "https://t.me/Mellig/123727",
-      "text": "درود اقای میرقادری . گربه ماهم شمارو تماشا میکنه",
+      "message_id": 123728,
+      "message_link": "https://t.me/Mellig/123728",
+      "text": "",
       "shamsi_date": "1405/09/09",
       "tehran_time": "02:11:15",
       "gregorian_utc": "2026-11-29T22:41:15+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2454504,
-      "media_size_human": "2.34 MB",
+      "media_type": "photo",
+      "media_size_bytes": 641206,
+      "media_size_human": "626.18 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123727_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123727_video.mp4",
+      "media_local_path": "media/Mellig_123728_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123728_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.798804+00:00"
+      "archived_at": "2026-11-29T23:00:55.112534+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,7 +181,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839434+00:00"
+      "archived_at": "2026-11-29T23:00:53.917073+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,7 +199,7 @@
       "media_local_path": "media/IranintlTV_369298_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369298_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157156+00:00"
+      "archived_at": "2026-11-29T23:00:54.298936+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,25 +217,25 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498319+00:00"
+      "archived_at": "2026-11-29T23:00:54.720429+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123726,
-      "message_link": "https://t.me/Mellig/123726",
-      "text": "**نخست‌وزیر ایتالیا، جورجیا ملونی، به احزاب راست‌گرای اسپانیا به خاطر پیروزی‌شان در انتخابات تبریک گفت**",
+      "message_id": 123727,
+      "message_link": "https://t.me/Mellig/123727",
+      "text": "درود اقای میرقادری . گربه ماهم شمارو تماشا میکنه",
       "shamsi_date": "1405/09/09",
-      "tehran_time": "02:01:28",
-      "gregorian_utc": "2026-11-29T22:31:28+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.798846+00:00"
+      "tehran_time": "02:11:15",
+      "gregorian_utc": "2026-11-29T22:41:15+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2454504,
+      "media_size_human": "2.34 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123727_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123727_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-11-29T23:00:55.112553+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,7 +253,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839455+00:00"
+      "archived_at": "2026-11-29T23:00:53.917093+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,7 +271,7 @@
       "media_local_path": "media/IranintlTV_369297_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369297_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157208+00:00"
+      "archived_at": "2026-11-29T23:00:54.298979+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,25 +289,25 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498356+00:00"
+      "archived_at": "2026-11-29T23:00:54.720463+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123725,
-      "message_link": "https://t.me/Mellig/123725",
-      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
-      "shamsi_date": "1405/09/08",
-      "tehran_time": "22:33:44",
-      "gregorian_utc": "2026-11-29T19:03:44+00:00",
-      "media_type": "webpage",
+      "message_id": 123726,
+      "message_link": "https://t.me/Mellig/123726",
+      "text": "**نخست‌وزیر ایتالیا، جورجیا ملونی، به احزاب راست‌گرای اسپانیا به خاطر پیروزی‌شان در انتخابات تبریک گفت**",
+      "shamsi_date": "1405/09/09",
+      "tehran_time": "02:01:28",
+      "gregorian_utc": "2026-11-29T22:31:28+00:00",
+      "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
       "media_downloaded": false,
       "media_local_path": null,
       "media_link": null,
-      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-11-29T22:50:34.798890+00:00"
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-11-29T23:00:55.112581+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,7 +325,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839474+00:00"
+      "archived_at": "2026-11-29T23:00:53.917111+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,7 +343,7 @@
       "media_local_path": "media/IranintlTV_369296_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369296_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157256+00:00"
+      "archived_at": "2026-11-29T23:00:54.299020+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,25 +361,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.498392+00:00"
+      "archived_at": "2026-11-29T23:00:54.720495+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123724,
-      "message_link": "https://t.me/Mellig/123724",
-      "text": "دیوارنویسی\n«این آخرین نبرده، پهلوی برمیگرده»\n\nبندرعباس، یکشنبه ۸ آذر",
+      "message_id": 123725,
+      "message_link": "https://t.me/Mellig/123725",
+      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "21:44:02",
-      "gregorian_utc": "2026-11-29T18:14:02+00:00",
-      "media_type": "video",
-      "media_size_bytes": 794574,
-      "media_size_human": "775.95 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123724_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123724_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.798912+00:00"
+      "tehran_time": "22:33:44",
+      "gregorian_utc": "2026-11-29T19:03:44+00:00",
+      "media_type": "webpage",
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
+      "archived_at": "2026-11-29T23:00:55.112614+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,7 +397,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839493+00:00"
+      "archived_at": "2026-11-29T23:00:53.917129+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_369295_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369295_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157322+00:00"
+      "archived_at": "2026-11-29T23:00:54.299075+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,25 +433,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-11-29T22:50:34.498439+00:00"
+      "archived_at": "2026-11-29T23:00:54.720534+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123723,
-      "message_link": "https://t.me/Mellig/123723",
-      "text": "",
+      "message_id": 123724,
+      "message_link": "https://t.me/Mellig/123724",
+      "text": "دیوارنویسی\n«این آخرین نبرده، پهلوی برمیگرده»\n\nبندرعباس، یکشنبه ۸ آذر",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "21:35:05",
-      "gregorian_utc": "2026-11-29T18:05:05+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 168842,
-      "media_size_human": "164.88 KB",
+      "tehran_time": "21:44:02",
+      "gregorian_utc": "2026-11-29T18:14:02+00:00",
+      "media_type": "video",
+      "media_size_bytes": 794574,
+      "media_size_human": "775.95 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123723_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123723_photo.jpg",
+      "media_local_path": "media/Mellig_123724_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123724_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.798936+00:00"
+      "archived_at": "2026-11-29T23:00:55.112631+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,7 +469,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839509+00:00"
+      "archived_at": "2026-11-29T23:00:53.917144+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_369294_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369294_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157367+00:00"
+      "archived_at": "2026-11-29T23:00:54.299110+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,25 +505,25 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498484+00:00"
+      "archived_at": "2026-11-29T23:00:54.720573+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123722,
-      "message_link": "https://t.me/Mellig/123722",
-      "text": "`بگذرد این روزگار تلخ تر از زهر`\n`بار دگر روزگار چون شکر آید!`\n\n`از آب و برق مجانی، تا فلاکت اقتصادی`\n\n`Mellig.net`",
+      "message_id": 123723,
+      "message_link": "https://t.me/Mellig/123723",
+      "text": "",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "21:15:44",
-      "gregorian_utc": "2026-11-29T17:45:44+00:00",
-      "media_type": "video",
-      "media_size_bytes": 8524585,
-      "media_size_human": "8.13 MB",
+      "tehran_time": "21:35:05",
+      "gregorian_utc": "2026-11-29T18:05:05+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 168842,
+      "media_size_human": "164.88 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123722_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123722_video.mp4",
+      "media_local_path": "media/Mellig_123723_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123723_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.798977+00:00"
+      "archived_at": "2026-11-29T23:00:55.112660+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839542+00:00"
+      "archived_at": "2026-11-29T23:00:53.917176+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_369293_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369293_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157398+00:00"
+      "archived_at": "2026-11-29T23:00:54.299135+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,25 +577,25 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498574+00:00"
+      "archived_at": "2026-11-29T23:00:54.720663+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123721,
-      "message_link": "https://t.me/Mellig/123721",
-      "text": "جمهوری اسلامی همچون داعش فقط با ایجاد رعب و وحشت و کشتار بی رحمانه در حال ادامه زندگی ننگین خود است\n\nجمهوری جنایتکار اسلامی سقوط اقتصادی را با جنایت میخواهد پنهان کند\n\nMellig.net",
+      "message_id": 123722,
+      "message_link": "https://t.me/Mellig/123722",
+      "text": "`بگذرد این روزگار تلخ تر از زهر`\n`بار دگر روزگار چون شکر آید!`\n\n`از آب و برق مجانی، تا فلاکت اقتصادی`\n\n`Mellig.net`",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "20:35:43",
-      "gregorian_utc": "2026-11-29T17:05:43+00:00",
+      "tehran_time": "21:15:44",
+      "gregorian_utc": "2026-11-29T17:45:44+00:00",
       "media_type": "video",
-      "media_size_bytes": 3644204,
-      "media_size_human": "3.48 MB",
+      "media_size_bytes": 8524585,
+      "media_size_human": "8.13 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123721_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123721_video.mp4",
+      "media_local_path": "media/Mellig_123722_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123722_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.799013+00:00"
+      "archived_at": "2026-11-29T23:00:55.112696+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839559+00:00"
+      "archived_at": "2026-11-29T23:00:53.917201+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_369292_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369292_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157418+00:00"
+      "archived_at": "2026-11-29T23:00:54.299153+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,25 +649,25 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498607+00:00"
+      "archived_at": "2026-11-29T23:00:54.720691+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123720,
-      "message_link": "https://t.me/Mellig/123720",
-      "text": "🔴 #خبر_فوری\nلحظاتی پیش عراقچی:\nپروژه ای از سوی آمریکا علیه ایران در حال اجرا است.",
+      "message_id": 123721,
+      "message_link": "https://t.me/Mellig/123721",
+      "text": "جمهوری اسلامی همچون داعش فقط با ایجاد رعب و وحشت و کشتار بی رحمانه در حال ادامه زندگی ننگین خود است\n\nجمهوری جنایتکار اسلامی سقوط اقتصادی را با جنایت میخواهد پنهان کند\n\nMellig.net",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "19:46:22",
-      "gregorian_utc": "2026-11-29T16:16:22+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.800186+00:00"
+      "tehran_time": "20:35:43",
+      "gregorian_utc": "2026-11-29T17:05:43+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3644204,
+      "media_size_human": "3.48 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123721_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123721_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-11-29T23:00:55.112728+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839575+00:00"
+      "archived_at": "2026-11-29T23:00:53.917215+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_369291_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369291_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157509+00:00"
+      "archived_at": "2026-11-29T23:00:54.299228+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,25 +721,25 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498668+00:00"
+      "archived_at": "2026-11-29T23:00:54.720744+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123719,
-      "message_link": "https://t.me/Mellig/123719",
-      "text": "قالیباف (پس از حذف ارز ترجیحی ۲۸۵۰۰ تومانی در دی‌ماه ۱۴۰۴): من و پزشکیان این اراده را داریم که برای محدود کردن دامنه تغییرات نرخ دلار تلاش کنیم. \nما سر این موضوع می ایستیم تا دامنه تغییرات نرخ دلار به ۲ تا ۴ درصد در فاصله زمانی مشخص محدود شود\n\nMellig.net",
+      "message_id": 123720,
+      "message_link": "https://t.me/Mellig/123720",
+      "text": "🔴 #خبر_فوری\nلحظاتی پیش عراقچی:\nپروژه ای از سوی آمریکا علیه ایران در حال اجرا است.",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "18:50:01",
-      "gregorian_utc": "2026-11-29T15:20:01+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4067704,
-      "media_size_human": "3.88 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123719_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123719_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.800272+00:00"
+      "tehran_time": "19:46:22",
+      "gregorian_utc": "2026-11-29T16:16:22+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-11-29T23:00:55.113871+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,7 +757,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839589+00:00"
+      "archived_at": "2026-11-29T23:00:53.917228+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_369290_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369290_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157555+00:00"
+      "archived_at": "2026-11-29T23:00:54.299266+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,25 +793,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.498684+00:00"
+      "archived_at": "2026-11-29T23:00:54.720757+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123718,
-      "message_link": "https://t.me/Mellig/123718",
-      "text": "🚨 **دلار در ایران رکورد تاریخی زد؛ عبور از مرز ۳۰۴ هزار تومان!**\n\nیکشنبه ۸ آذر ۱۴۰۵، قیمت دلار آمریکا در بازار آزاد با ثبت رکوردی تازه به **۳۰۴ هزار و ۵۰۰ تومان** رسید.\n\nاین اتفاق در حالی رخ داد که حدود سه ماه پیش، اسکات بسنت، وزیر خزانه‌داری آمریکا، هنگام عبور دلار از مرز ۲۰۰ هزار تومان نوشته بود: «دلار ۳۰۰ هزار تومانی در راه است.»\n\nهم‌زمان با اوج‌گیری قیمت ارز، بانک مرکزی دسترسی بانکی ۶ صرافی رمزارزی دیگر را محدود کرد و شمار صرافی‌های مشمول این محدودیت‌ها به ۹ رسید.\nهمچنین برخی صرافی‌های رمزارزی از جمله نوبیتکس، معاملات تتر به تومان را متوقف کردند.\n\nMellig.net",
+      "message_id": 123719,
+      "message_link": "https://t.me/Mellig/123719",
+      "text": "قالیباف (پس از حذف ارز ترجیحی ۲۸۵۰۰ تومانی در دی‌ماه ۱۴۰۴): من و پزشکیان این اراده را داریم که برای محدود کردن دامنه تغییرات نرخ دلار تلاش کنیم. \nما سر این موضوع می ایستیم تا دامنه تغییرات نرخ دلار به ۲ تا ۴ درصد در فاصله زمانی مشخص محدود شود\n\nMellig.net",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "17:51:07",
-      "gregorian_utc": "2026-11-29T14:21:07+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.800360+00:00"
+      "tehran_time": "18:50:01",
+      "gregorian_utc": "2026-11-29T15:20:01+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4067704,
+      "media_size_human": "3.88 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123719_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123719_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-11-29T23:00:55.113916+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,7 +829,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839602+00:00"
+      "archived_at": "2026-11-29T23:00:53.917241+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_369289_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369289_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157577+00:00"
+      "archived_at": "2026-11-29T23:00:54.299283+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,25 +865,25 @@
       "media_local_path": "media/satlastnews_76839_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76839_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498740+00:00"
+      "archived_at": "2026-11-29T23:00:54.720801+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123717,
-      "message_link": "https://t.me/Mellig/123717",
-      "text": "کنترل و تثبیت دلار به دست همتی، از وقتی دلار ١٣ هزار تومن بود!\n\nMellig.net",
+      "message_id": 123718,
+      "message_link": "https://t.me/Mellig/123718",
+      "text": "🚨 **دلار در ایران رکورد تاریخی زد؛ عبور از مرز ۳۰۴ هزار تومان!**\n\nیکشنبه ۸ آذر ۱۴۰۵، قیمت دلار آمریکا در بازار آزاد با ثبت رکوردی تازه به **۳۰۴ هزار و ۵۰۰ تومان** رسید.\n\nاین اتفاق در حالی رخ داد که حدود سه ماه پیش، اسکات بسنت، وزیر خزانه‌داری آمریکا، هنگام عبور دلار از مرز ۲۰۰ هزار تومان نوشته بود: «دلار ۳۰۰ هزار تومانی در راه است.»\n\nهم‌زمان با اوج‌گیری قیمت ارز، بانک مرکزی دسترسی بانکی ۶ صرافی رمزارزی دیگر را محدود کرد و شمار صرافی‌های مشمول این محدودیت‌ها به ۹ رسید.\nهمچنین برخی صرافی‌های رمزارزی از جمله نوبیتکس، معاملات تتر به تومان را متوقف کردند.\n\nMellig.net",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "17:42:04",
-      "gregorian_utc": "2026-11-29T14:12:04+00:00",
-      "media_type": "video",
-      "media_size_bytes": 475501,
-      "media_size_human": "464.36 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123717_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123717_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.800392+00:00"
+      "tehran_time": "17:51:07",
+      "gregorian_utc": "2026-11-29T14:21:07+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-11-29T23:00:55.113975+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,7 +901,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839615+00:00"
+      "archived_at": "2026-11-29T23:00:53.917253+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_369288_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369288_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157624+00:00"
+      "archived_at": "2026-11-29T23:00:54.299318+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,25 +937,25 @@
       "media_local_path": "media/satlastnews_76838_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76838_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498782+00:00"
+      "archived_at": "2026-11-29T23:00:54.720825+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123716,
-      "message_link": "https://t.me/Mellig/123716",
-      "text": "متاسفانه با بستن تنگه هرمز نشد که ما در امریکا زمستان سختی داشته باشیم و بنزین به پایین ترین قیمتش در دو سال گذشته رسیده\n\nMellig.net",
+      "message_id": 123717,
+      "message_link": "https://t.me/Mellig/123717",
+      "text": "کنترل و تثبیت دلار به دست همتی، از وقتی دلار ١٣ هزار تومن بود!\n\nMellig.net",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "17:32:30",
-      "gregorian_utc": "2026-11-29T14:02:30+00:00",
+      "tehran_time": "17:42:04",
+      "gregorian_utc": "2026-11-29T14:12:04+00:00",
       "media_type": "video",
-      "media_size_bytes": 4050701,
-      "media_size_human": "3.86 MB",
+      "media_size_bytes": 475501,
+      "media_size_human": "464.36 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123716_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123716_video.mp4",
+      "media_local_path": "media/Mellig_123717_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123717_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.800423+00:00"
+      "archived_at": "2026-11-29T23:00:55.113999+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,7 +973,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839628+00:00"
+      "archived_at": "2026-11-29T23:00:53.917267+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_369287_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369287_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157664+00:00"
+      "archived_at": "2026-11-29T23:00:54.299350+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,25 +1009,25 @@
       "media_local_path": "media/satlastnews_76837_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76837_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498816+00:00"
+      "archived_at": "2026-11-29T23:00:54.720853+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123715,
-      "message_link": "https://t.me/Mellig/123715",
-      "text": "درود بر شما اقای میر قادری\nرحیم زارع نماینده ی اباده اخیرا دستور داده که فرماندار اباده و اقلید با هم عوض شوند فرماندار اباده بشه فرماندار اقلید و فرماندار اقلید بشه فرماندار اباده این موضوع در شهرستان اقلید اعتراضات گسترده ای به راه انداخته \nرحیم زارع بیشتر از سه دوره است که نماینده ی اباده است  سود خاک نسوز اباده را با همدستی شهردار بالا کشید به  همه ی اقوام و خویشان خودش در اباده پست و سمت داده خواهرش مدیر مدرسه ی راهنمایی شهدا است دوره ی سوم به خاطر دزدی در خاک نسوز رد صلاحیت شد که با رشوه و خایه مالی رد صلاحیت را لغو کرد و دوباره نماینده شد در سفرهای خارج از کشور همراه دیپلماتها و هیات ایرانی میرود  الان برای فرمانداری یه شهرستان دیگه هم تعیین تکلیف می کند اقای میر قادری به خاطر شهر خودت اقلید هم که شده  ابروی این خایه مال را ببر",
+      "message_id": 123716,
+      "message_link": "https://t.me/Mellig/123716",
+      "text": "متاسفانه با بستن تنگه هرمز نشد که ما در امریکا زمستان سختی داشته باشیم و بنزین به پایین ترین قیمتش در دو سال گذشته رسیده\n\nMellig.net",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "17:30:16",
-      "gregorian_utc": "2026-11-29T14:00:16+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.800438+00:00"
+      "tehran_time": "17:32:30",
+      "gregorian_utc": "2026-11-29T14:02:30+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4050701,
+      "media_size_human": "3.86 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123716_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123716_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-11-29T23:00:55.114026+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,7 +1045,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:33.839641+00:00"
+      "archived_at": "2026-11-29T23:00:53.917279+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_369286_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369286_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.157713+00:00"
+      "archived_at": "2026-11-29T23:00:54.299389+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,17 +1081,17 @@
       "media_local_path": "media/satlastnews_76836_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76836_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-11-29T22:50:34.498838+00:00"
+      "archived_at": "2026-11-29T23:00:54.720869+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123714,
-      "message_link": "https://t.me/Mellig/123714",
-      "text": "درود اقا مهدی عزیز .\nمن از دیروز صبح که جمعه بوده تا امروز که یکشنبه است با گله گوسفندا بودم هیچ درامدی نداشتم جز مصرف ولی گوسفندام گرون شدن از دلار 288تا 304 تو این دوروز گرونتر شدن ولی جیبم خالی تر چون علوفه گرون دارو گرون و هزاران خرج دیگه مربوط به دام داری گوسفندم یک ملیون گرونتر شد داروهاش بیست برابر ما کشاورزان و دامداران میلونر های جیب خالی هستیم اگه قبلا با فروش یه گوسفند میتونستم دارو تهیه کنم الان کلشون رو بفرشوم نمیتونم دارو تهیه کنم برا خود گوسفندها مملکت خیلی عالیه گل بلبل از عقب داریم یواش یواش میریم جلو .قلعه ها رو هم یکی یکی گوهی میکنن این حروم زاده ها .اخه کجای دنیا تو دوروز ادم از عرش میاد به فرش",
+      "message_id": 123715,
+      "message_link": "https://t.me/Mellig/123715",
+      "text": "درود بر شما اقای میر قادری\nرحیم زارع نماینده ی اباده اخیرا دستور داده که فرماندار اباده و اقلید با هم عوض شوند فرماندار اباده بشه فرماندار اقلید و فرماندار اقلید بشه فرماندار اباده این موضوع در شهرستان اقلید اعتراضات گسترده ای به راه انداخته \nرحیم زارع بیشتر از سه دوره است که نماینده ی اباده است  سود خاک نسوز اباده را با همدستی شهردار بالا کشید به  همه ی اقوام و خویشان خودش در اباده پست و سمت داده خواهرش مدیر مدرسه ی راهنمایی شهدا است دوره ی سوم به خاطر دزدی در خاک نسوز رد صلاحیت شد که با رشوه و خایه مالی رد صلاحیت را لغو کرد و دوباره نماینده شد در سفرهای خارج از کشور همراه دیپلماتها و هیات ایرانی میرود  الان برای فرمانداری یه شهرستان دیگه هم تعیین تکلیف می کند اقای میر قادری به خاطر شهر خودت اقلید هم که شده  ابروی این خایه مال را ببر",
       "shamsi_date": "1405/09/08",
-      "tehran_time": "17:10:05",
-      "gregorian_utc": "2026-11-29T13:40:05+00:00",
+      "tehran_time": "17:30:16",
+      "gregorian_utc": "2026-11-29T14:00:16+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-11-29T22:50:34.800453+00:00"
+      "archived_at": "2026-11-29T23:00:55.114039+00:00"
     }
   ]
 }
