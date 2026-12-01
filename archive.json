@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T12:03:52.534239+00:00",
-  "shamsi_generated": "1405/09/10 12:03:52 تهران",
+  "generated_at": "2026-12-01T12:14:37.118162+00:00",
+  "shamsi_generated": "1405/09/10 12:14:37 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889550+00:00"
+      "archived_at": "2026-12-01T12:10:41.623633+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369505,
-      "message_link": "https://t.me/IranintlTV/369505",
-      "text": "مروری بر روزنامه‌های ایران سه‌شنبه ۱۰ آذر، با مجتبی هاشمی، روزنامه‌نگار\n@iranintltv",
+      "message_id": 369506,
+      "message_link": "https://t.me/IranintlTV/369506",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال، بی‌تابی مادر مهران سماک را در مراسم چهارمین سالروز کشته شدن پسرش نشان می‌دهد.\nمهران سماک، ۲۷ ساله، هشتم آذر ۱۴۰۱ در جریان خیزش «زن، زندگی، آزادی» و پس از شادی برای باخت تیم فوتبال ایران مقابل آمریکا در جام جهانی ۲۰۲۲ در بندر انزلی کشته شد.",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "15:00:55",
-      "gregorian_utc": "2026-12-01T11:30:55+00:00",
+      "tehran_time": "15:34:13",
+      "gregorian_utc": "2026-12-01T12:04:13+00:00",
       "media_type": "video",
-      "media_size_bytes": 3948844,
-      "media_size_human": "3.77 MB",
+      "media_size_bytes": 10023489,
+      "media_size_human": "9.56 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369505_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369505_video.mp4",
+      "media_local_path": "media/IranintlTV_369506_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369506_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.190107+00:00"
+      "archived_at": "2026-12-01T12:10:41.993853+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.511087+00:00"
+      "archived_at": "2026-12-01T12:10:42.457115+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826492+00:00"
+      "archived_at": "2026-12-01T12:10:42.815727+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": "media/zedTV_16380_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16380_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889616+00:00"
+      "archived_at": "2026-12-01T12:10:41.623726+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369504,
-      "message_link": "https://t.me/IranintlTV/369504",
-      "text": "رسانه‌ها گزارش دادند که لبنان قصد دارد بسام الحسن، سرلشکر سابق ارتش سوریه و مشاور امنیتی و نظامی بشار اسد، را به سوریه تحویل دهد.\n\nجزییات بیشتر در گفت‌وگو با عبدالرحمن داوود، روزنامه‌نگار\n@iranintltv",
+      "message_id": 369505,
+      "message_link": "https://t.me/IranintlTV/369505",
+      "text": "مروری بر روزنامه‌های ایران سه‌شنبه ۱۰ آذر، با مجتبی هاشمی، روزنامه‌نگار\n@iranintltv",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:59:54",
-      "gregorian_utc": "2026-12-01T11:29:54+00:00",
+      "tehran_time": "15:00:55",
+      "gregorian_utc": "2026-12-01T11:30:55+00:00",
       "media_type": "video",
-      "media_size_bytes": 3254997,
-      "media_size_human": "3.10 MB",
+      "media_size_bytes": 3948844,
+      "media_size_human": "3.77 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369504_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369504_video.mp4",
+      "media_local_path": "media/IranintlTV_369505_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369505_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.190162+00:00"
+      "archived_at": "2026-12-01T12:10:41.993946+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511216+00:00"
+      "archived_at": "2026-12-01T12:10:42.457300+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": "media/Mellig_123753_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123753_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.826556+00:00"
+      "archived_at": "2026-12-01T12:10:42.815848+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": "media/zedTV_16379_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16379_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889643+00:00"
+      "archived_at": "2026-12-01T12:10:41.623782+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369503,
-      "message_link": "https://t.me/IranintlTV/369503",
-      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد چهارمین سالروز کشته شدن مهران سماک با حضور خانواده و گروهی از مردم بر سر مزارش برگزار شد.\nمهران سماک، ۲۷ ساله، هشتم آذر ۱۴۰۱ در جریان خیزش «زن، زندگی، آزادی» و پس از شادی برای باخت تیم فوتبال ایران مقابل آمریکا در جام جهانی ۲۰۲۲ در بندر انزلی کشته شد.",
+      "message_id": 369504,
+      "message_link": "https://t.me/IranintlTV/369504",
+      "text": "رسانه‌ها گزارش دادند که لبنان قصد دارد بسام الحسن، سرلشکر سابق ارتش سوریه و مشاور امنیتی و نظامی بشار اسد، را به سوریه تحویل دهد.\n\nجزییات بیشتر در گفت‌وگو با عبدالرحمن داوود، روزنامه‌نگار\n@iranintltv",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:55:53",
-      "gregorian_utc": "2026-12-01T11:25:53+00:00",
+      "tehran_time": "14:59:54",
+      "gregorian_utc": "2026-12-01T11:29:54+00:00",
       "media_type": "video",
-      "media_size_bytes": 7349213,
-      "media_size_human": "7.01 MB",
+      "media_size_bytes": 3254997,
+      "media_size_human": "3.10 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369503_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369503_video.mp4",
+      "media_local_path": "media/IranintlTV_369504_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369504_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.190183+00:00"
+      "archived_at": "2026-12-01T12:10:41.994026+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511241+00:00"
+      "archived_at": "2026-12-01T12:10:42.457353+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_123752_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123752_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.826585+00:00"
+      "archived_at": "2026-12-01T12:10:42.815902+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": "media/zedTV_16378_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16378_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889671+00:00"
+      "archived_at": "2026-12-01T12:10:41.623864+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369502,
-      "message_link": "https://t.me/IranintlTV/369502",
-      "text": "علی محمدی، معاون سیاسی نیروی دریایی سپاه پاسداران، سه‌شنبه ۱۰ آذر به خبرگزاری فارس گفت: «جمهوری اسلامی در برابر محاصره صرفا به دور زدن محدودیت‌ها و استفاده از ظرفیت‌های جایگزین اکتفا نخواهد کرد. از آنجا که ما محاصره را اقدامی نظامی می‌دانیم، طبیعتا پاسخ به آن نیز می‌تواند طیفی از اقدامات نظامی و غیرنظامی را در بر بگیرد.»\n\nمحمدی گفت که طرح‌ها و دستورالعمل‌های صریح، مشخص، متقن و کاملا عملیاتی برای مواجهه با این وضعیت روی میز قرار دارد.\n\nمعاون سیاسی نیروی دریایی سپاه ادامه داد: «بر اساس این طرح‌های عملیاتی، منافع نظامی و غیرنظامی آمریکا در کشورهای پیرامونی و مناطق مختلف جغرافیایی منطقه، از جمله دریای عرب و دریای عمان، در چارچوب پاسخ جمهوری اسلامی مورد توجه قرار خواهند گرفت.»\n\nمحمدی همچنین گفت: «جمهوری اسلامی برای مواجهه با محاصره آمریکا هم از ظرفیت‌های لازم برای خنثی‌سازی و دور زدن آن برخوردار است و هم طرح‌های عملیاتی مشخصی برای پاسخ به این اقدام در اختیار دارد، طرح‌هایی که با در نظر گرفتن ملاحظات مختلف و منافع ملی کشور، در آینده نزدیک عملیاتی خواهند شد.»\nhttps://iranintl.com/202612014494",
+      "message_id": 369503,
+      "message_link": "https://t.me/IranintlTV/369503",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد چهارمین سالروز کشته شدن مهران سماک با حضور خانواده و گروهی از مردم بر سر مزارش برگزار شد.\nمهران سماک، ۲۷ ساله، هشتم آذر ۱۴۰۱ در جریان خیزش «زن، زندگی، آزادی» و پس از شادی برای باخت تیم فوتبال ایران مقابل آمریکا در جام جهانی ۲۰۲۲ در بندر انزلی کشته شد.",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:42:51",
-      "gregorian_utc": "2026-12-01T11:12:51+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 186546,
-      "media_size_human": "182.17 KB",
+      "tehran_time": "14:55:53",
+      "gregorian_utc": "2026-12-01T11:25:53+00:00",
+      "media_type": "video",
+      "media_size_bytes": 7349213,
+      "media_size_human": "7.01 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369502_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369502_photo.jpg",
+      "media_local_path": "media/IranintlTV_369503_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369503_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.190277+00:00"
+      "archived_at": "2026-12-01T12:10:41.994074+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511277+00:00"
+      "archived_at": "2026-12-01T12:10:42.457428+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826599+00:00"
+      "archived_at": "2026-12-01T12:10:42.815932+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": "media/zedTV_16377_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16377_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889694+00:00"
+      "archived_at": "2026-12-01T12:10:41.623918+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369501,
-      "message_link": "https://t.me/IranintlTV/369501",
-      "text": "🎧نسخه صوتی اخبار نیم‌روزی | سه‌شنبه ۱۰ آذر\n@iranintlTV",
+      "message_id": 369502,
+      "message_link": "https://t.me/IranintlTV/369502",
+      "text": "علی محمدی، معاون سیاسی نیروی دریایی سپاه پاسداران، سه‌شنبه ۱۰ آذر به خبرگزاری فارس گفت: «جمهوری اسلامی در برابر محاصره صرفا به دور زدن محدودیت‌ها و استفاده از ظرفیت‌های جایگزین اکتفا نخواهد کرد. از آنجا که ما محاصره را اقدامی نظامی می‌دانیم، طبیعتا پاسخ به آن نیز می‌تواند طیفی از اقدامات نظامی و غیرنظامی را در بر بگیرد.»\n\nمحمدی گفت که طرح‌ها و دستورالعمل‌های صریح، مشخص، متقن و کاملا عملیاتی برای مواجهه با این وضعیت روی میز قرار دارد.\n\nمعاون سیاسی نیروی دریایی سپاه ادامه داد: «بر اساس این طرح‌های عملیاتی، منافع نظامی و غیرنظامی آمریکا در کشورهای پیرامونی و مناطق مختلف جغرافیایی منطقه، از جمله دریای عرب و دریای عمان، در چارچوب پاسخ جمهوری اسلامی مورد توجه قرار خواهند گرفت.»\n\nمحمدی همچنین گفت: «جمهوری اسلامی برای مواجهه با محاصره آمریکا هم از ظرفیت‌های لازم برای خنثی‌سازی و دور زدن آن برخوردار است و هم طرح‌های عملیاتی مشخصی برای پاسخ به این اقدام در اختیار دارد، طرح‌هایی که با در نظر گرفتن ملاحظات مختلف و منافع ملی کشور، در آینده نزدیک عملیاتی خواهند شد.»\nhttps://iranintl.com/202612014494",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:41:20",
-      "gregorian_utc": "2026-12-01T11:11:20+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 30045065,
-      "media_size_human": "28.65 MB",
+      "tehran_time": "14:42:51",
+      "gregorian_utc": "2026-12-01T11:12:51+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 186546,
+      "media_size_human": "182.17 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369501_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369501_audio.mp3",
+      "media_local_path": "media/IranintlTV_369502_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369502_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203436+00:00"
+      "archived_at": "2026-12-01T12:10:41.994252+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511309+00:00"
+      "archived_at": "2026-12-01T12:10:42.457495+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826634+00:00"
+      "archived_at": "2026-12-01T12:10:42.816005+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": "media/zedTV_16376_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16376_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889717+00:00"
+      "archived_at": "2026-12-01T12:10:41.623967+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369500,
-      "message_link": "https://t.me/IranintlTV/369500",
-      "text": "مسعود پزشکیان، رییس دولت جمهوری اسلامی، در سخنانی توهین‌آمیز، زنان مخالف حجاب اجباری را به حیوان تشبیه کرد. این بخش از سخنان پزشکیان در برخی کانال‌های تلگرامی رسانه‌های رسمی منتشر شد، اما از رسانه‌های دولتی حذف شده است.\n\nسبا حیدرخانی، عضو تحریریه ایران‌اینترنشنال، از واکنش شهروندان به این اظهارات پزشکیان می‌گوید.\n@iranintltv",
+      "message_id": 369501,
+      "message_link": "https://t.me/IranintlTV/369501",
+      "text": "🎧نسخه صوتی اخبار نیم‌روزی | سه‌شنبه ۱۰ آذر\n@iranintlTV",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:41:03",
-      "gregorian_utc": "2026-12-01T11:11:03+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2284381,
-      "media_size_human": "2.18 MB",
+      "tehran_time": "14:41:20",
+      "gregorian_utc": "2026-12-01T11:11:20+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 30045065,
+      "media_size_human": "28.65 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369500_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369500_video.mp4",
+      "media_local_path": "media/IranintlTV_369501_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369501_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203507+00:00"
+      "archived_at": "2026-12-01T12:10:42.006148+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.511355+00:00"
+      "archived_at": "2026-12-01T12:10:42.457560+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": "media/Mellig_123749_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123749_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.826671+00:00"
+      "archived_at": "2026-12-01T12:10:42.816090+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": "media/zedTV_16375_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16375_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:53.889736+00:00"
+      "archived_at": "2026-12-01T12:10:41.624009+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369499,
-      "message_link": "https://t.me/IranintlTV/369499",
-      "text": "🔻امیر قلعه‌نویی، سرمربی تیم ملی فوتبال ایران، با اشاره به شرایط خاص ایران و چالش‌های حاکم بر فوتبال، از بی‌توجهی تیم‌های بزرگ آسیایی به درخواست‌های بازی دوستانه خبر داد و گفت که فوتبال ایران به دلیل محدودیت‌ها، حق انتخاب چندانی در برنامه‌ریزی‌ها ندارد.\n\n🔹قلعه‌نویی در گفت‌وگویی با تلویزیون فدراسیون فوتبال، شرایط ایران را «نه جنگ و نه صلح» توصیف کرد و گفت مشکلات ساختاری در تمامی ارکان، از جمله فوتبال، سایه افکنده است.\n\n🔹او با اشاره به دشواری‌های مسیر آماده‌سازی تیم ملی گفت: «برای بازه زمانی دوم تا دهم فروردین با تیم‌های ژاپن، استرالیا و کره جنوبی نامه‌نگاری کرده‌ایم، اما هیچ پاسخی دریافت نکرده‌ایم و بعید است پاسخ مثبتی هم بگیریم.» قلعه‌نویی وضعیت تیم ملی را به فردی تشبیه کرد که به رستوران می‌رود، اما حق انتخاب غذا ندارد.\n\n🔹سرمربی تیم ملی همچنین به تورنمنت بصره اشاره کرد و گفت بازی در حضور هواداران پرشمار عراق و تقابل با فلسطین و کره شمالی، به روند تغییر نسل تیم کمک کرد، هرچند با شرایط ایده‌آل فاصله زیادی دارد.\n\n🔹 [جزئیات بیشتر](https://www.iranintl.com/202612011242) \n\n@iranintltvsport",
+      "message_id": 369500,
+      "message_link": "https://t.me/IranintlTV/369500",
+      "text": "مسعود پزشکیان، رییس دولت جمهوری اسلامی، در سخنانی توهین‌آمیز، زنان مخالف حجاب اجباری را به حیوان تشبیه کرد. این بخش از سخنان پزشکیان در برخی کانال‌های تلگرامی رسانه‌های رسمی منتشر شد، اما از رسانه‌های دولتی حذف شده است.\n\nسبا حیدرخانی، عضو تحریریه ایران‌اینترنشنال، از واکنش شهروندان به این اظهارات پزشکیان می‌گوید.\n@iranintltv",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:35:47",
-      "gregorian_utc": "2026-12-01T11:05:47+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 171306,
-      "media_size_human": "167.29 KB",
+      "tehran_time": "14:41:03",
+      "gregorian_utc": "2026-12-01T11:11:03+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2284381,
+      "media_size_human": "2.18 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369499_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369499_photo.jpg",
+      "media_local_path": "media/IranintlTV_369500_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369500_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203605+00:00"
+      "archived_at": "2026-12-01T12:10:42.006304+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-01T12:00:54.511395+00:00"
+      "archived_at": "2026-12-01T12:10:42.457638+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 141.82 MB)",
-      "archived_at": "2026-12-01T12:00:54.826705+00:00"
+      "archived_at": "2026-12-01T12:10:42.816157+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889765+00:00"
+      "archived_at": "2026-12-01T12:10:41.624055+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369498,
-      "message_link": "https://t.me/IranintlTV/369498",
-      "text": "مادر جاویدنام علی منوچهرآبادی با انتشار ویدیویی خطاب به قاتلان فرزندش گفت: «شما که وسط دو ابروی فرزند من را نشانه گرفتید و او را کشتید، بدانید که قرار است تاوان پس بدهید.» این معترض ۲۱ ساله، ۱۸ دی‌ ۱۴۰۴ در تهران کشته شد.",
+      "message_id": 369499,
+      "message_link": "https://t.me/IranintlTV/369499",
+      "text": "🔻امیر قلعه‌نویی، سرمربی تیم ملی فوتبال ایران، با اشاره به شرایط خاص ایران و چالش‌های حاکم بر فوتبال، از بی‌توجهی تیم‌های بزرگ آسیایی به درخواست‌های بازی دوستانه خبر داد و گفت که فوتبال ایران به دلیل محدودیت‌ها، حق انتخاب چندانی در برنامه‌ریزی‌ها ندارد.\n\n🔹قلعه‌نویی در گفت‌وگویی با تلویزیون فدراسیون فوتبال، شرایط ایران را «نه جنگ و نه صلح» توصیف کرد و گفت مشکلات ساختاری در تمامی ارکان، از جمله فوتبال، سایه افکنده است.\n\n🔹او با اشاره به دشواری‌های مسیر آماده‌سازی تیم ملی گفت: «برای بازه زمانی دوم تا دهم فروردین با تیم‌های ژاپن، استرالیا و کره جنوبی نامه‌نگاری کرده‌ایم، اما هیچ پاسخی دریافت نکرده‌ایم و بعید است پاسخ مثبتی هم بگیریم.» قلعه‌نویی وضعیت تیم ملی را به فردی تشبیه کرد که به رستوران می‌رود، اما حق انتخاب غذا ندارد.\n\n🔹سرمربی تیم ملی همچنین به تورنمنت بصره اشاره کرد و گفت بازی در حضور هواداران پرشمار عراق و تقابل با فلسطین و کره شمالی، به روند تغییر نسل تیم کمک کرد، هرچند با شرایط ایده‌آل فاصله زیادی دارد.\n\n🔹 [جزئیات بیشتر](https://www.iranintl.com/202612011242) \n\n@iranintltvsport",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "14:33:11",
-      "gregorian_utc": "2026-12-01T11:03:11+00:00",
-      "media_type": "video",
-      "media_size_bytes": 28447886,
-      "media_size_human": "27.13 MB",
+      "tehran_time": "14:35:47",
+      "gregorian_utc": "2026-12-01T11:05:47+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 171306,
+      "media_size_human": "167.29 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369498_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369498_video.mp4",
+      "media_local_path": "media/IranintlTV_369499_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369499_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203625+00:00"
+      "archived_at": "2026-12-01T12:10:42.006522+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511438+00:00"
+      "archived_at": "2026-12-01T12:10:42.457721+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-01T12:00:54.826732+00:00"
+      "archived_at": "2026-12-01T12:10:42.816215+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889780+00:00"
+      "archived_at": "2026-12-01T12:10:41.624089+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369497,
-      "message_link": "https://t.me/IranintlTV/369497",
-      "text": "هم‌زمان با افزایش شیوع آنفلوانزا در ایران، مدارس دست‌کم ۱۰ استان تعطیل یا غیرحضوری شدند. وزارت بهداشت نیز از عبور ۲۸ استان از آستانه هشدار بالای این بیماری و مثبت شدن ۳۳ درصد آزمایش نمونه‌های مشکوک خبر داده است.\n\nآلان فتوحی، استاد داروشناسی بالینی، درباره عوامل گسترش آنفلوانزا در ایران، راه‌های پیشگیری و درمان این بیماری و عواملی که به تشدید و شیوع گسترده‌تر آن منجر می‌شوند، توضیح می‌دهد.\n@iranintltv",
+      "message_id": 369498,
+      "message_link": "https://t.me/IranintlTV/369498",
+      "text": "مادر جاویدنام علی منوچهرآبادی با انتشار ویدیویی خطاب به قاتلان فرزندش گفت: «شما که وسط دو ابروی فرزند من را نشانه گرفتید و او را کشتید، بدانید که قرار است تاوان پس بدهید.» این معترض ۲۱ ساله، ۱۸ دی‌ ۱۴۰۴ در تهران کشته شد.",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:47:16",
-      "gregorian_utc": "2026-12-01T10:17:16+00:00",
+      "tehran_time": "14:33:11",
+      "gregorian_utc": "2026-12-01T11:03:11+00:00",
       "media_type": "video",
-      "media_size_bytes": 3132861,
-      "media_size_human": "2.99 MB",
+      "media_size_bytes": 28447886,
+      "media_size_human": "27.13 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369497_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369497_video.mp4",
+      "media_local_path": "media/IranintlTV_369498_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369498_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203663+00:00"
+      "archived_at": "2026-12-01T12:10:42.006573+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511527+00:00"
+      "archived_at": "2026-12-01T12:10:42.457909+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826745+00:00"
+      "archived_at": "2026-12-01T12:10:42.816245+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889794+00:00"
+      "archived_at": "2026-12-01T12:10:41.624119+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369496,
-      "message_link": "https://t.me/IranintlTV/369496",
-      "text": "مادران دادخواه، هم‌زمان با روز مادر، با انتشار پیام‌ها و ویدیوهایی بر ادامه دادخواهی و پاسخ‌گو کردن عاملان کشته شدن فرزندانشان تاکید کردند.\n\nسحر حسینی خطاب به قاتلان فرزندش گفت «تاوان پس می‌دهید» و دیگر مادران نیز از دلتنگی و جای خالی فرزندانشان گفتند.\n\nجزییات بیشتر با فرنوش فرجی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 369497,
+      "message_link": "https://t.me/IranintlTV/369497",
+      "text": "هم‌زمان با افزایش شیوع آنفلوانزا در ایران، مدارس دست‌کم ۱۰ استان تعطیل یا غیرحضوری شدند. وزارت بهداشت نیز از عبور ۲۸ استان از آستانه هشدار بالای این بیماری و مثبت شدن ۳۳ درصد آزمایش نمونه‌های مشکوک خبر داده است.\n\nآلان فتوحی، استاد داروشناسی بالینی، درباره عوامل گسترش آنفلوانزا در ایران، راه‌های پیشگیری و درمان این بیماری و عواملی که به تشدید و شیوع گسترده‌تر آن منجر می‌شوند، توضیح می‌دهد.\n@iranintltv",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:43:51",
-      "gregorian_utc": "2026-12-01T10:13:51+00:00",
+      "tehran_time": "13:47:16",
+      "gregorian_utc": "2026-12-01T10:17:16+00:00",
       "media_type": "video",
-      "media_size_bytes": 2108869,
-      "media_size_human": "2.01 MB",
+      "media_size_bytes": 3132861,
+      "media_size_human": "2.99 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369496_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369496_video.mp4",
+      "media_local_path": "media/IranintlTV_369497_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369497_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203697+00:00"
+      "archived_at": "2026-12-01T12:10:42.006670+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511557+00:00"
+      "archived_at": "2026-12-01T12:10:42.457976+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826772+00:00"
+      "archived_at": "2026-12-01T12:10:42.816305+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889808+00:00"
+      "archived_at": "2026-12-01T12:10:41.624146+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369495,
-      "message_link": "https://t.me/IranintlTV/369495",
-      "text": "🔻محمد برزگر، بازیکن پیشین فوتبال که طی ماه‌های اخیر حضور مستمر و فعالی در تجمعات حکومتی داشته است، به‌عنوان رییس هیئت فوتبال بسیج «سپاه سیدالشهدا استان تهران» منصوب شد.\n\n🔹برزگر حضور خود در این تجمعات را در پاسخ به درخواست مجتبی خامنه‌ای عنوان کرده است. او که در این گردهمایی‌ها علاوه بر حمل پرچم جمهوری اسلامی، با در دست گرفتن اسلحه نیز ظاهر شده، بارها در اظهارات خود، خویش را «جان‌فدای مجتبی خامنه‌ای» خوانده است.\n\n@iranintltvsport",
+      "message_id": 369496,
+      "message_link": "https://t.me/IranintlTV/369496",
+      "text": "مادران دادخواه، هم‌زمان با روز مادر، با انتشار پیام‌ها و ویدیوهایی بر ادامه دادخواهی و پاسخ‌گو کردن عاملان کشته شدن فرزندانشان تاکید کردند.\n\nسحر حسینی خطاب به قاتلان فرزندش گفت «تاوان پس می‌دهید» و دیگر مادران نیز از دلتنگی و جای خالی فرزندانشان گفتند.\n\nجزییات بیشتر با فرنوش فرجی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:35:41",
-      "gregorian_utc": "2026-12-01T10:05:41+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 197537,
-      "media_size_human": "192.91 KB",
+      "tehran_time": "13:43:51",
+      "gregorian_utc": "2026-12-01T10:13:51+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2108869,
+      "media_size_human": "2.01 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369495_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369495_photo.jpg",
+      "media_local_path": "media/IranintlTV_369496_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369496_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203741+00:00"
+      "archived_at": "2026-12-01T12:10:42.006755+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511611+00:00"
+      "archived_at": "2026-12-01T12:10:42.458088+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-01T12:00:54.826795+00:00"
+      "archived_at": "2026-12-01T12:10:42.816359+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889821+00:00"
+      "archived_at": "2026-12-01T12:10:41.624171+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369494,
-      "message_link": "https://t.me/IranintlTV/369494",
-      "text": "ویدیوی رسیده، بی‌تابی مادر جاویدنام محمدعرفان فرجی را بر مزار پسرش نشان می‌دهد. این معترض ۱۸ ساله، شامگاه ۱۸ دی‌ ۱۴۰۴ در نازی‌آباد تهران کشته شد.",
+      "message_id": 369495,
+      "message_link": "https://t.me/IranintlTV/369495",
+      "text": "🔻محمد برزگر، بازیکن پیشین فوتبال که طی ماه‌های اخیر حضور مستمر و فعالی در تجمعات حکومتی داشته است، به‌عنوان رییس هیئت فوتبال بسیج «سپاه سیدالشهدا استان تهران» منصوب شد.\n\n🔹برزگر حضور خود در این تجمعات را در پاسخ به درخواست مجتبی خامنه‌ای عنوان کرده است. او که در این گردهمایی‌ها علاوه بر حمل پرچم جمهوری اسلامی، با در دست گرفتن اسلحه نیز ظاهر شده، بارها در اظهارات خود، خویش را «جان‌فدای مجتبی خامنه‌ای» خوانده است.\n\n@iranintltvsport",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:30:03",
-      "gregorian_utc": "2026-12-01T10:00:03+00:00",
-      "media_type": "video",
-      "media_size_bytes": 10735657,
-      "media_size_human": "10.24 MB",
+      "tehran_time": "13:35:41",
+      "gregorian_utc": "2026-12-01T10:05:41+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 197537,
+      "media_size_human": "192.91 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369494_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369494_video.mp4",
+      "media_local_path": "media/IranintlTV_369495_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369495_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203757+00:00"
+      "archived_at": "2026-12-01T12:10:42.006898+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.511624+00:00"
+      "archived_at": "2026-12-01T12:10:42.458121+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826817+00:00"
+      "archived_at": "2026-12-01T12:10:42.816415+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889832+00:00"
+      "archived_at": "2026-12-01T12:10:41.624196+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369493,
-      "message_link": "https://t.me/IranintlTV/369493",
-      "text": "عبدالحکیم آق ارکاکلی، نماینده گنبدکاووس، سه‌شنبه ۱۰ آذر در نطق خود در جلسه مجازی مجلس، خطاب به مسعود پزشکیان گفت: «مردم زیر فشار گرانی، افزایش افسارگسیخته قیمت دلار و مشکلات معیشتی له شده‌اند و شما به‌عنوان عالی‌ترین مقام اجرایی باید برای این مشکلات راه‌حل پیدا کنید، اما وزرای شما به دلار ۳۰۰ هزار تومانی لبخند می‌زنند.»\n\nاین نماینده مجلس اضافه کرد: «همه ما می‌دانیم در شرایط جنگی قرار داریم و حفظ وحدت مهم‌ترین اصل است، اما پنهان شدن پشت جنگ و سپر ساختن از این شرایط را جفا در حق مردم می‌دانیم.»\n\nنماینده گنبدکاووس ادامه داد: «از پایین‌ترین جایگاه دولتی در شهرستان‌ها تا بالاترین مقام در دولت، در پاسخ به هر مطالبه‌ای از سوی مردم یا نمایندگان، شرایط جنگی را مطرح می‌کنند.»\nhttps://iranintl.com/202612018105",
+      "message_id": 369494,
+      "message_link": "https://t.me/IranintlTV/369494",
+      "text": "ویدیوی رسیده، بی‌تابی مادر جاویدنام محمدعرفان فرجی را بر مزار پسرش نشان می‌دهد. این معترض ۱۸ ساله، شامگاه ۱۸ دی‌ ۱۴۰۴ در نازی‌آباد تهران کشته شد.",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:27:55",
-      "gregorian_utc": "2026-12-01T09:57:55+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 152632,
-      "media_size_human": "149.05 KB",
+      "tehran_time": "13:30:03",
+      "gregorian_utc": "2026-12-01T10:00:03+00:00",
+      "media_type": "video",
+      "media_size_bytes": 10735657,
+      "media_size_human": "10.24 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369493_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369493_photo.jpg",
+      "media_local_path": "media/IranintlTV_369494_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369494_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203810+00:00"
+      "archived_at": "2026-12-01T12:10:42.006944+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76839_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76839_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511668+00:00"
+      "archived_at": "2026-12-01T12:10:42.458214+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826828+00:00"
+      "archived_at": "2026-12-01T12:10:42.816443+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889844+00:00"
+      "archived_at": "2026-12-01T12:10:41.624220+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369492,
-      "message_link": "https://t.me/IranintlTV/369492",
-      "text": "علی زارع هروکی، معاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که هفت نفر در آبان‌ماه بر اثر بیماری آنفلوانزا جان خود را از دست دادند و آمار فوتی‌های این بیماری در آذرماه، بر اساس برآوردهای انجام‌شده، قطعا افزایش خواهد داشت.\n\nمعاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که بیمارستان‌های این استان آمادگی کامل برای ارائه خدمات درمانی به بیماران را دارند.\n\nاو افزود: «شهروندان از حضور در تجمعات و مکان‌های شلوغ خودداری کنند و افرادی که علائم بیماری دارند، در منزل بمانند و از برقراری ارتباط با دیگران پرهیز کنند.»\nhttps://iranintl.com/202612018404",
+      "message_id": 369493,
+      "message_link": "https://t.me/IranintlTV/369493",
+      "text": "عبدالحکیم آق ارکاکلی، نماینده گنبدکاووس، سه‌شنبه ۱۰ آذر در نطق خود در جلسه مجازی مجلس، خطاب به مسعود پزشکیان گفت: «مردم زیر فشار گرانی، افزایش افسارگسیخته قیمت دلار و مشکلات معیشتی له شده‌اند و شما به‌عنوان عالی‌ترین مقام اجرایی باید برای این مشکلات راه‌حل پیدا کنید، اما وزرای شما به دلار ۳۰۰ هزار تومانی لبخند می‌زنند.»\n\nاین نماینده مجلس اضافه کرد: «همه ما می‌دانیم در شرایط جنگی قرار داریم و حفظ وحدت مهم‌ترین اصل است، اما پنهان شدن پشت جنگ و سپر ساختن از این شرایط را جفا در حق مردم می‌دانیم.»\n\nنماینده گنبدکاووس ادامه داد: «از پایین‌ترین جایگاه دولتی در شهرستان‌ها تا بالاترین مقام در دولت، در پاسخ به هر مطالبه‌ای از سوی مردم یا نمایندگان، شرایط جنگی را مطرح می‌کنند.»\nhttps://iranintl.com/202612018105",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:15:01",
-      "gregorian_utc": "2026-12-01T09:45:01+00:00",
+      "tehran_time": "13:27:55",
+      "gregorian_utc": "2026-12-01T09:57:55+00:00",
       "media_type": "photo",
-      "media_size_bytes": 246882,
-      "media_size_human": "241.10 KB",
+      "media_size_bytes": 152632,
+      "media_size_human": "149.05 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369492_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369492_photo.jpg",
+      "media_local_path": "media/IranintlTV_369493_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369493_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203854+00:00"
+      "archived_at": "2026-12-01T12:10:42.007069+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76838_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76838_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511692+00:00"
+      "archived_at": "2026-12-01T12:10:42.458268+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:54.826846+00:00"
+      "archived_at": "2026-12-01T12:10:42.816492+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-01T12:00:53.889855+00:00"
+      "archived_at": "2026-12-01T12:10:41.624243+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 369491,
-      "message_link": "https://t.me/IranintlTV/369491",
-      "text": "علی نیکزاد، نایب‌رییس مجلس، سه‌شنبه ۱۰ آذر گفت محاصره دریایی آمریکا علیه جمهوری اسلامی به معنای «جنگ تمام‌عیار» است. او افزود: «آمریکا می‌خواهد کشتی‌های مورد نظرش آزادانه از تنگه هرمز عبور کنند، اما مانع صادرات نفت جمهوری اسلامی شود.»\n@iranintltv",
+      "message_id": 369492,
+      "message_link": "https://t.me/IranintlTV/369492",
+      "text": "علی زارع هروکی، معاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که هفت نفر در آبان‌ماه بر اثر بیماری آنفلوانزا جان خود را از دست دادند و آمار فوتی‌های این بیماری در آذرماه، بر اساس برآوردهای انجام‌شده، قطعا افزایش خواهد داشت.\n\nمعاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که بیمارستان‌های این استان آمادگی کامل برای ارائه خدمات درمانی به بیماران را دارند.\n\nاو افزود: «شهروندان از حضور در تجمعات و مکان‌های شلوغ خودداری کنند و افرادی که علائم بیماری دارند، در منزل بمانند و از برقراری ارتباط با دیگران پرهیز کنند.»\nhttps://iranintl.com/202612018404",
       "shamsi_date": "1405/09/10",
-      "tehran_time": "13:14:20",
-      "gregorian_utc": "2026-12-01T09:44:20+00:00",
-      "media_type": "video",
-      "media_size_bytes": 364239,
-      "media_size_human": "355.70 KB",
+      "tehran_time": "13:15:01",
+      "gregorian_utc": "2026-12-01T09:45:01+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 246882,
+      "media_size_human": "241.10 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_369491_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369491_video.mp4",
+      "media_local_path": "media/IranintlTV_369492_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_369492_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.203883+00:00"
+      "archived_at": "2026-12-01T12:10:42.007177+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76837_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76837_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.511722+00:00"
+      "archived_at": "2026-12-01T12:10:42.458322+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_123740_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123740_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-01T12:00:54.826864+00:00"
+      "archived_at": "2026-12-01T12:10:42.816533+00:00"
     }
   ]
 }
