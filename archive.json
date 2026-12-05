@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T01:03:26.366215+00:00",
-  "shamsi_generated": "1405/09/14 01:03:26 تهران",
+  "generated_at": "2026-12-05T01:12:22.370048+00:00",
+  "shamsi_generated": "1405/09/14 01:12:22 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,7 +37,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.740942+00:00"
+      "archived_at": "2026-12-05T01:10:30.919219+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -55,7 +55,7 @@
       "media_local_path": "media/IranintlTV_370069_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370069_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138470+00:00"
+      "archived_at": "2026-12-05T01:10:31.201021+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,25 +73,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-05T01:00:52.564462+00:00"
+      "archived_at": "2026-12-05T01:10:31.566491+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123867,
-      "message_link": "https://t.me/Mellig/123867",
-      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
+      "message_id": 123869,
+      "message_link": "https://t.me/Mellig/123869",
+      "text": "**🚨****  لحظه شلیک موشک پدافندی رژیم از قشم به سمت جنگنده اف ۱۶ آمریکا**",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "03:14:20",
-      "gregorian_utc": "2026-12-04T23:44:20+00:00",
-      "media_type": "webpage",
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-05T01:00:52.962123+00:00"
+      "tehran_time": "04:36:15",
+      "gregorian_utc": "2026-12-05T01:06:15+00:00",
+      "media_type": "video",
+      "media_size_bytes": 533732,
+      "media_size_human": "521.22 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123869_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123869_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890484+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,7 +109,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.740990+00:00"
+      "archived_at": "2026-12-05T01:10:30.919270+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,7 +127,7 @@
       "media_local_path": "media/IranintlTV_370068_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370068_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138595+00:00"
+      "archived_at": "2026-12-05T01:10:31.201103+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,25 +145,25 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.564554+00:00"
+      "archived_at": "2026-12-05T01:10:31.566559+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123866,
-      "message_link": "https://t.me/Mellig/123866",
-      "text": "اف ۱۶ آمریکا نزدیک قشم هدف قرار گرفت و سقوط کرد ۱۴ آذر\n\nhttps://www.youtube.com/shorts/WERqVl9ENRA",
+      "message_id": 123868,
+      "message_link": "https://t.me/Mellig/123868",
+      "text": "",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "03:07:21",
-      "gregorian_utc": "2026-12-04T23:37:21+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4958700,
-      "media_size_human": "4.73 MB",
+      "tehran_time": "04:33:22",
+      "gregorian_utc": "2026-12-05T01:03:22+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 183496,
+      "media_size_human": "179.20 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_123866_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123866_video.mp4",
+      "media_local_path": "media/Mellig_123868_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123868_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.962204+00:00"
+      "archived_at": "2026-12-05T01:10:31.890524+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,7 +181,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741032+00:00"
+      "archived_at": "2026-12-05T01:10:30.919310+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,7 +199,7 @@
       "media_local_path": "media/IranintlTV_370067_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370067_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138643+00:00"
+      "archived_at": "2026-12-05T01:10:31.201130+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,25 +217,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.564622+00:00"
+      "archived_at": "2026-12-05T01:10:31.566601+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123865,
-      "message_link": "https://t.me/Mellig/123865",
-      "text": "",
+      "message_id": 123867,
+      "message_link": "https://t.me/Mellig/123867",
+      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "02:56:41",
-      "gregorian_utc": "2026-12-04T23:26:41+00:00",
-      "media_type": "sticker",
-      "media_size_bytes": 37886,
-      "media_size_human": "37.00 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123865_sticker.webp",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123865_sticker.webp",
-      "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.962252+00:00"
+      "tehran_time": "03:14:20",
+      "gregorian_utc": "2026-12-04T23:44:20+00:00",
+      "media_type": "webpage",
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
+      "archived_at": "2026-12-05T01:10:31.890562+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,7 +253,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741070+00:00"
+      "archived_at": "2026-12-05T01:10:30.919344+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,7 +271,7 @@
       "media_local_path": "media/IranintlTV_370066_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370066_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138723+00:00"
+      "archived_at": "2026-12-05T01:10:31.201179+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,25 +289,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.564654+00:00"
+      "archived_at": "2026-12-05T01:10:31.566619+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123864,
-      "message_link": "https://t.me/Mellig/123864",
-      "text": "🔴 #خبر_فوری\nوال استریت ژورنال:\nیک فروند جنگنده F-16 متعلق به ایالات متحده ساعاتی پیش در تنگه هرمز سقوط کرد؛\nخلبان توسط یک شناور دریایی بدون سرنشین نجات یافته است.",
+      "message_id": 123866,
+      "message_link": "https://t.me/Mellig/123866",
+      "text": "اف ۱۶ آمریکا نزدیک قشم هدف قرار گرفت و سقوط کرد ۱۴ آذر\n\nhttps://www.youtube.com/shorts/WERqVl9ENRA",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "02:53:12",
-      "gregorian_utc": "2026-12-04T23:23:12+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962309+00:00"
+      "tehran_time": "03:07:21",
+      "gregorian_utc": "2026-12-04T23:37:21+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4958700,
+      "media_size_human": "4.73 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123866_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123866_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890599+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,7 +325,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741104+00:00"
+      "archived_at": "2026-12-05T01:10:30.919372+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,7 +343,7 @@
       "media_local_path": "media/IranintlTV_370065_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370065_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138813+00:00"
+      "archived_at": "2026-12-05T01:10:31.201236+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,25 +361,25 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.564800+00:00"
+      "archived_at": "2026-12-05T01:10:31.566716+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123863,
-      "message_link": "https://t.me/Mellig/123863",
-      "text": "🔴 #خبر_فوری\nشوک و بهت در خاورمیانه،\nهم اکنون گزارش های اولیه از سرنگونی یک جت جنگی F16 آمریکایی در نزدیکی جزیره قشم.",
+      "message_id": 123865,
+      "message_link": "https://t.me/Mellig/123865",
+      "text": "",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "02:51:24",
-      "gregorian_utc": "2026-12-04T23:21:24+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962359+00:00"
+      "tehran_time": "02:56:41",
+      "gregorian_utc": "2026-12-04T23:26:41+00:00",
+      "media_type": "sticker",
+      "media_size_bytes": 37886,
+      "media_size_human": "37.00 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123865_sticker.webp",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123865_sticker.webp",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890623+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,7 +397,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741137+00:00"
+      "archived_at": "2026-12-05T01:10:30.919399+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_370064_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370064_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.138910+00:00"
+      "archived_at": "2026-12-05T01:10:31.201298+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,25 +433,25 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.564846+00:00"
+      "archived_at": "2026-12-05T01:10:31.566741+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123862,
-      "message_link": "https://t.me/Mellig/123862",
-      "text": "❗**تصاویر هوایی از جمعیت تاریخی مردم عراق برعلیه تروریست خامنه ای و قاسم کتلت** \n\n**مردم عراق خطاب به جمهوری اسلامی:**\n**بیا سگاتو از تو عراق جمع کرد**",
+      "message_id": 123864,
+      "message_link": "https://t.me/Mellig/123864",
+      "text": "🔴 #خبر_فوری\nوال استریت ژورنال:\nیک فروند جنگنده F-16 متعلق به ایالات متحده ساعاتی پیش در تنگه هرمز سقوط کرد؛\nخلبان توسط یک شناور دریایی بدون سرنشین نجات یافته است.",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "01:58:24",
-      "gregorian_utc": "2026-12-04T22:28:24+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2438435,
-      "media_size_human": "2.33 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123862_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123862_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.962450+00:00"
+      "tehran_time": "02:53:12",
+      "gregorian_utc": "2026-12-04T23:23:12+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-05T01:10:31.890656+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,7 +469,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741166+00:00"
+      "archived_at": "2026-12-05T01:10:30.919421+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_370063_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370063_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.148702+00:00"
+      "archived_at": "2026-12-05T01:10:31.268690+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,25 +505,25 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.564913+00:00"
+      "archived_at": "2026-12-05T01:10:31.566800+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123861,
-      "message_link": "https://t.me/Mellig/123861",
-      "text": "[پرتاب های موشک کروز از جاسک به سمت تنگه هرمز، آیزنکوت به تشکیل دولت نزدیک شد 13 آذر 2585](https://youtu.be/ujskpss7ZMI)\n\nMellig.net\n\n⚠️ پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 106.07 MB)",
+      "message_id": 123863,
+      "message_link": "https://t.me/Mellig/123863",
+      "text": "🔴 #خبر_فوری\nشوک و بهت در خاورمیانه،\nهم اکنون گزارش های اولیه از سرنگونی یک جت جنگی F16 آمریکایی در نزدیکی جزیره قشم.",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "01:00:29",
-      "gregorian_utc": "2026-12-04T21:30:29+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 111220895,
-      "media_size_human": "106.07 MB",
+      "tehran_time": "02:51:24",
+      "gregorian_utc": "2026-12-04T23:21:24+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
       "media_downloaded": false,
       "media_local_path": null,
       "media_link": null,
-      "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 106.07 MB)",
-      "archived_at": "2026-12-05T01:00:52.962526+00:00"
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-05T01:10:31.890684+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741211+00:00"
+      "archived_at": "2026-12-05T01:10:30.919467+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_370062_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370062_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.148885+00:00"
+      "archived_at": "2026-12-05T01:10:31.268930+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,25 +577,25 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.564975+00:00"
+      "archived_at": "2026-12-05T01:10:31.566836+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123860,
-      "message_link": "https://t.me/Mellig/123860",
-      "text": "🔴 #خبر_فوری\nطبق گزارش ها لحظاتی پیش در نزدیکی ساختمان وزارت دفاع افغانستان در کابل،\nانفجاری مهیب رخ داد و پس از آن درگیری‌های شدیدی به وقوع پیوست.",
+      "message_id": 123862,
+      "message_link": "https://t.me/Mellig/123862",
+      "text": "❗**تصاویر هوایی از جمعیت تاریخی مردم عراق برعلیه تروریست خامنه ای و قاسم کتلت** \n\n**مردم عراق خطاب به جمهوری اسلامی:**\n**بیا سگاتو از تو عراق جمع کرد**",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "00:38:55",
-      "gregorian_utc": "2026-12-04T21:08:55+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962585+00:00"
+      "tehran_time": "01:58:24",
+      "gregorian_utc": "2026-12-04T22:28:24+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2438435,
+      "media_size_human": "2.33 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123862_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123862_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890724+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741241+00:00"
+      "archived_at": "2026-12-05T01:10:30.919492+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_370061_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370061_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149002+00:00"
+      "archived_at": "2026-12-05T01:10:31.268994+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,25 +649,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.565039+00:00"
+      "archived_at": "2026-12-05T01:10:31.566873+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123859,
-      "message_link": "https://t.me/Mellig/123859",
-      "text": "سی ان ان الان خبر داد جان بولتون، مشاور سابق امنیت ملی دونالد ترامپ، به ۶ ماه زندان محکوم شده بولتون همچنین باید ۲.۲۵ میلیون دلار جریمه بپردازه، اما چه اتفاقی افتاد که بولتون به این حکم رسید؟\n\n‏پرونده به اطلاعات محرمانه‌ای مربوط می‌شه که بولتون هنگام نوشتن کتاب خاطراتش در سال ۲۰۲۰، به‌طور غیرقانونی نگهداری کرده بوده دادستان‌ها همینطور اعلام کردند یک هکر مرتبط با ایران بعدها به حساب ایمیل بولتون دسترسی پیدا کرده حسابی که بخشی از همین اطلاعات حساس در آن وجود داشت\n\n‏اما ماجرا فقط به زندان و جریمه مالی ختم نمی‌شود. بولتون مزایای بازنشستگی فدرال خودش رو هم از دست خواهد داد\n\nMellig.net",
+      "message_id": 123861,
+      "message_link": "https://t.me/Mellig/123861",
+      "text": "[پرتاب های موشک کروز از جاسک به سمت تنگه هرمز، آیزنکوت به تشکیل دولت نزدیک شد 13 آذر 2585](https://youtu.be/ujskpss7ZMI)\n\nMellig.net\n\n⚠️ پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 106.07 MB)",
       "shamsi_date": "1405/09/14",
-      "tehran_time": "00:09:55",
-      "gregorian_utc": "2026-12-04T20:39:55+00:00",
-      "media_type": "video",
-      "media_size_bytes": 7779739,
-      "media_size_human": "7.42 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123859_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123859_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.962698+00:00"
+      "tehran_time": "01:00:29",
+      "gregorian_utc": "2026-12-04T21:30:29+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 111220895,
+      "media_size_human": "106.07 MB",
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 106.07 MB)",
+      "archived_at": "2026-12-05T01:10:31.890779+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741268+00:00"
+      "archived_at": "2026-12-05T01:10:30.919514+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_370060_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370060_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149062+00:00"
+      "archived_at": "2026-12-05T01:10:31.269037+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,25 +721,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-05T01:00:52.565116+00:00"
+      "archived_at": "2026-12-05T01:10:31.566918+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123858,
-      "message_link": "https://t.me/Mellig/123858",
-      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
-      "shamsi_date": "1405/09/13",
-      "tehran_time": "22:33:58",
-      "gregorian_utc": "2026-12-04T19:03:58+00:00",
-      "media_type": "webpage",
+      "message_id": 123860,
+      "message_link": "https://t.me/Mellig/123860",
+      "text": "🔴 #خبر_فوری\nطبق گزارش ها لحظاتی پیش در نزدیکی ساختمان وزارت دفاع افغانستان در کابل،\nانفجاری مهیب رخ داد و پس از آن درگیری‌های شدیدی به وقوع پیوست.",
+      "shamsi_date": "1405/09/14",
+      "tehran_time": "00:38:55",
+      "gregorian_utc": "2026-12-04T21:08:55+00:00",
+      "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
       "media_downloaded": false,
       "media_local_path": null,
       "media_link": null,
-      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-05T01:00:52.962757+00:00"
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-05T01:10:31.890814+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,7 +757,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741294+00:00"
+      "archived_at": "2026-12-05T01:10:30.919533+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_370059_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370059_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149145+00:00"
+      "archived_at": "2026-12-05T01:10:31.269109+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,25 +793,25 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.565196+00:00"
+      "archived_at": "2026-12-05T01:10:31.566965+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123857,
-      "message_link": "https://t.me/Mellig/123857",
-      "text": "درود بر شما آقا مهدی عزیز\nسه روزه آنفولانزا گرفتم مرگ و به چشم دیدم خیلی وحشتناکه تورو خدا به همه بگید مثل من ساده نگیرن و بی تفاوت نباشن از کرونا بدتره\n\nدکترا هم میگن فقط استامینوفن و بروفن باید بخورید داروی دیگه ای نمیدن میگن ویروس و تحریک میکنه",
-      "shamsi_date": "1405/09/13",
-      "tehran_time": "22:14:00",
-      "gregorian_utc": "2026-12-04T18:44:00+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962787+00:00"
+      "message_id": 123859,
+      "message_link": "https://t.me/Mellig/123859",
+      "text": "سی ان ان الان خبر داد جان بولتون، مشاور سابق امنیت ملی دونالد ترامپ، به ۶ ماه زندان محکوم شده بولتون همچنین باید ۲.۲۵ میلیون دلار جریمه بپردازه، اما چه اتفاقی افتاد که بولتون به این حکم رسید؟\n\n‏پرونده به اطلاعات محرمانه‌ای مربوط می‌شه که بولتون هنگام نوشتن کتاب خاطراتش در سال ۲۰۲۰، به‌طور غیرقانونی نگهداری کرده بوده دادستان‌ها همینطور اعلام کردند یک هکر مرتبط با ایران بعدها به حساب ایمیل بولتون دسترسی پیدا کرده حسابی که بخشی از همین اطلاعات حساس در آن وجود داشت\n\n‏اما ماجرا فقط به زندان و جریمه مالی ختم نمی‌شود. بولتون مزایای بازنشستگی فدرال خودش رو هم از دست خواهد داد\n\nMellig.net",
+      "shamsi_date": "1405/09/14",
+      "tehran_time": "00:09:55",
+      "gregorian_utc": "2026-12-04T20:39:55+00:00",
+      "media_type": "video",
+      "media_size_bytes": 7779739,
+      "media_size_human": "7.42 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123859_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123859_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890881+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,7 +829,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741376+00:00"
+      "archived_at": "2026-12-05T01:10:30.919602+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_370058_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370058_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149216+00:00"
+      "archived_at": "2026-12-05T01:10:31.269165+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,25 +865,25 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.565354+00:00"
+      "archived_at": "2026-12-05T01:10:31.567067+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123856,
-      "message_link": "https://t.me/Mellig/123856",
-      "text": "از آغاجاری ۷ نفر و از ماهشهر ۳ نفر بر اثر آنفولانزا فوت شدن که بین آنها یک خوردسال و چند کودک بوده",
+      "message_id": 123858,
+      "message_link": "https://t.me/Mellig/123858",
+      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب : 🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi",
       "shamsi_date": "1405/09/13",
-      "tehran_time": "21:59:10",
-      "gregorian_utc": "2026-12-04T18:29:10+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 220556,
-      "media_size_human": "215.39 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_123856_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123856_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.962832+00:00"
+      "tehran_time": "22:33:58",
+      "gregorian_utc": "2026-12-04T19:03:58+00:00",
+      "media_type": "webpage",
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
+      "archived_at": "2026-12-05T01:10:31.890912+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,7 +901,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741408+00:00"
+      "archived_at": "2026-12-05T01:10:30.919625+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_370057_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370057_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149254+00:00"
+      "archived_at": "2026-12-05T01:10:31.269193+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,17 +937,17 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.565428+00:00"
+      "archived_at": "2026-12-05T01:10:31.567101+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123855,
-      "message_link": "https://t.me/Mellig/123855",
-      "text": "🔴 #خبر_فوری\nاین شناور بدون سرنشین از منطقه ساحلی مرکزی ایران پرتاب شده بود و این دومین تلاش ایران برای نصب مین دریایی است که این هفته توسط ارتش آمریکا متوقف شده است.",
+      "message_id": 123857,
+      "message_link": "https://t.me/Mellig/123857",
+      "text": "درود بر شما آقا مهدی عزیز\nسه روزه آنفولانزا گرفتم مرگ و به چشم دیدم خیلی وحشتناکه تورو خدا به همه بگید مثل من ساده نگیرن و بی تفاوت نباشن از کرونا بدتره\n\nدکترا هم میگن فقط استامینوفن و بروفن باید بخورید داروی دیگه ای نمیدن میگن ویروس و تحریک میکنه",
       "shamsi_date": "1405/09/13",
-      "tehran_time": "21:49:21",
-      "gregorian_utc": "2026-12-04T18:19:21+00:00",
+      "tehran_time": "22:14:00",
+      "gregorian_utc": "2026-12-04T18:44:00+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962884+00:00"
+      "archived_at": "2026-12-05T01:10:31.890926+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,7 +973,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741452+00:00"
+      "archived_at": "2026-12-05T01:10:30.919644+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_370056_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370056_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149342+00:00"
+      "archived_at": "2026-12-05T01:10:31.269271+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,25 +1009,25 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.565544+00:00"
+      "archived_at": "2026-12-05T01:10:31.567165+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123854,
-      "message_link": "https://t.me/Mellig/123854",
-      "text": "🔴 #خبر_فوری\nساعاتی پیش یک هواپیما وارد آسمان پایتخت کوبا شده و ده ها هزار اعلامیه برای استقلال و آغاز تظاهرات توسط مردم جزیره کوبا را پخش کرده است،\nجت های جنگی کوبا نیز فوراً پرواز کردند.",
+      "message_id": 123856,
+      "message_link": "https://t.me/Mellig/123856",
+      "text": "از آغاجاری ۷ نفر و از ماهشهر ۳ نفر بر اثر آنفولانزا فوت شدن که بین آنها یک خوردسال و چند کودک بوده",
       "shamsi_date": "1405/09/13",
-      "tehran_time": "19:47:50",
-      "gregorian_utc": "2026-12-04T16:17:50+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962939+00:00"
+      "tehran_time": "21:59:10",
+      "gregorian_utc": "2026-12-04T18:29:10+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 220556,
+      "media_size_human": "215.39 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_123856_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123856_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-05T01:10:31.890948+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,7 +1045,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:51.741478+00:00"
+      "archived_at": "2026-12-05T01:10:30.919663+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_370055_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370055_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-05T01:00:52.149501+00:00"
+      "archived_at": "2026-12-05T01:10:31.269361+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,17 +1081,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.565575+00:00"
+      "archived_at": "2026-12-05T01:10:31.567181+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 123853,
-      "message_link": "https://t.me/Mellig/123853",
-      "text": "🔴 #خبر_فوری\nلحظاتی پیش ترامپ در گفت‌وگویی اختصاصی با خبرنگار شبکه نیوزنیشن درباره حمله به ایران پس از تشکیل دولت اسرائیل اعلام کرد:\nباید ببینیم چه اتفاقی می‌افتد،\nآغاز حمله به ایران قطعاً منطقی خواهد بود.",
+      "message_id": 123855,
+      "message_link": "https://t.me/Mellig/123855",
+      "text": "🔴 #خبر_فوری\nاین شناور بدون سرنشین از منطقه ساحلی مرکزی ایران پرتاب شده بود و این دومین تلاش ایران برای نصب مین دریایی است که این هفته توسط ارتش آمریکا متوقف شده است.",
       "shamsi_date": "1405/09/13",
-      "tehran_time": "19:16:02",
-      "gregorian_utc": "2026-12-04T15:46:02+00:00",
+      "tehran_time": "21:49:21",
+      "gregorian_utc": "2026-12-04T18:19:21+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-05T01:00:52.962994+00:00"
+      "archived_at": "2026-12-05T01:10:31.890977+00:00"
     }
   ]
 }
