@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T10:04:05.494387+00:00",
-  "shamsi_generated": "1405/09/16 10:04:05 تهران",
+  "generated_at": "2026-12-07T10:13:52.105040+00:00",
+  "shamsi_generated": "1405/09/16 10:13:52 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -24,38 +24,38 @@
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16547,
-      "message_link": "https://t.me/zedTV/16547",
-      "text": "مرگ تحقیرآمیز خامنه‌ای در پی حملات نیروهای خارجی؛ تکرار سرنوشت شاه سلطان حسین صفوی.\nناتوانی رژیم در پاسخگویی نظامی و فروپاشی ساختار قدرت پس از سال‌ها ظلم و بی‌کفایتی.\nامید به ظهور رهبری مقتدر برای پایان دادن به هرج‌ومرج و بازگشت ثبات به ایران.",
+      "message_id": 16550,
+      "message_link": "https://t.me/zedTV/16550",
+      "text": "بلاتکلیفی ۱۰ ساله هزاران خانواده دارای معلول در طرح‌های مسکن دولتی.\nمطالبه اقساط ۴۰ میلیونی از معلولان با مستمری ماهانه ۲ میلیون تومانی.\nتداوم بی‌سرپناهی اقشار آسیب‌پذیر در سایه خلف وعده‌های سیستماتیک.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:23:39",
-      "gregorian_utc": "2026-12-07T09:53:39+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991086+00:00"
+      "tehran_time": "13:34:35",
+      "gregorian_utc": "2026-12-07T10:04:35+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 134305,
+      "media_size_human": "131.16 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16550_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16550_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-07T10:10:39.142272+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370402,
-      "message_link": "https://t.me/IranintlTV/370402",
-      "text": "محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، با اشاره به ادامه تنش میان حزب‌الله و دولت لبنان گفت حزب‌الله خواستار آزادی نیروهای بازداشت‌شده خود شده و در اعتراض به مخالفت دولت با این درخواست، خیابان‌های بیروت را مسدود کرده است.\n\nاو گفت حزب‌الله لبنان طی بیش از سه دهه با حمایت مالی و تسلیحاتی جمهوری اسلامی، به قدرتی فراتر از دولت و ارتش این کشور تبدیل شده بود اما، اکنون نماینده حزب‌الله برای نخستین بار پذیرفته که دولت لبنان دیگر از این گروه فرمان نمی‌برد.\n@iranintltv",
+      "message_id": 370403,
+      "message_link": "https://t.me/IranintlTV/370403",
+      "text": "علی حسین قاضی‌زاده، عضو تحریریه ایران‌اینترنشنال، با اشاره به اظهارات اسماعیل بقایی درباره استفاده از ادبیات فارسی به‌عنوان «خشاب دیپلماسی» گفت جمهوری اسلامی پس از سال‌ها سرکوب هویت ملی و ترویج ایدئولوژی اسلامی، اکنون برای جلب حمایت مردم به شاهنامه، حافظ و دیگر نمادهای ادبیات فارسی متوسل شده است.\n\nاو افزود مردم تناقض میان استفاده تبلیغاتی حکومت از نمادهای ملی و برخورد آن با مراسم و مناسبت‌های ملی ایرانیان را درک می‌کنند.\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:17:57",
-      "gregorian_utc": "2026-12-07T09:47:57+00:00",
+      "tehran_time": "13:35:53",
+      "gregorian_utc": "2026-12-07T10:05:53+00:00",
       "media_type": "video",
-      "media_size_bytes": 3990564,
-      "media_size_human": "3.81 MB",
+      "media_size_bytes": 3635770,
+      "media_size_human": "3.47 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370402_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370402_video.mp4",
+      "media_local_path": "media/IranintlTV_370403_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370403_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226024+00:00"
+      "archived_at": "2026-12-07T10:10:39.394100+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.508222+00:00"
+      "archived_at": "2026-12-07T10:10:39.645653+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,43 +91,43 @@
       "media_local_path": "media/Mellig_123919_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123919_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738000+00:00"
+      "archived_at": "2026-12-07T10:10:39.965385+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16546,
-      "message_link": "https://t.me/zedTV/16546",
-      "text": "نتانیاهو دفتر نخست‌وزیری را ترک کرد؛ رسانه‌های حکومتی خروج او را پیروزی توصیف کردند.\nتغییر موضع رژیم از شعار نابودی اسرائیل به ابراز شادمانی از عدم سرنگونی توسط نتانیاهو.\nتحلیل‌گران این واکنش را نشانه عقب‌نشینی از ادعاهای پیشین و تمرکز بر بقای حاکمیت می‌دانند.",
+      "message_id": 16549,
+      "message_link": "https://t.me/zedTV/16549",
+      "text": "شکایت قضایی پرسپولیس در مالزی؛ کنفدراسیون فوتبال آسیا تهدید به تعلیق و ابطال مجوز باشگاه‌های ایرانی کرد.\nانسداد ۳.۴ میلیون دلار پاداش به دلیل تحریم‌های بانکی و امتناع بانک‌ها از معامله با نهادهای رژیم.\nبحران در فوتبال؛ ارجاع پرونده به دادگاه حکمیت ورزش و خطر انزوای کامل در رقابت‌های بین‌المللی.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "10:37:39",
-      "gregorian_utc": "2026-12-07T07:07:39+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991121+00:00"
+      "tehran_time": "13:32:52",
+      "gregorian_utc": "2026-12-07T10:02:52+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 190061,
+      "media_size_human": "185.61 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16549_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16549_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-07T10:10:39.142346+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370401,
-      "message_link": "https://t.me/IranintlTV/370401",
-      "text": "اسماعیل بقایی، سخنگوی وزارت خارجه جمهوری اسلامی، در یک نشست خبری در پاسخ به سوال خبرنگاران گفت: «اگر بخواهم اصطلاح عامیانه‌اش را به کار ببرم، باید بگویم خیلی معلوم است که آمریکایی‌ها کفگیرشان به ته دیگ خورده است.»\n\nاو در ادامه در واکنش به اظهارات اسکات بسنت، وزیر خزانه‌داری آمریکا، به خبرنگاری گفت: «اگر از محل کارشان و پشت میزشان صحبت می‌کردند، جواب می‌دادم، اما چون در مخفیگاه هستند و احتمالا تحت فشار عصبی‌اند، ترجیح می‌دهم پاسخ ندهم.»\n@iranintltv",
+      "message_id": 370402,
+      "message_link": "https://t.me/IranintlTV/370402",
+      "text": "محمدجواد اکبرین، عضو تحریریه ایران‌اینترنشنال، با اشاره به ادامه تنش میان حزب‌الله و دولت لبنان گفت حزب‌الله خواستار آزادی نیروهای بازداشت‌شده خود شده و در اعتراض به مخالفت دولت با این درخواست، خیابان‌های بیروت را مسدود کرده است.\n\nاو گفت حزب‌الله لبنان طی بیش از سه دهه با حمایت مالی و تسلیحاتی جمهوری اسلامی، به قدرتی فراتر از دولت و ارتش این کشور تبدیل شده بود اما، اکنون نماینده حزب‌الله برای نخستین بار پذیرفته که دولت لبنان دیگر از این گروه فرمان نمی‌برد.\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:14:02",
-      "gregorian_utc": "2026-12-07T09:44:02+00:00",
+      "tehran_time": "13:17:57",
+      "gregorian_utc": "2026-12-07T09:47:57+00:00",
       "media_type": "video",
-      "media_size_bytes": 594797,
-      "media_size_human": "580.86 KB",
+      "media_size_bytes": 3990564,
+      "media_size_human": "3.81 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370401_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370401_video.mp4",
+      "media_local_path": "media/IranintlTV_370402_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370402_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226092+00:00"
+      "archived_at": "2026-12-07T10:10:39.394208+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508305+00:00"
+      "archived_at": "2026-12-07T10:10:39.645743+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,43 +163,43 @@
       "media_local_path": "media/Mellig_123918_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123918_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738162+00:00"
+      "archived_at": "2026-12-07T10:10:39.965605+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16545,
-      "message_link": "https://t.me/zedTV/16545",
-      "text": "عقب‌نشینی رژیم در برابر موتورسواری زنان؛ فشار اجتماعی و مقاومت مستمر توازن قوا را تغییر داد. بحران اقتصادی و تغییرات بنیادین جامعه، محدودیت‌های ایدئولوژیک حاکمیت را با شکست مواجه کرد. این گام رو به جلو نتیجه اجبار رژیم در برابر اراده شهروندان و هزینه‌های بالای سرکوب است.",
+      "message_id": 16548,
+      "message_link": "https://t.me/zedTV/16548",
+      "text": "جان‌باختن اورا محمودی بر اثر خون‌ریزی مغزی ناشی از ضرب‌وشتم وحشیانه مأموران رژیم؛\nیورش نیروهای امنیتی به مهمانی خصوصی و سرکوب شدید اعضای خانواده محمودی؛\nتلاش نهادهای اطلاعاتی و فرمانداری برای خفقان خبری و تهدید کادر درمان در سنندج.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "10:09:27",
-      "gregorian_utc": "2026-12-07T06:39:27+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991160+00:00"
+      "tehran_time": "13:31:40",
+      "gregorian_utc": "2026-12-07T10:01:40+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 85968,
+      "media_size_human": "83.95 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16548_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16548_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-07T10:10:39.142399+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370400,
-      "message_link": "https://t.me/IranintlTV/370400",
-      "text": "حسین آقایی، عضو تحریریه ایران‌اینترنشنال، با اشاره به حضور حدود ۲۰ تا ۲۲ ناو جنگی آمریکا در منطقه و ورود ناو آبی‌خاکی یو‌اس‌اس مکین آیلند به حوزه سنتکام، گفت این تجهیزات گزینه‌های نظامی بیشتری در اختیار رئیس‌جمهور آمریکا قرار می‌دهند.\n\nاو با اشاره به راهبرد فشار اقتصادی و محاصره دریایی واشینگتن، گفت جمهوری اسلامی از طولانی شدن این روند برای فرسایشی کردن تقابل و تقویت توانایی‌های خود استفاده می‌کند. آقایی ترکیب محاصره اقتصادی، عملیات نظامی و اطلاعاتی و خیزش مردمی را از عواملی دانست که می‌توانند جمهوری اسلامی را به نقطه فروپاشی برسانند.\n@iranintltv",
+      "message_id": 370401,
+      "message_link": "https://t.me/IranintlTV/370401",
+      "text": "اسماعیل بقایی، سخنگوی وزارت خارجه جمهوری اسلامی، در یک نشست خبری در پاسخ به سوال خبرنگاران گفت: «اگر بخواهم اصطلاح عامیانه‌اش را به کار ببرم، باید بگویم خیلی معلوم است که آمریکایی‌ها کفگیرشان به ته دیگ خورده است.»\n\nاو در ادامه در واکنش به اظهارات اسکات بسنت، وزیر خزانه‌داری آمریکا، به خبرنگاری گفت: «اگر از محل کارشان و پشت میزشان صحبت می‌کردند، جواب می‌دادم، اما چون در مخفیگاه هستند و احتمالا تحت فشار عصبی‌اند، ترجیح می‌دهم پاسخ ندهم.»\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:13:28",
-      "gregorian_utc": "2026-12-07T09:43:28+00:00",
+      "tehran_time": "13:14:02",
+      "gregorian_utc": "2026-12-07T09:44:02+00:00",
       "media_type": "video",
-      "media_size_bytes": 3975517,
-      "media_size_human": "3.79 MB",
+      "media_size_bytes": 594797,
+      "media_size_human": "580.86 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370400_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370400_video.mp4",
+      "media_local_path": "media/IranintlTV_370401_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370401_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226174+00:00"
+      "archived_at": "2026-12-07T10:10:39.394298+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.508346+00:00"
+      "archived_at": "2026-12-07T10:10:39.645808+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,17 +235,17 @@
       "media_local_path": "media/Mellig_123917_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123917_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738202+00:00"
+      "archived_at": "2026-12-07T10:10:39.965674+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16544,
-      "message_link": "https://t.me/zedTV/16544",
-      "text": "نتانیاهو در واکنش به اظهارات آیزنکوت: استعفا نخواهیم داد.\nتأکید نخست‌وزیر اسرائیل بر تداوم حضور در قدرت و ادامه نبرد.",
+      "message_id": 16547,
+      "message_link": "https://t.me/zedTV/16547",
+      "text": "مرگ تحقیرآمیز خامنه‌ای در پی حملات نیروهای خارجی؛ تکرار سرنوشت شاه سلطان حسین صفوی.\nناتوانی رژیم در پاسخگویی نظامی و فروپاشی ساختار قدرت پس از سال‌ها ظلم و بی‌کفایتی.\nامید به ظهور رهبری مقتدر برای پایان دادن به هرج‌ومرج و بازگشت ثبات به ایران.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "10:09:26",
-      "gregorian_utc": "2026-12-07T06:39:26+00:00",
+      "tehran_time": "13:23:39",
+      "gregorian_utc": "2026-12-07T09:53:39+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991188+00:00"
+      "archived_at": "2026-12-07T10:10:39.142435+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370399,
-      "message_link": "https://t.me/IranintlTV/370399",
-      "text": "سرخط خبرهای دوشنبه ۱۶ آذر\n@iranintltv",
+      "message_id": 370400,
+      "message_link": "https://t.me/IranintlTV/370400",
+      "text": "حسین آقایی، عضو تحریریه ایران‌اینترنشنال، با اشاره به حضور حدود ۲۰ تا ۲۲ ناو جنگی آمریکا در منطقه و ورود ناو آبی‌خاکی یو‌اس‌اس مکین آیلند به حوزه سنتکام، گفت این تجهیزات گزینه‌های نظامی بیشتری در اختیار رئیس‌جمهور آمریکا قرار می‌دهند.\n\nاو با اشاره به راهبرد فشار اقتصادی و محاصره دریایی واشینگتن، گفت جمهوری اسلامی از طولانی شدن این روند برای فرسایشی کردن تقابل و تقویت توانایی‌های خود استفاده می‌کند. آقایی ترکیب محاصره اقتصادی، عملیات نظامی و اطلاعاتی و خیزش مردمی را از عواملی دانست که می‌توانند جمهوری اسلامی را به نقطه فروپاشی برسانند.\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:07:00",
-      "gregorian_utc": "2026-12-07T09:37:00+00:00",
+      "tehran_time": "13:13:28",
+      "gregorian_utc": "2026-12-07T09:43:28+00:00",
       "media_type": "video",
-      "media_size_bytes": 1189996,
-      "media_size_human": "1.13 MB",
+      "media_size_bytes": 3975517,
+      "media_size_human": "3.79 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370399_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370399_video.mp4",
+      "media_local_path": "media/IranintlTV_370400_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370400_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226210+00:00"
+      "archived_at": "2026-12-07T10:10:39.394403+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.508364+00:00"
+      "archived_at": "2026-12-07T10:10:39.645838+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,17 +307,17 @@
       "media_local_path": "media/Mellig_123916_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123916_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738225+00:00"
+      "archived_at": "2026-12-07T10:10:39.965716+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16543,
-      "message_link": "https://t.me/zedTV/16543",
-      "text": "نتانیاهو ارتش را برای حمله به جمهوری اسلامی در وضعیت آماده‌باش کامل قرار داد.\nاهداف شامل حذف مقامات ارشد نظامی و سیاسی و ضربه به تأسیسات انرژی است.\nبرنامه‌ریزی برای عملیات پیش از تشکیل دولت جدید در اسرائیل شدت یافت.",
+      "message_id": 16546,
+      "message_link": "https://t.me/zedTV/16546",
+      "text": "نتانیاهو دفتر نخست‌وزیری را ترک کرد؛ رسانه‌های حکومتی خروج او را پیروزی توصیف کردند.\nتغییر موضع رژیم از شعار نابودی اسرائیل به ابراز شادمانی از عدم سرنگونی توسط نتانیاهو.\nتحلیل‌گران این واکنش را نشانه عقب‌نشینی از ادعاهای پیشین و تمرکز بر بقای حاکمیت می‌دانند.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "09:36:23",
-      "gregorian_utc": "2026-12-07T06:06:23+00:00",
+      "tehran_time": "10:37:39",
+      "gregorian_utc": "2026-12-07T07:07:39+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991206+00:00"
+      "archived_at": "2026-12-07T10:10:39.142472+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370398,
-      "message_link": "https://t.me/IranintlTV/370398",
-      "text": "حزب یاشار در بیانیه‌ای در واکنش به اظهارات یسرائیل کاتز، وزیر دفاع اسرائیل، در شبکه اجتماعی ایکس نوشت که گادی آیزنکوت از عملیات نظامی مشترک اسرائیل و آمریکا در ایران حمایت می‌کند.\n\nبر اساس این بیانیه، آیزنکوت موضع خود را به بنیامین نتانیاهو اطلاع داده و در گفت‌وگو با دونالد ترامپ نیز بر حمایت از چنین عملیاتی تاکید کرده است.\n\nاین بیانیه افزود موضع آیزنکوت در این زمینه با دیدگاه نهادهای امنیتی اسرائیل کاملا هماهنگ است و او اجازه نمی‌دهد ملاحظات سیاسی بر امنیت اسرائیل تاثیر بگذارد.\n\nحزب یاشار به رهبری آیزنکوت همچنین اظهارات کاتز درباره درخواست رییس‌جمهوری اسرائیل برای تعویق تشکیل دولت را نادرست خواند.\nhttps://iranintl.com/202612073674",
+      "message_id": 370399,
+      "message_link": "https://t.me/IranintlTV/370399",
+      "text": "سرخط خبرهای دوشنبه ۱۶ آذر\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:04:52",
-      "gregorian_utc": "2026-12-07T09:34:52+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 157713,
-      "media_size_human": "154.02 KB",
+      "tehran_time": "13:07:00",
+      "gregorian_utc": "2026-12-07T09:37:00+00:00",
+      "media_type": "video",
+      "media_size_bytes": 1189996,
+      "media_size_human": "1.13 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370398_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370398_photo.jpg",
+      "media_local_path": "media/IranintlTV_370399_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370399_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226292+00:00"
+      "archived_at": "2026-12-07T10:10:39.394459+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508469+00:00"
+      "archived_at": "2026-12-07T10:10:39.646002+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,17 +379,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 104.14 MB)",
-      "archived_at": "2026-12-07T10:01:06.738267+00:00"
+      "archived_at": "2026-12-07T10:10:39.965785+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16542,
-      "message_link": "https://t.me/zedTV/16542",
-      "text": "اعتراف وزیر بهداشت به وضعیت بحرانی و وخامت شیوع آنفولانزا در سراسر کشور.\nمیزان ابتلا به بیش از چهار برابر آستانه هشدار رسیده است.\nبحران در نظام سلامت و ناتوانی رژیم در کنترل گسترش بیماری.",
+      "message_id": 16545,
+      "message_link": "https://t.me/zedTV/16545",
+      "text": "عقب‌نشینی رژیم در برابر موتورسواری زنان؛ فشار اجتماعی و مقاومت مستمر توازن قوا را تغییر داد. بحران اقتصادی و تغییرات بنیادین جامعه، محدودیت‌های ایدئولوژیک حاکمیت را با شکست مواجه کرد. این گام رو به جلو نتیجه اجبار رژیم در برابر اراده شهروندان و هزینه‌های بالای سرکوب است.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "09:07:01",
-      "gregorian_utc": "2026-12-07T05:37:01+00:00",
+      "tehran_time": "10:09:27",
+      "gregorian_utc": "2026-12-07T06:39:27+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991228+00:00"
+      "archived_at": "2026-12-07T10:10:39.142507+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370397,
-      "message_link": "https://t.me/IranintlTV/370397",
-      "text": "صمد پورشه، زندانی سیاسی، با انتشار ویدیویی، از احضار خود به دادسرای عمومی و انقلاب شهرستان بویراحمد خبر داد و گفت جمهوری اسلامی بار دیگر علیه او به اتهام «تبلیغ علیه نظام» پرونده‌سازی کرده است. به گفته او، از تاریخ ۱۴ آذر، پنج روز وقت دارد تا خودش را به شعبه سوم بازپرسی دادگستری معرفی کند.\nپورشه که  اوایل سال جاری برای اجرای حکم ۱۵ ماه حبس بازداشت شده بود، اکنون در مرخصی زندان است.\nاو در این ویدیو تاکید کرد جمهوری اسلامی با زندانی کردن، کشتن و اعدام، نمی‌تواند مقابل خواست مردم برای رسیدن به هدفشان یعنی «آزادی میهن» بایستد.",
+      "message_id": 370398,
+      "message_link": "https://t.me/IranintlTV/370398",
+      "text": "حزب یاشار در بیانیه‌ای در واکنش به اظهارات یسرائیل کاتز، وزیر دفاع اسرائیل، در شبکه اجتماعی ایکس نوشت که گادی آیزنکوت از عملیات نظامی مشترک اسرائیل و آمریکا در ایران حمایت می‌کند.\n\nبر اساس این بیانیه، آیزنکوت موضع خود را به بنیامین نتانیاهو اطلاع داده و در گفت‌وگو با دونالد ترامپ نیز بر حمایت از چنین عملیاتی تاکید کرده است.\n\nاین بیانیه افزود موضع آیزنکوت در این زمینه با دیدگاه نهادهای امنیتی اسرائیل کاملا هماهنگ است و او اجازه نمی‌دهد ملاحظات سیاسی بر امنیت اسرائیل تاثیر بگذارد.\n\nحزب یاشار به رهبری آیزنکوت همچنین اظهارات کاتز درباره درخواست رییس‌جمهوری اسرائیل برای تعویق تشکیل دولت را نادرست خواند.\nhttps://iranintl.com/202612073674",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "13:04:22",
-      "gregorian_utc": "2026-12-07T09:34:22+00:00",
-      "media_type": "video",
-      "media_size_bytes": 9798565,
-      "media_size_human": "9.34 MB",
+      "tehran_time": "13:04:52",
+      "gregorian_utc": "2026-12-07T09:34:52+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 157713,
+      "media_size_human": "154.02 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370397_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370397_video.mp4",
+      "media_local_path": "media/IranintlTV_370398_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370398_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.226315+00:00"
+      "archived_at": "2026-12-07T10:10:39.394575+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508496+00:00"
+      "archived_at": "2026-12-07T10:10:39.646050+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,17 +451,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738305+00:00"
+      "archived_at": "2026-12-07T10:10:39.965859+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16541,
-      "message_link": "https://t.me/zedTV/16541",
-      "text": "ثروت میلیاردرهای جهان با جهش ۲۵ درصدی به رکورد ۱۹.۷ تریلیون دلار رسید.\nتعداد ابرسرمایه‌داران برای نخستین بار در تاریخ از مرز ۳۳۰۰ نفر فراتر رفت.\nتمرکز بی‌سابقه ثروت در دست الیگارشی اقتصادی همزمان با رشد ناچیز دستمزدها.",
+      "message_id": 16544,
+      "message_link": "https://t.me/zedTV/16544",
+      "text": "نتانیاهو در واکنش به اظهارات آیزنکوت: استعفا نخواهیم داد.\nتأکید نخست‌وزیر اسرائیل بر تداوم حضور در قدرت و ادامه نبرد.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "03:36:21",
-      "gregorian_utc": "2026-12-07T00:06:21+00:00",
+      "tehran_time": "10:09:26",
+      "gregorian_utc": "2026-12-07T06:39:26+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991247+00:00"
+      "archived_at": "2026-12-07T10:10:39.142536+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370396,
-      "message_link": "https://t.me/IranintlTV/370396",
-      "text": "🔻شکایت حقوقی باشگاه پرسپولیس در دادگاه عادی مالزی برای دریافت طلب ۳.۴ میلیون دلاری خود، اکنون با واکنش تهدیدآمیز کنفدراسیون فوتبال آسیا روبه‌رو شده است؛ موضوعی که خطر محرومیت از رقابت‌های آسیایی و لغو مجوز حرفه‌ای را برای سرخ‌پوشان و حتی سایر باشگاه‌های ایرانی به همراه دارد.\n\n🔹به گزارش ایسنا، ماجرا از آنجا آغاز شد که پرسپولیس به دلیل تحریم‌های بانکی نتوانست پاداش نایب‌قهرمانی لیگ قهرمانان ۲۰۲۰ را دریافت کند. وکلای باشگاه با این استدلال که پرسپولیس در فهرست تحریم‌های آمریکا (اوفک) قرار ندارد و مالزی تحریم‌های یک‌جانبه را اجرا نمی‌کند، خواستار واریز پول به حساب شرکتی در بانک اسلامی ابوظبی در دبی شدند. \n\n🔹با این حال، ای‌اف‌سی اعلام کرد بانک‌های مالزی برای رعایت تحریم‌های آمریکا، هرگونه پرداخت مستقیم یا غیرمستقیم به اشخاص ایرانی را پرریسک می‌دانند. در نتیجه، باشگاه به دادگاه تجاری مالزی شکایت کرد. هرچند دادگاه بدوی ابتدا به سود پرسپولیس رای داد، دادگاه تجدیدنظر مالزی رسیدگی را متوقف کرد و پرونده را به مسیر دیوان داوری ورزش ارجاع داد.\n\n🔹ادامه این گزارش را در [سایت](https://www.iranintl.com/202612070576) بخوانید.\n\n\n@iranintltvsport",
+      "message_id": 370397,
+      "message_link": "https://t.me/IranintlTV/370397",
+      "text": "صمد پورشه، زندانی سیاسی، با انتشار ویدیویی، از احضار خود به دادسرای عمومی و انقلاب شهرستان بویراحمد خبر داد و گفت جمهوری اسلامی بار دیگر علیه او به اتهام «تبلیغ علیه نظام» پرونده‌سازی کرده است. به گفته او، از تاریخ ۱۴ آذر، پنج روز وقت دارد تا خودش را به شعبه سوم بازپرسی دادگستری معرفی کند.\nپورشه که  اوایل سال جاری برای اجرای حکم ۱۵ ماه حبس بازداشت شده بود، اکنون در مرخصی زندان است.\nاو در این ویدیو تاکید کرد جمهوری اسلامی با زندانی کردن، کشتن و اعدام، نمی‌تواند مقابل خواست مردم برای رسیدن به هدفشان یعنی «آزادی میهن» بایستد.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:59:37",
-      "gregorian_utc": "2026-12-07T09:29:37+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 208534,
-      "media_size_human": "203.65 KB",
+      "tehran_time": "13:04:22",
+      "gregorian_utc": "2026-12-07T09:34:22+00:00",
+      "media_type": "video",
+      "media_size_bytes": 9798565,
+      "media_size_human": "9.34 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370396_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370396_photo.jpg",
+      "media_local_path": "media/IranintlTV_370397_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370397_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265258+00:00"
+      "archived_at": "2026-12-07T10:10:39.394614+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508537+00:00"
+      "archived_at": "2026-12-07T10:10:39.646118+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,17 +523,17 @@
       "media_local_path": "media/Mellig_123913_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123913_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738336+00:00"
+      "archived_at": "2026-12-07T10:10:39.965909+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16540,
-      "message_link": "https://t.me/zedTV/16540",
-      "text": "کانال ۱۲ اسرائیل: فراخوان فوری تمامی نهادهای اسرائیلی برای حمله به جمهوری اسلامی.\nدرخواست برای همراهی آمریکا در عملیات نظامی پیش از تشکیل دولت جدید.",
+      "message_id": 16543,
+      "message_link": "https://t.me/zedTV/16543",
+      "text": "نتانیاهو ارتش را برای حمله به جمهوری اسلامی در وضعیت آماده‌باش کامل قرار داد.\nاهداف شامل حذف مقامات ارشد نظامی و سیاسی و ضربه به تأسیسات انرژی است.\nبرنامه‌ریزی برای عملیات پیش از تشکیل دولت جدید در اسرائیل شدت یافت.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "03:20:45",
-      "gregorian_utc": "2026-12-06T23:50:45+00:00",
+      "tehran_time": "09:36:23",
+      "gregorian_utc": "2026-12-07T06:06:23+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991280+00:00"
+      "archived_at": "2026-12-07T10:10:39.142583+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370395,
-      "message_link": "https://t.me/IranintlTV/370395",
-      "text": "سازمان دفاع مدنی عربستان سعودی اعلام کرد یک پهپاد شامگاه یکشنبه ۱۵ آذر به برج الفیصلیه برخورد کرد و خسارت محدودی بر جای گذاشت. در این حادثه کسی مجروح نشد.\n\nویدیوهای منتشرشده در شبکه‌های اجتماعی آسیب‌دیدگی بخشی از نمای این برج را که یکی از آسمان‌خراش‌های معروف ریاض است، نشان می‌دهد. حوثی‌های یمن، گروه مورد حمایت جمهوری اسلامی، مسئولیت این حمله را بر عهده گرفتند.\n\nدر پی برخورد این پهپاد، خودروهای امدادی در خیابان‌های پایتخت عربستان سعودی مستقر شدند.\n@iranintltv",
+      "message_id": 370396,
+      "message_link": "https://t.me/IranintlTV/370396",
+      "text": "🔻شکایت حقوقی باشگاه پرسپولیس در دادگاه عادی مالزی برای دریافت طلب ۳.۴ میلیون دلاری خود، اکنون با واکنش تهدیدآمیز کنفدراسیون فوتبال آسیا روبه‌رو شده است؛ موضوعی که خطر محرومیت از رقابت‌های آسیایی و لغو مجوز حرفه‌ای را برای سرخ‌پوشان و حتی سایر باشگاه‌های ایرانی به همراه دارد.\n\n🔹به گزارش ایسنا، ماجرا از آنجا آغاز شد که پرسپولیس به دلیل تحریم‌های بانکی نتوانست پاداش نایب‌قهرمانی لیگ قهرمانان ۲۰۲۰ را دریافت کند. وکلای باشگاه با این استدلال که پرسپولیس در فهرست تحریم‌های آمریکا (اوفک) قرار ندارد و مالزی تحریم‌های یک‌جانبه را اجرا نمی‌کند، خواستار واریز پول به حساب شرکتی در بانک اسلامی ابوظبی در دبی شدند. \n\n🔹با این حال، ای‌اف‌سی اعلام کرد بانک‌های مالزی برای رعایت تحریم‌های آمریکا، هرگونه پرداخت مستقیم یا غیرمستقیم به اشخاص ایرانی را پرریسک می‌دانند. در نتیجه، باشگاه به دادگاه تجاری مالزی شکایت کرد. هرچند دادگاه بدوی ابتدا به سود پرسپولیس رای داد، دادگاه تجدیدنظر مالزی رسیدگی را متوقف کرد و پرونده را به مسیر دیوان داوری ورزش ارجاع داد.\n\n🔹ادامه این گزارش را در [سایت](https://www.iranintl.com/202612070576) بخوانید.\n\n\n@iranintltvsport",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:56:42",
-      "gregorian_utc": "2026-12-07T09:26:42+00:00",
-      "media_type": "video",
-      "media_size_bytes": 375113,
-      "media_size_human": "366.32 KB",
+      "tehran_time": "12:59:37",
+      "gregorian_utc": "2026-12-07T09:29:37+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 208534,
+      "media_size_human": "203.65 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370395_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370395_video.mp4",
+      "media_local_path": "media/IranintlTV_370396_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370396_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265378+00:00"
+      "archived_at": "2026-12-07T10:10:39.400786+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508573+00:00"
+      "archived_at": "2026-12-07T10:10:39.646181+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,17 +595,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738362+00:00"
+      "archived_at": "2026-12-07T10:10:39.965957+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16539,
-      "message_link": "https://t.me/zedTV/16539",
-      "text": "ورود ۲۲۰۰ تفنگدار دریایی و ملوان آمریکایی به منطقه با ناوگروه مِیکین آیلند. لشکر ۸۲ هوابرد از مدت‌ها پیش در منطقه مستقر بوده و گزارش‌های جدید تکذیب می‌شود. تقویت حضور نظامی و افزایش آمادگی تهاجمی ایالات متحده در خاورمیانه.",
+      "message_id": 16542,
+      "message_link": "https://t.me/zedTV/16542",
+      "text": "اعتراف وزیر بهداشت به وضعیت بحرانی و وخامت شیوع آنفولانزا در سراسر کشور.\nمیزان ابتلا به بیش از چهار برابر آستانه هشدار رسیده است.\nبحران در نظام سلامت و ناتوانی رژیم در کنترل گسترش بیماری.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "02:52:07",
-      "gregorian_utc": "2026-12-06T23:22:07+00:00",
+      "tehran_time": "09:07:01",
+      "gregorian_utc": "2026-12-07T05:37:01+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991299+00:00"
+      "archived_at": "2026-12-07T10:10:39.142617+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370394,
-      "message_link": "https://t.me/IranintlTV/370394",
-      "text": "ویدیوهای رسیده، بی‌تابی مادر جاویدنام مهرشاد یزدانی را بر سر مزارش در مراسم زادروز او نشان می‌دهد. این معترض ۲۳ ساله،  ۱۹ دی ۴۰۴ در رشت کشته شد.",
+      "message_id": 370395,
+      "message_link": "https://t.me/IranintlTV/370395",
+      "text": "سازمان دفاع مدنی عربستان سعودی اعلام کرد یک پهپاد شامگاه یکشنبه ۱۵ آذر به برج الفیصلیه برخورد کرد و خسارت محدودی بر جای گذاشت. در این حادثه کسی مجروح نشد.\n\nویدیوهای منتشرشده در شبکه‌های اجتماعی آسیب‌دیدگی بخشی از نمای این برج را که یکی از آسمان‌خراش‌های معروف ریاض است، نشان می‌دهد. حوثی‌های یمن، گروه مورد حمایت جمهوری اسلامی، مسئولیت این حمله را بر عهده گرفتند.\n\nدر پی برخورد این پهپاد، خودروهای امدادی در خیابان‌های پایتخت عربستان سعودی مستقر شدند.\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:46:32",
-      "gregorian_utc": "2026-12-07T09:16:32+00:00",
+      "tehran_time": "12:56:42",
+      "gregorian_utc": "2026-12-07T09:26:42+00:00",
       "media_type": "video",
-      "media_size_bytes": 11065076,
-      "media_size_human": "10.55 MB",
+      "media_size_bytes": 375113,
+      "media_size_human": "366.32 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370394_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370394_video.mp4",
+      "media_local_path": "media/IranintlTV_370395_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370395_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265408+00:00"
+      "archived_at": "2026-12-07T10:10:39.400901+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.508611+00:00"
+      "archived_at": "2026-12-07T10:10:39.646242+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,17 +667,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738391+00:00"
+      "archived_at": "2026-12-07T10:10:39.966031+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16538,
-      "message_link": "https://t.me/zedTV/16538",
-      "text": "سنتکام: انهدام جنگنده اف-۱۶ توسط نیروهای خودی.\nفرماندهی مرکزی آمریکا مسئولیت سرنگونی این پرنده نظامی را پذیرفت.",
+      "message_id": 16541,
+      "message_link": "https://t.me/zedTV/16541",
+      "text": "ثروت میلیاردرهای جهان با جهش ۲۵ درصدی به رکورد ۱۹.۷ تریلیون دلار رسید.\nتعداد ابرسرمایه‌داران برای نخستین بار در تاریخ از مرز ۳۳۰۰ نفر فراتر رفت.\nتمرکز بی‌سابقه ثروت در دست الیگارشی اقتصادی همزمان با رشد ناچیز دستمزدها.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "02:36:04",
-      "gregorian_utc": "2026-12-06T23:06:04+00:00",
+      "tehran_time": "03:36:21",
+      "gregorian_utc": "2026-12-07T00:06:21+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991315+00:00"
+      "archived_at": "2026-12-07T10:10:39.142644+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370393,
-      "message_link": "https://t.me/IranintlTV/370393",
-      "text": "یسرائیل کاتز، وزیر دفاع اسرائیل، در پیامی در ایکس نوشت که آیزنکوت برای جلوگیری از احتمال حمله مشترک اسرائیل و آمریکا به ایران، در اعلام موفقیت خود برای تشکیل دولت شتاب کرده است.\n\nکاتز گفت با آغاز به کار دولتی متکی به حمایت احزاب عرب حامی تروریسم، امکان چنین حمله‌ای به‌طور کامل از بین خواهد رفت و شهروندان اسرائیل با خطراتی بی‌سابقه روبه‌رو خواهند شد.\n\nاو افزود جمعه گذشته همراه با روسای نهادهای امنیتی، آیزنکوت را از شدت تهدیدها و گزینه‌های موجود مطلع کرده و رییس‌جمهوری اسرائیل نیز خواستار تعویق تشکیل دولت شده بود.\n\nکاتز تصمیم آیزنکوت را ناشی از نگرانی درباره از دست رفتن حمایت نمایندگان عرب کنست پس از حمله احتمالی به ایران دانست و گفت ملاحظات سیاسی بر ضرورت‌های امنیتی غلبه کرده است.\n\nاو همچنین نمایندگانی را که به چنین دولتی رای دهند، مستقیما مسئول پیامدهای امنیتی آن دانست.\nhttps://iranintl.com/202612079773",
+      "message_id": 370394,
+      "message_link": "https://t.me/IranintlTV/370394",
+      "text": "ویدیوهای رسیده، بی‌تابی مادر جاویدنام مهرشاد یزدانی را بر سر مزارش در مراسم زادروز او نشان می‌دهد. این معترض ۲۳ ساله،  ۱۹ دی ۴۰۴ در رشت کشته شد.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:32:07",
-      "gregorian_utc": "2026-12-07T09:02:07+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 165166,
-      "media_size_human": "161.29 KB",
+      "tehran_time": "12:46:32",
+      "gregorian_utc": "2026-12-07T09:16:32+00:00",
+      "media_type": "video",
+      "media_size_bytes": 11065076,
+      "media_size_human": "10.55 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370393_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370393_photo.jpg",
+      "media_local_path": "media/IranintlTV_370394_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370394_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265494+00:00"
+      "archived_at": "2026-12-07T10:10:39.400948+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-07T10:01:06.508658+00:00"
+      "archived_at": "2026-12-07T10:10:39.646318+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,17 +739,17 @@
       "media_local_path": "media/Mellig_123910_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123910_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738424+00:00"
+      "archived_at": "2026-12-07T10:10:39.966093+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16537,
-      "message_link": "https://t.me/zedTV/16537",
-      "text": "افشای غارت اموال در سازمان اوقاف مشهد؛ فساد مالی گسترده تحت پوشش دین.\nدر حالی که برگزاری کنسرت ممنوع است، چپاول ثروت موقوفات توسط مقامات ادامه دارد.\nریاکاری سیستماتیک رژیم در برخورد با حقوق شهروندی و منابع ملی.",
+      "message_id": 16540,
+      "message_link": "https://t.me/zedTV/16540",
+      "text": "کانال ۱۲ اسرائیل: فراخوان فوری تمامی نهادهای اسرائیلی برای حمله به جمهوری اسلامی.\nدرخواست برای همراهی آمریکا در عملیات نظامی پیش از تشکیل دولت جدید.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "02:06:53",
-      "gregorian_utc": "2026-12-06T22:36:53+00:00",
+      "tehran_time": "03:20:45",
+      "gregorian_utc": "2026-12-06T23:50:45+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991330+00:00"
+      "archived_at": "2026-12-07T10:10:39.142668+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370392,
-      "message_link": "https://t.me/IranintlTV/370392",
-      "text": "در پی شیوع گسترده آنفلوانزا در ایران، دانش‌آموزان و والدین در پیام‌هایی به ایران‌اینترنشنال از نبود امکانات گرمایشی، سرمای کلاس‌های درس و تداوم آموزش حضوری انتقاد کردند.\n\nشماری از دانش‌آموزان نیز از ابتلای خود و هم‌کلاسی‌هایشان و هزینه‌های سنگین درمان گفتند و بی‌توجهی مسئولان به سلامت دانش‌آموزان را مورد انتقاد قرار دادند.\n\nجزییات بیشتر با بهاران آزادی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 370393,
+      "message_link": "https://t.me/IranintlTV/370393",
+      "text": "یسرائیل کاتز، وزیر دفاع اسرائیل، در پیامی در ایکس نوشت که آیزنکوت برای جلوگیری از احتمال حمله مشترک اسرائیل و آمریکا به ایران، در اعلام موفقیت خود برای تشکیل دولت شتاب کرده است.\n\nکاتز گفت با آغاز به کار دولتی متکی به حمایت احزاب عرب حامی تروریسم، امکان چنین حمله‌ای به‌طور کامل از بین خواهد رفت و شهروندان اسرائیل با خطراتی بی‌سابقه روبه‌رو خواهند شد.\n\nاو افزود جمعه گذشته همراه با روسای نهادهای امنیتی، آیزنکوت را از شدت تهدیدها و گزینه‌های موجود مطلع کرده و رییس‌جمهوری اسرائیل نیز خواستار تعویق تشکیل دولت شده بود.\n\nکاتز تصمیم آیزنکوت را ناشی از نگرانی درباره از دست رفتن حمایت نمایندگان عرب کنست پس از حمله احتمالی به ایران دانست و گفت ملاحظات سیاسی بر ضرورت‌های امنیتی غلبه کرده است.\n\nاو همچنین نمایندگانی را که به چنین دولتی رای دهند، مستقیما مسئول پیامدهای امنیتی آن دانست.\nhttps://iranintl.com/202612079773",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:22:29",
-      "gregorian_utc": "2026-12-07T08:52:29+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2325048,
-      "media_size_human": "2.22 MB",
+      "tehran_time": "12:32:07",
+      "gregorian_utc": "2026-12-07T09:02:07+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 165166,
+      "media_size_human": "161.29 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370392_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370392_video.mp4",
+      "media_local_path": "media/IranintlTV_370393_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370393_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265545+00:00"
+      "archived_at": "2026-12-07T10:10:39.401100+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508706+00:00"
+      "archived_at": "2026-12-07T10:10:39.646398+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,17 +811,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-07T10:01:06.738457+00:00"
+      "archived_at": "2026-12-07T10:10:39.966151+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16536,
-      "message_link": "https://t.me/zedTV/16536",
-      "text": "گزارش‌ها از اعزام ۳۰۰۰ نیروی لشکر ۸۲ هوابرد آمریکا به خاورمیانه.\nتقویت حضور نظامی ایالات متحده در منطقه.\nاستقرار نیروهای واکنش سریع ارتش آمریکا در خاورمیانه کلید خورد.",
+      "message_id": 16539,
+      "message_link": "https://t.me/zedTV/16539",
+      "text": "ورود ۲۲۰۰ تفنگدار دریایی و ملوان آمریکایی به منطقه با ناوگروه مِیکین آیلند. لشکر ۸۲ هوابرد از مدت‌ها پیش در منطقه مستقر بوده و گزارش‌های جدید تکذیب می‌شود. تقویت حضور نظامی و افزایش آمادگی تهاجمی ایالات متحده در خاورمیانه.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "01:22:19",
-      "gregorian_utc": "2026-12-06T21:52:19+00:00",
+      "tehran_time": "02:52:07",
+      "gregorian_utc": "2026-12-06T23:22:07+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991345+00:00"
+      "archived_at": "2026-12-07T10:10:39.142697+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370391,
-      "message_link": "https://t.me/IranintlTV/370391",
-      "text": "هم‌زمان با برگزاری هفته صلح در اسلو، نشستی با محوریت وضعیت حقوق بشر در ایران برگزار شد. بررسی اعدام‌ها، شکنجه و راهکارهای حقوقی برای پاسخگو کردن عاملان نقض حقوق بشر و تحقق عدالت برای قربانیان، از محورهای این نشست بود.\n\nگزارش مهران عباسیان، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 370392,
+      "message_link": "https://t.me/IranintlTV/370392",
+      "text": "در پی شیوع گسترده آنفلوانزا در ایران، دانش‌آموزان و والدین در پیام‌هایی به ایران‌اینترنشنال از نبود امکانات گرمایشی، سرمای کلاس‌های درس و تداوم آموزش حضوری انتقاد کردند.\n\nشماری از دانش‌آموزان نیز از ابتلای خود و هم‌کلاسی‌هایشان و هزینه‌های سنگین درمان گفتند و بی‌توجهی مسئولان به سلامت دانش‌آموزان را مورد انتقاد قرار دادند.\n\nجزییات بیشتر با بهاران آزادی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:19:50",
-      "gregorian_utc": "2026-12-07T08:49:50+00:00",
+      "tehran_time": "12:22:29",
+      "gregorian_utc": "2026-12-07T08:52:29+00:00",
       "media_type": "video",
-      "media_size_bytes": 2282127,
-      "media_size_human": "2.18 MB",
+      "media_size_bytes": 2325048,
+      "media_size_human": "2.22 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370391_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370391_video.mp4",
+      "media_local_path": "media/IranintlTV_370392_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370392_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265586+00:00"
+      "archived_at": "2026-12-07T10:10:39.401214+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508794+00:00"
+      "archived_at": "2026-12-07T10:10:39.646559+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,17 +883,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738486+00:00"
+      "archived_at": "2026-12-07T10:10:39.966202+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16535,
-      "message_link": "https://t.me/zedTV/16535",
-      "text": "گسترش اعتراضات در بیروت؛ درگیری شدید میان حامیان حزب‌الله و ارتش لبنان. تعطیلی تمامی مدارس و ادارات پایتخت و اعلام وضعیت اضطراری در برخی مناطق. وخامت لحظه‌ای اوضاع امنیتی در پی تنش‌های گسترده در لبنان.",
+      "message_id": 16538,
+      "message_link": "https://t.me/zedTV/16538",
+      "text": "سنتکام: انهدام جنگنده اف-۱۶ توسط نیروهای خودی.\nفرماندهی مرکزی آمریکا مسئولیت سرنگونی این پرنده نظامی را پذیرفت.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "01:22:09",
-      "gregorian_utc": "2026-12-06T21:52:09+00:00",
+      "tehran_time": "02:36:04",
+      "gregorian_utc": "2026-12-06T23:06:04+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991358+00:00"
+      "archived_at": "2026-12-07T10:10:39.142721+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370390,
-      "message_link": "https://t.me/IranintlTV/370390",
-      "text": "گادی آیزنکوت پس از هفته‌ها رایزنی از تشکیل ائتلافی متشکل از احزاب میانه‌رو، راست‌گرا و چپ‌گرا خبر داد و رسما این موضوع را به رییس‌جمهوری اسرائیل اعلام کرد.\n\nجزییات بیشتر با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 370391,
+      "message_link": "https://t.me/IranintlTV/370391",
+      "text": "هم‌زمان با برگزاری هفته صلح در اسلو، نشستی با محوریت وضعیت حقوق بشر در ایران برگزار شد. بررسی اعدام‌ها، شکنجه و راهکارهای حقوقی برای پاسخگو کردن عاملان نقض حقوق بشر و تحقق عدالت برای قربانیان، از محورهای این نشست بود.\n\nگزارش مهران عباسیان، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "12:00:27",
-      "gregorian_utc": "2026-12-07T08:30:27+00:00",
+      "tehran_time": "12:19:50",
+      "gregorian_utc": "2026-12-07T08:49:50+00:00",
       "media_type": "video",
-      "media_size_bytes": 2417008,
-      "media_size_human": "2.31 MB",
+      "media_size_bytes": 2282127,
+      "media_size_human": "2.18 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370390_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370390_video.mp4",
+      "media_local_path": "media/IranintlTV_370391_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370391_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265623+00:00"
+      "archived_at": "2026-12-07T10:10:39.401291+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508828+00:00"
+      "archived_at": "2026-12-07T10:10:39.646619+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,17 +955,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738512+00:00"
+      "archived_at": "2026-12-07T10:10:39.966249+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16534,
-      "message_link": "https://t.me/zedTV/16534",
-      "text": "نبویان شروط رژیم برای مذاکره را اعلام کرد: رفع محاصره و آزادسازی فوری دارایی‌ها.\nلغو کامل تحریم‌ها و اعلام پایان جنگ در لیست مطالبات تهران قرار دارد.\nاصرار مقامات بر شروط حداکثری در سایه فشارهای بین‌المللی ادامه دارد.",
+      "message_id": 16537,
+      "message_link": "https://t.me/zedTV/16537",
+      "text": "افشای غارت اموال در سازمان اوقاف مشهد؛ فساد مالی گسترده تحت پوشش دین.\nدر حالی که برگزاری کنسرت ممنوع است، چپاول ثروت موقوفات توسط مقامات ادامه دارد.\nریاکاری سیستماتیک رژیم در برخورد با حقوق شهروندی و منابع ملی.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "01:21:58",
-      "gregorian_utc": "2026-12-06T21:51:58+00:00",
+      "tehran_time": "02:06:53",
+      "gregorian_utc": "2026-12-06T22:36:53+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991374+00:00"
+      "archived_at": "2026-12-07T10:10:39.142749+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370389,
-      "message_link": "https://t.me/IranintlTV/370389",
-      "text": "🎧نسخه صوتی اخبار بامدادی | دوشنبه ۱۶ آذر\n@iranintlTV",
+      "message_id": 370390,
+      "message_link": "https://t.me/IranintlTV/370390",
+      "text": "گادی آیزنکوت پس از هفته‌ها رایزنی از تشکیل ائتلافی متشکل از احزاب میانه‌رو، راست‌گرا و چپ‌گرا خبر داد و رسما این موضوع را به رییس‌جمهوری اسرائیل اعلام کرد.\n\nجزییات بیشتر با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "11:55:51",
-      "gregorian_utc": "2026-12-07T08:25:51+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 30105890,
-      "media_size_human": "28.71 MB",
+      "tehran_time": "12:00:27",
+      "gregorian_utc": "2026-12-07T08:30:27+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2417008,
+      "media_size_human": "2.31 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370389_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370389_audio.mp3",
+      "media_local_path": "media/IranintlTV_370390_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370390_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265659+00:00"
+      "archived_at": "2026-12-07T10:10:39.401353+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.508893+00:00"
+      "archived_at": "2026-12-07T10:10:39.646726+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,17 +1027,17 @@
       "media_local_path": "media/Mellig_123906_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123906_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.738535+00:00"
+      "archived_at": "2026-12-07T10:10:39.966291+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16533,
-      "message_link": "https://t.me/zedTV/16533",
-      "text": "♦️ ترامپ: هر کسی به آمریکا و آمریکایی‌ها حمله کند، او را یافته و از بین خواهیم برد.\n♦️ تأکید رئیس‌جمهور آمریکا بر تعقیب و نابودی قطعی مهاجمان تحت هر شرایطی.",
+      "message_id": 16536,
+      "message_link": "https://t.me/zedTV/16536",
+      "text": "گزارش‌ها از اعزام ۳۰۰۰ نیروی لشکر ۸۲ هوابرد آمریکا به خاورمیانه.\nتقویت حضور نظامی ایالات متحده در منطقه.\nاستقرار نیروهای واکنش سریع ارتش آمریکا در خاورمیانه کلید خورد.",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "01:07:16",
-      "gregorian_utc": "2026-12-06T21:37:16+00:00",
+      "tehran_time": "01:22:19",
+      "gregorian_utc": "2026-12-06T21:52:19+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:05.991388+00:00"
+      "archived_at": "2026-12-07T10:10:39.142773+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370388,
-      "message_link": "https://t.me/IranintlTV/370388",
-      "text": "🔻انتشار گزارش تفصیلی ۹۵۸ صفحه‌ای لیگ برتر انگلیس درباره تخلفات مالی ۸۳۰ میلیون پوندی منچسترسیتی، اندی برنهام، نخست‌وزیر بریتانیا، را به دلیل ارتباط نزدیک با مدیران این باشگاه زیر فشار شدید سیاسی قرار داده است.\n\n🔹بر اساس این گزارش، خلدون المبارک، از مدیران ارشد منچسترسیتی، که پیش‌تر دیدارهای متعددی با برنهام در دوران شهرداری منچستر داشته، به مشارکت فعال در پنهان‌سازی وجوه مخفی از طریق «قراردادهای صوری» متهم شده است. همچنین، سایر مدیران ارشد این باشگاه متهم‌اند که به کمیسیون مستقل تحقیقات دروغ گفته‌اند.\n\n🔹این در حالی است که پیش‌تر فاش شده بود برنهام دست‌کم ۱۴ بار با مدیران ارشد این باشگاه دیدار کرده است؛ رقمی که دو برابر آمار اعلام‌شده قبلی است.\n\n🔹نمایندگان حزب محافظه‌کار و حزب «اصلاح بریتانیا» با انتقاد از این روابط، از نخست‌وزیر خواستند فورا جزئیات و صورت‌جلسه تمامی این نشست‌ها را منتشر کند. مخالفان تاکید می‌کنند که برنهام باید روشن کند در این دیدارها چه گذشته و از چه کسانی حمایت می‌کند.\n\n🔹[جزئیات بیشتر](https://www.iranintl.com/202612075115) \n\n@iranintltvsport",
+      "message_id": 370389,
+      "message_link": "https://t.me/IranintlTV/370389",
+      "text": "🎧نسخه صوتی اخبار بامدادی | دوشنبه ۱۶ آذر\n@iranintlTV",
       "shamsi_date": "1405/09/16",
-      "tehran_time": "11:55:41",
-      "gregorian_utc": "2026-12-07T08:25:41+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 160232,
-      "media_size_human": "156.48 KB",
+      "tehran_time": "11:55:51",
+      "gregorian_utc": "2026-12-07T08:25:51+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 30105890,
+      "media_size_human": "28.71 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370388_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370388_photo.jpg",
+      "media_local_path": "media/IranintlTV_370389_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370389_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-07T10:01:06.265776+00:00"
+      "archived_at": "2026-12-07T10:10:39.401411+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.508909+00:00"
+      "archived_at": "2026-12-07T10:10:39.646756+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-07T10:01:06.738550+00:00"
+      "archived_at": "2026-12-07T10:10:39.966319+00:00"
     }
   ]
 }
