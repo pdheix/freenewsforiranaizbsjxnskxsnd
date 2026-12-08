@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T21:32:25.994684+00:00",
-  "shamsi_generated": "1405/09/17 21:32:25 تهران",
+  "generated_at": "2026-12-08T21:43:37.335940+00:00",
+  "shamsi_generated": "1405/09/17 21:43:37 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313478+00:00"
+      "archived_at": "2026-12-08T21:40:36.703396+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370653,
-      "message_link": "https://t.me/IranintlTV/370653",
-      "text": "",
+      "message_id": 370654,
+      "message_link": "https://t.me/IranintlTV/370654",
+      "text": "یک شهروند با انتشار ویدیویی برای حمیدرضا روحی و نوید افکاری، دو معترض کشته‌شده، بذر بلوط می‌کارد.\n﻿روحی،  ۲۷ آبان ۱۴۰۱ در جریان خیزش مهسا کشته شد و افکاری را ۲۲ شهریور ۱۳۹۹ در زندان عادل‌آباد شیراز اعدام کردند.",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:52:55",
-      "gregorian_utc": "2026-12-08T21:22:55+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.572496+00:00"
+      "tehran_time": "01:04:48",
+      "gregorian_utc": "2026-12-08T21:34:48+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4447433,
+      "media_size_human": "4.24 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/IranintlTV_370654_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370654_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-08T21:40:37.109487+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76865_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833032+00:00"
+      "archived_at": "2026-12-08T21:40:37.535427+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-08T21:30:46.101704+00:00"
+      "archived_at": "2026-12-08T21:40:37.958061+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313525+00:00"
+      "archived_at": "2026-12-08T21:40:36.703445+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370652,
-      "message_link": "https://t.me/IranintlTV/370652",
-      "text": "در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.\nبهترین بازیکن و مربی ۲۰۲۶ را هم شما انتخاب کنید.",
+      "message_id": 370653,
+      "message_link": "https://t.me/IranintlTV/370653",
+      "text": "",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:52:49",
-      "gregorian_utc": "2026-12-08T21:22:49+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 164778,
-      "media_size_human": "160.92 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370652_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370652_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.572584+00:00"
+      "tehran_time": "00:52:55",
+      "gregorian_utc": "2026-12-08T21:22:55+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-08T21:40:37.109524+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833104+00:00"
+      "archived_at": "2026-12-08T21:40:37.535502+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-08T21:30:46.101750+00:00"
+      "archived_at": "2026-12-08T21:40:37.958107+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313557+00:00"
+      "archived_at": "2026-12-08T21:40:36.703478+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370651,
-      "message_link": "https://t.me/IranintlTV/370651",
-      "text": "میعاد ملکی، رییس پیشین دفتر هدف‌گذاری تحریم‌های وزارت خزانه‌داری آمریکا، گفت تحریم‌های جدید آمریکا علاوه بر محدود کردن دسترسی جمهوری اسلامی به منابع ارزی، شرکت‌هایی را که سال‌ها به حکومت در دور زدن تحریم‌ها کمک کرده‌اند، از دسترس آن خارج می‌کند.\n\nاو گفت حتی در صورت رفع محاصره نظامی یا دستیابی به توافق، جمهوری اسلامی برای ازسرگیری فروش نفت با مشکل مواجه خواهد شد. ملکی با اشاره به نزدیک شدن درآمد ارزی جمهوری اسلامی به صفر، گفت احتمالا در صد روز آینده ارزش ریال با شدت بیشتری کاهش خواهد یافت.\n@iranintltv",
+      "message_id": 370652,
+      "message_link": "https://t.me/IranintlTV/370652",
+      "text": "در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.\nبهترین بازیکن و مربی ۲۰۲۶ را هم شما انتخاب کنید.",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:51:17",
-      "gregorian_utc": "2026-12-08T21:21:17+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4116501,
-      "media_size_human": "3.93 MB",
+      "tehran_time": "00:52:49",
+      "gregorian_utc": "2026-12-08T21:22:49+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 164778,
+      "media_size_human": "160.92 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370651_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370651_video.mp4",
+      "media_local_path": "media/IranintlTV_370652_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370652_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.572726+00:00"
+      "archived_at": "2026-12-08T21:40:37.109579+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.833164+00:00"
+      "archived_at": "2026-12-08T21:40:37.535565+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_123979_sticker.webp",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123979_sticker.webp",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.101807+00:00"
+      "archived_at": "2026-12-08T21:40:37.958161+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313589+00:00"
+      "archived_at": "2026-12-08T21:40:36.703518+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370650,
-      "message_link": "https://t.me/IranintlTV/370650",
-      "text": "وزارت خارجه قطر سه‌شنبه ۱۷ آذر اعلام کرد در پی هدف قرار گرفتن کشتی حامل گاز طبیعی مایع «ام صلال» از سوی جمهوری اسلامی، دو نامه با محتوای یکسان به دبیرکل سازمان ملل متحد و رییس شورای امنیت ارسال کرده است.\n\nقطر این حمله را به‌شدت محکوم کرد و آن را «اقدامی خصمانه»، «نقض آشکار قوانین بین‌المللی و منشور سازمان ملل» و تهدیدی جدی برای امنیت دریانوردی، آزادی تجارت بین‌المللی و ثبات تامین انرژی جهان دانست.\n\nدوحه تاکید کرد این حمله موجب تشدید تنش‌ها شده و تلاش‌ها برای برقراری امنیت و ثبات در منطقه را تضعیف می‌کند. \n\nقطر از جمهوری اسلامی خواست فورا تمام اقدامات خصمانه علیه کشورهای همسایه، منابع و منافع آن‌ها را متوقف کند و تاکید کرد حق اتخاذ تمامی تدابیر لازم برای حفاظت از امنیت، منافع و منابع خود را محفوظ می‌داند.\n\nقطر همچنین خواستار انتشار این دو نامه به‌عنوان اسناد شورای امنیت شد.\nhttps://iranintl.com/202612082178",
+      "message_id": 370651,
+      "message_link": "https://t.me/IranintlTV/370651",
+      "text": "میعاد ملکی، رییس پیشین دفتر هدف‌گذاری تحریم‌های وزارت خزانه‌داری آمریکا، گفت تحریم‌های جدید آمریکا علاوه بر محدود کردن دسترسی جمهوری اسلامی به منابع ارزی، شرکت‌هایی را که سال‌ها به حکومت در دور زدن تحریم‌ها کمک کرده‌اند، از دسترس آن خارج می‌کند.\n\nاو گفت حتی در صورت رفع محاصره نظامی یا دستیابی به توافق، جمهوری اسلامی برای ازسرگیری فروش نفت با مشکل مواجه خواهد شد. ملکی با اشاره به نزدیک شدن درآمد ارزی جمهوری اسلامی به صفر، گفت احتمالا در صد روز آینده ارزش ریال با شدت بیشتری کاهش خواهد یافت.\n@iranintltv",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:24:54",
-      "gregorian_utc": "2026-12-08T20:54:54+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 118874,
-      "media_size_human": "116.09 KB",
+      "tehran_time": "00:51:17",
+      "gregorian_utc": "2026-12-08T21:21:17+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4116501,
+      "media_size_human": "3.93 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370650_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370650_photo.jpg",
+      "media_local_path": "media/IranintlTV_370651_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370651_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.572871+00:00"
+      "archived_at": "2026-12-08T21:40:37.109705+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.833191+00:00"
+      "archived_at": "2026-12-08T21:40:37.535595+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.101862+00:00"
+      "archived_at": "2026-12-08T21:40:37.958220+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313617+00:00"
+      "archived_at": "2026-12-08T21:40:36.703548+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370649,
-      "message_link": "https://t.me/IranintlTV/370649",
-      "text": "یک شهروند با ارسال ویدیویی در خصوص گرانی دارو در ایران می‌گوید یک بسته قرص کنکور برای بیماری‌های قلب را به قیمت سه میلیون و ۷۴۰ هزار تومان خریده است.",
+      "message_id": 370650,
+      "message_link": "https://t.me/IranintlTV/370650",
+      "text": "وزارت خارجه قطر سه‌شنبه ۱۷ آذر اعلام کرد در پی هدف قرار گرفتن کشتی حامل گاز طبیعی مایع «ام صلال» از سوی جمهوری اسلامی، دو نامه با محتوای یکسان به دبیرکل سازمان ملل متحد و رییس شورای امنیت ارسال کرده است.\n\nقطر این حمله را به‌شدت محکوم کرد و آن را «اقدامی خصمانه»، «نقض آشکار قوانین بین‌المللی و منشور سازمان ملل» و تهدیدی جدی برای امنیت دریانوردی، آزادی تجارت بین‌المللی و ثبات تامین انرژی جهان دانست.\n\nدوحه تاکید کرد این حمله موجب تشدید تنش‌ها شده و تلاش‌ها برای برقراری امنیت و ثبات در منطقه را تضعیف می‌کند. \n\nقطر از جمهوری اسلامی خواست فورا تمام اقدامات خصمانه علیه کشورهای همسایه، منابع و منافع آن‌ها را متوقف کند و تاکید کرد حق اتخاذ تمامی تدابیر لازم برای حفاظت از امنیت، منافع و منابع خود را محفوظ می‌داند.\n\nقطر همچنین خواستار انتشار این دو نامه به‌عنوان اسناد شورای امنیت شد.\nhttps://iranintl.com/202612082178",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:04:13",
-      "gregorian_utc": "2026-12-08T20:34:13+00:00",
-      "media_type": "video",
-      "media_size_bytes": 6910643,
-      "media_size_human": "6.59 MB",
+      "tehran_time": "00:24:54",
+      "gregorian_utc": "2026-12-08T20:54:54+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 118874,
+      "media_size_human": "116.09 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370649_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370649_video.mp4",
+      "media_local_path": "media/IranintlTV_370650_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370650_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.572910+00:00"
+      "archived_at": "2026-12-08T21:40:37.109847+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833335+00:00"
+      "archived_at": "2026-12-08T21:40:37.535738+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.101908+00:00"
+      "archived_at": "2026-12-08T21:40:37.958275+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313647+00:00"
+      "archived_at": "2026-12-08T21:40:36.703584+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370648,
-      "message_link": "https://t.me/IranintlTV/370648",
-      "text": "هرانا گزارش داد اسماعیل دولت‌آبادی‌نژاد و فردی با نام خانوادگی رمضانی‌پور، از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، از سوی شعبه اول دادگاه انقلاب مشهد به اعدام محکوم شده‌اند.\n\nبر اساس این گزارش، شعبه اول دادگاه انقلاب مشهد به ریاست قاضی غلامرضا اکبری این دو زندانی را در ارتباط با دی‌ماه ۱۴۰۴ و از بابت اتهام‌هایی از جمله اقدام علیه امنیت کشور و تخریب اموال عمومی به اعدام محکوم کرده است.\n\nیک منبع مطلع به هرانا گفته است حکم این دو زندانی پیش‌تر صادر و به آن‌ها ابلاغ شده است. به گزارش هرانا، اسماعیل دولت‌آبادی‌نژاد و رمضانی‌پور در پرونده‌ای مشترک با ابراهیم دولت‌آبادی‌نژاد، مهدی رسولی و محمدرضا میری محاکمه شده بودند؛ سه زندانی که اردیبهشت‌ماه امسال اعدام شدند.\n\nبر اساس این گزارش، اسماعیل دولت‌آبادی‌نژاد برادر ابراهیم دولت‌آبادی‌نژاد و رمضانی‌پور برادر همسر او است.\nhttps://iranintl.com/202612085531",
+      "message_id": 370649,
+      "message_link": "https://t.me/IranintlTV/370649",
+      "text": "یک شهروند با ارسال ویدیویی در خصوص گرانی دارو در ایران می‌گوید یک بسته قرص کنکور برای بیماری‌های قلب را به قیمت سه میلیون و ۷۴۰ هزار تومان خریده است.",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:00:02",
-      "gregorian_utc": "2026-12-08T20:30:02+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 141862,
-      "media_size_human": "138.54 KB",
+      "tehran_time": "00:04:13",
+      "gregorian_utc": "2026-12-08T20:34:13+00:00",
+      "media_type": "video",
+      "media_size_bytes": 6910643,
+      "media_size_human": "6.59 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370648_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370648_photo.jpg",
+      "media_local_path": "media/IranintlTV_370649_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370649_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.573045+00:00"
+      "archived_at": "2026-12-08T21:40:37.109890+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833373+00:00"
+      "archived_at": "2026-12-08T21:40:37.535784+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.101968+00:00"
+      "archived_at": "2026-12-08T21:40:37.958356+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313672+00:00"
+      "archived_at": "2026-12-08T21:40:36.703613+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370647,
-      "message_link": "https://t.me/IranintlTV/370647",
-      "text": "مادر، پدر و خواهر محسن شکاری، معترض اعدام‌شده اعتراضات ۱۴۰۱، سه‌شنبه ۱۷ آذر، هم‌زمان با چهارمین سالگرد اعدام او، بر سر مزارش در بهشت زهرای تهران حاضر شدند.\nمحسن شکاری، ۲۳ ساله، در جریان اعتراضات پاییز ۱۴۰۱ در تهران بازداشت شد. دادگاه انقلاب تهران او را به دلیل بستن خیابان ستارخان و به اتهام مجروح کردن یکی از نیروهای بسیج، به «محاربه» متهم کرد. نخستین جلسه دادگاه شکاری ۱۰ آبان برگزار و ۲۹ آبان حکم اعدام او صادر شد. از زمان صدور حکم تا تایید آن در دیوان عالی کشور و اجرای آن، تنها ۱۸ روز گذشت و جمهوری اسلامی بامداد ۱۷ آذر او را اعدام کرد. پیکر بی‌جان محسن را روز بعد، در فضایی به‌شدت امنیتی و با حضور شمار محدودی از اعضای خانواده و بستگانش در بهشت زهرای تهران به خاک سپردند. او نخستین معترض اعدام‌شده در جریان این اعتراضات بود.\nhttps://iranintl.com/202612080435",
-      "shamsi_date": "1405/09/17",
-      "tehran_time": "23:58:54",
-      "gregorian_utc": "2026-12-08T20:28:54+00:00",
+      "message_id": 370648,
+      "message_link": "https://t.me/IranintlTV/370648",
+      "text": "هرانا گزارش داد اسماعیل دولت‌آبادی‌نژاد و فردی با نام خانوادگی رمضانی‌پور، از بازداشت‌شدگان انقلاب ملی دی‌ماه ۱۴۰۴، از سوی شعبه اول دادگاه انقلاب مشهد به اعدام محکوم شده‌اند.\n\nبر اساس این گزارش، شعبه اول دادگاه انقلاب مشهد به ریاست قاضی غلامرضا اکبری این دو زندانی را در ارتباط با دی‌ماه ۱۴۰۴ و از بابت اتهام‌هایی از جمله اقدام علیه امنیت کشور و تخریب اموال عمومی به اعدام محکوم کرده است.\n\nیک منبع مطلع به هرانا گفته است حکم این دو زندانی پیش‌تر صادر و به آن‌ها ابلاغ شده است. به گزارش هرانا، اسماعیل دولت‌آبادی‌نژاد و رمضانی‌پور در پرونده‌ای مشترک با ابراهیم دولت‌آبادی‌نژاد، مهدی رسولی و محمدرضا میری محاکمه شده بودند؛ سه زندانی که اردیبهشت‌ماه امسال اعدام شدند.\n\nبر اساس این گزارش، اسماعیل دولت‌آبادی‌نژاد برادر ابراهیم دولت‌آبادی‌نژاد و رمضانی‌پور برادر همسر او است.\nhttps://iranintl.com/202612085531",
+      "shamsi_date": "1405/09/18",
+      "tehran_time": "00:00:02",
+      "gregorian_utc": "2026-12-08T20:30:02+00:00",
       "media_type": "photo",
-      "media_size_bytes": 227350,
-      "media_size_human": "222.02 KB",
+      "media_size_bytes": 141862,
+      "media_size_human": "138.54 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370647_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370647_photo.jpg",
+      "media_local_path": "media/IranintlTV_370648_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370648_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.573157+00:00"
+      "archived_at": "2026-12-08T21:40:37.110016+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833432+00:00"
+      "archived_at": "2026-12-08T21:40:37.535850+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": "media/Mellig_123975_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123975_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.102021+00:00"
+      "archived_at": "2026-12-08T21:40:37.958412+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313714+00:00"
+      "archived_at": "2026-12-08T21:40:36.703659+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370646,
-      "message_link": "https://t.me/IranintlTV/370646",
-      "text": "خبرگزاری تسنیم، وابسته به سپاه پاسداران، سه‌شنبه ۱۷ آذر به نقل از یک «منبع آگاه» نوشت «اتهام‌زنی وزارت خارجه قطر به جمهوری اسلامی درباره حمله به شناور ام‌الصلال» در خلیج فارس، «مغایر با اصل حسن همجواری و غیرقابل قبول» است.\n\nخبرگزاری تسنیم به نقل از این منبع آگاه نوشت برخی کشورهای منطقه به جای پاسخگویی درباره «همراهی با متجاوزان»، با تبعیت از سنتکام در جهت «تداوم ناامنی در تنگه هرمز» عمل می‌کنند.\n\nاین رسانه وابسته به سپاه افزود که برای ما «پذیرفتنی نیست که برخی کشورهای همسایه از جمله قطر، به جای پاسخگویی، با آمریکا همکاری می‌کنند.»\nhttps://iranintl.com/202612087413",
+      "message_id": 370647,
+      "message_link": "https://t.me/IranintlTV/370647",
+      "text": "مادر، پدر و خواهر محسن شکاری، معترض اعدام‌شده اعتراضات ۱۴۰۱، سه‌شنبه ۱۷ آذر، هم‌زمان با چهارمین سالگرد اعدام او، بر سر مزارش در بهشت زهرای تهران حاضر شدند.\nمحسن شکاری، ۲۳ ساله، در جریان اعتراضات پاییز ۱۴۰۱ در تهران بازداشت شد. دادگاه انقلاب تهران او را به دلیل بستن خیابان ستارخان و به اتهام مجروح کردن یکی از نیروهای بسیج، به «محاربه» متهم کرد. نخستین جلسه دادگاه شکاری ۱۰ آبان برگزار و ۲۹ آبان حکم اعدام او صادر شد. از زمان صدور حکم تا تایید آن در دیوان عالی کشور و اجرای آن، تنها ۱۸ روز گذشت و جمهوری اسلامی بامداد ۱۷ آذر او را اعدام کرد. پیکر بی‌جان محسن را روز بعد، در فضایی به‌شدت امنیتی و با حضور شمار محدودی از اعضای خانواده و بستگانش در بهشت زهرای تهران به خاک سپردند. او نخستین معترض اعدام‌شده در جریان این اعتراضات بود.\nhttps://iranintl.com/202612080435",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:45:42",
-      "gregorian_utc": "2026-12-08T20:15:42+00:00",
+      "tehran_time": "23:58:54",
+      "gregorian_utc": "2026-12-08T20:28:54+00:00",
       "media_type": "photo",
-      "media_size_bytes": 153901,
-      "media_size_human": "150.29 KB",
+      "media_size_bytes": 227350,
+      "media_size_human": "222.02 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370646_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370646_photo.jpg",
+      "media_local_path": "media/IranintlTV_370647_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370647_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.573247+00:00"
+      "archived_at": "2026-12-08T21:40:37.110131+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833483+00:00"
+      "archived_at": "2026-12-08T21:40:37.535912+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_123974_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123974_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.102051+00:00"
+      "archived_at": "2026-12-08T21:40:37.958450+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313744+00:00"
+      "archived_at": "2026-12-08T21:40:36.703688+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370645,
-      "message_link": "https://t.me/IranintlTV/370645",
-      "text": "🔻️سه‌شنبه‌شب، ۱۷ آذر ۱۴۰۵، تیم‌‌های فوتبال بارسلونا و منچسترسیتی در جریان هفته ششم لیگ قهرمانان اروپا به مصاف یکدیگر می‌روند، به نظر شما این بازی با چه نتیجه‌ای به پایان می‌رسد؟\n\n🔹️برای شرکت در این نظرسنجی، به صفحه اینستاگرام ایران اینترنشنال ورزشی مراجعه کنید؛👇️\nhttps://www.instagram.com/p/DgqnLW-OCTx/\n\n@iranintltvsport",
+      "message_id": 370646,
+      "message_link": "https://t.me/IranintlTV/370646",
+      "text": "خبرگزاری تسنیم، وابسته به سپاه پاسداران، سه‌شنبه ۱۷ آذر به نقل از یک «منبع آگاه» نوشت «اتهام‌زنی وزارت خارجه قطر به جمهوری اسلامی درباره حمله به شناور ام‌الصلال» در خلیج فارس، «مغایر با اصل حسن همجواری و غیرقابل قبول» است.\n\nخبرگزاری تسنیم به نقل از این منبع آگاه نوشت برخی کشورهای منطقه به جای پاسخگویی درباره «همراهی با متجاوزان»، با تبعیت از سنتکام در جهت «تداوم ناامنی در تنگه هرمز» عمل می‌کنند.\n\nاین رسانه وابسته به سپاه افزود که برای ما «پذیرفتنی نیست که برخی کشورهای همسایه از جمله قطر، به جای پاسخگویی، با آمریکا همکاری می‌کنند.»\nhttps://iranintl.com/202612087413",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:35:11",
-      "gregorian_utc": "2026-12-08T20:05:11+00:00",
+      "tehran_time": "23:45:42",
+      "gregorian_utc": "2026-12-08T20:15:42+00:00",
       "media_type": "photo",
-      "media_size_bytes": 197668,
-      "media_size_human": "193.04 KB",
+      "media_size_bytes": 153901,
+      "media_size_human": "150.29 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370645_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370645_photo.jpg",
+      "media_local_path": "media/IranintlTV_370646_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370646_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583210+00:00"
+      "archived_at": "2026-12-08T21:40:37.110234+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.833538+00:00"
+      "archived_at": "2026-12-08T21:40:37.535981+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": "media/Mellig_123973_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123973_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.102115+00:00"
+      "archived_at": "2026-12-08T21:40:37.958545+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313768+00:00"
+      "archived_at": "2026-12-08T21:40:36.703714+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370644,
-      "message_link": "https://t.me/IranintlTV/370644",
-      "text": "گروهی از ایرانیان مقیم آلمان، سه‌شنبه ۱۷ آذر، در ادامه کارزار «سه‌شنبه‌های نه به اعدام» و همزمان با چهارمین سالگرد اعدام محسن شکاری، از معترضان خیزش «زن، زندگی، آزادی»، در هامبورگ گرد آمدند و شعارهای «نه به اعدام» و «نه به جمهوری اسلامی» سر دادند.",
+      "message_id": 370645,
+      "message_link": "https://t.me/IranintlTV/370645",
+      "text": "🔻️سه‌شنبه‌شب، ۱۷ آذر ۱۴۰۵، تیم‌‌های فوتبال بارسلونا و منچسترسیتی در جریان هفته ششم لیگ قهرمانان اروپا به مصاف یکدیگر می‌روند، به نظر شما این بازی با چه نتیجه‌ای به پایان می‌رسد؟\n\n🔹️برای شرکت در این نظرسنجی، به صفحه اینستاگرام ایران اینترنشنال ورزشی مراجعه کنید؛👇️\nhttps://www.instagram.com/p/DgqnLW-OCTx/\n\n@iranintltvsport",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:30:23",
-      "gregorian_utc": "2026-12-08T20:00:23+00:00",
-      "media_type": "video",
-      "media_size_bytes": 6931025,
-      "media_size_human": "6.61 MB",
+      "tehran_time": "23:35:11",
+      "gregorian_utc": "2026-12-08T20:05:11+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 197668,
+      "media_size_human": "193.04 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370644_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370644_video.mp4",
+      "media_local_path": "media/IranintlTV_370645_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370645_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583282+00:00"
+      "archived_at": "2026-12-08T21:40:37.137483+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-08T21:30:45.833605+00:00"
+      "archived_at": "2026-12-08T21:40:37.536058+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.102166+00:00"
+      "archived_at": "2026-12-08T21:40:37.958610+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313789+00:00"
+      "archived_at": "2026-12-08T21:40:36.703738+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370643,
-      "message_link": "https://t.me/IranintlTV/370643",
-      "text": "خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده\n\nچشم‌انداز با مهدی مهدوی‌آزاد\n\nکامل برنامه در یوتیوب ایران‌اینترنشنال:\n\nhttps://youtu.be/yESsd8sYYs8\n@iranintltv",
+      "message_id": 370644,
+      "message_link": "https://t.me/IranintlTV/370644",
+      "text": "گروهی از ایرانیان مقیم آلمان، سه‌شنبه ۱۷ آذر، در ادامه کارزار «سه‌شنبه‌های نه به اعدام» و همزمان با چهارمین سالگرد اعدام محسن شکاری، از معترضان خیزش «زن، زندگی، آزادی»، در هامبورگ گرد آمدند و شعارهای «نه به اعدام» و «نه به جمهوری اسلامی» سر دادند.",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:15:49",
-      "gregorian_utc": "2026-12-08T19:45:49+00:00",
+      "tehran_time": "23:30:23",
+      "gregorian_utc": "2026-12-08T20:00:23+00:00",
       "media_type": "video",
-      "media_size_bytes": 5587388,
-      "media_size_human": "5.33 MB",
+      "media_size_bytes": 6931025,
+      "media_size_human": "6.61 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370643_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370643_video.mp4",
+      "media_local_path": "media/IranintlTV_370644_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370644_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583346+00:00"
+      "archived_at": "2026-12-08T21:40:37.137543+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833676+00:00"
+      "archived_at": "2026-12-08T21:40:37.536138+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": "media/Mellig_123971_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123971_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.102221+00:00"
+      "archived_at": "2026-12-08T21:40:37.958677+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313810+00:00"
+      "archived_at": "2026-12-08T21:40:36.703763+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370642,
-      "message_link": "https://t.me/IranintlTV/370642",
-      "text": "موسسه گالوپ بر اساس یک نظرسنجی اعلام کرد ایرانیان پس از ماه‌ها جنگ، ناآرامی و فشارهای اقتصادی، بیش از هر زمان دیگری در دو دهه گذشته نسبت به وضعیت کشور، اقتصاد و زندگی روزمره خود دیدگاه منفی دارند. \n\nبر اساس این نظرسنجی که در فاصله اواسط مرداد تا اوایل شهریور ۱۴۰۵ انجام شده، ۷۲ درصد ایرانیان گفته‌اند وضعیت اقتصادی محل زندگی آن‌ها در حال بدتر شدن است؛ رقمی که بالاترین سطح ثبت‌شده در ایران از زمان آغاز این نظرسنجی‌ها به شمار می‌رود. \n\nگالوپ همچنین گزارش داد میزان تایید عملکرد رهبری جمهوری اسلامی به ۳۴ درصد کاهش یافته که پایین‌ترین سطح ثبت‌شده در تاریخ این نظرسنجی‌ها است. \n\nاین موسسه در ارزیابی کلی کیفیت زندگی نیز اعلام کرد ۳۴ درصد ایرانیان در وضعیت «رنج‌کشیدن» قرار دارند؛ به این معنا که هم شرایط فعلی و هم چشم‌انداز آینده زندگی خود را بسیار منفی ارزیابی می‌کنند.  \n\nگزارش گالوپ نشان می‌دهد شاخص‌های منفی روحی نیز به بالاترین سطح خود رسیده‌اند. ۷۱ درصد از ایرانیان گفته‌اند نگرانی زیادی را تجربه می‌کنند، ۷۰ درصد از استرس، ۵۷ درصد از غم و ۵۴ درصد از خشم خبر داده‌اند. \nhttps://iranintl.com/202612081452",
+      "message_id": 370643,
+      "message_link": "https://t.me/IranintlTV/370643",
+      "text": "خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده\n\nچشم‌انداز با مهدی مهدوی‌آزاد\n\nکامل برنامه در یوتیوب ایران‌اینترنشنال:\n\nhttps://youtu.be/yESsd8sYYs8\n@iranintltv",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:08:36",
-      "gregorian_utc": "2026-12-08T19:38:36+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 181330,
-      "media_size_human": "177.08 KB",
+      "tehran_time": "23:15:49",
+      "gregorian_utc": "2026-12-08T19:45:49+00:00",
+      "media_type": "video",
+      "media_size_bytes": 5587388,
+      "media_size_human": "5.33 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370642_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370642_photo.jpg",
+      "media_local_path": "media/IranintlTV_370643_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370643_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583505+00:00"
+      "archived_at": "2026-12-08T21:40:37.137613+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833813+00:00"
+      "archived_at": "2026-12-08T21:40:37.536278+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.102266+00:00"
+      "archived_at": "2026-12-08T21:40:37.958730+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313830+00:00"
+      "archived_at": "2026-12-08T21:40:36.703787+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370641,
-      "message_link": "https://t.me/IranintlTV/370641",
-      "text": "🎧نسخه صوتی ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی\n@iranintlTV",
+      "message_id": 370642,
+      "message_link": "https://t.me/IranintlTV/370642",
+      "text": "موسسه گالوپ بر اساس یک نظرسنجی اعلام کرد ایرانیان پس از ماه‌ها جنگ، ناآرامی و فشارهای اقتصادی، بیش از هر زمان دیگری در دو دهه گذشته نسبت به وضعیت کشور، اقتصاد و زندگی روزمره خود دیدگاه منفی دارند. \n\nبر اساس این نظرسنجی که در فاصله اواسط مرداد تا اوایل شهریور ۱۴۰۵ انجام شده، ۷۲ درصد ایرانیان گفته‌اند وضعیت اقتصادی محل زندگی آن‌ها در حال بدتر شدن است؛ رقمی که بالاترین سطح ثبت‌شده در ایران از زمان آغاز این نظرسنجی‌ها به شمار می‌رود. \n\nگالوپ همچنین گزارش داد میزان تایید عملکرد رهبری جمهوری اسلامی به ۳۴ درصد کاهش یافته که پایین‌ترین سطح ثبت‌شده در تاریخ این نظرسنجی‌ها است. \n\nاین موسسه در ارزیابی کلی کیفیت زندگی نیز اعلام کرد ۳۴ درصد ایرانیان در وضعیت «رنج‌کشیدن» قرار دارند؛ به این معنا که هم شرایط فعلی و هم چشم‌انداز آینده زندگی خود را بسیار منفی ارزیابی می‌کنند.  \n\nگزارش گالوپ نشان می‌دهد شاخص‌های منفی روحی نیز به بالاترین سطح خود رسیده‌اند. ۷۱ درصد از ایرانیان گفته‌اند نگرانی زیادی را تجربه می‌کنند، ۷۰ درصد از استرس، ۵۷ درصد از غم و ۵۴ درصد از خشم خبر داده‌اند. \nhttps://iranintl.com/202612081452",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:07:24",
-      "gregorian_utc": "2026-12-08T19:37:24+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 31790746,
-      "media_size_human": "30.32 MB",
+      "tehran_time": "23:08:36",
+      "gregorian_utc": "2026-12-08T19:38:36+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 181330,
+      "media_size_human": "177.08 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370641_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370641_audio.mp3",
+      "media_local_path": "media/IranintlTV_370642_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370642_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583566+00:00"
+      "archived_at": "2026-12-08T21:40:37.137813+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833860+00:00"
+      "archived_at": "2026-12-08T21:40:37.536355+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": "media/Mellig_123969_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_123969_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:46.102333+00:00"
+      "archived_at": "2026-12-08T21:40:37.958805+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313853+00:00"
+      "archived_at": "2026-12-08T21:40:36.703809+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370640,
-      "message_link": "https://t.me/IranintlTV/370640",
-      "text": "یک شهروند با ارسال ویدیویی از شهر ایرانشهر در استان سیستان و بلوچستان، قطع درختان و وضعیت نامناسب پارک بوستان را نشان می‌دهد.",
+      "message_id": 370641,
+      "message_link": "https://t.me/IranintlTV/370641",
+      "text": "🎧نسخه صوتی ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی\n@iranintlTV",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "23:00:56",
-      "gregorian_utc": "2026-12-08T19:30:56+00:00",
-      "media_type": "video",
-      "media_size_bytes": 11361032,
-      "media_size_human": "10.83 MB",
+      "tehran_time": "23:07:24",
+      "gregorian_utc": "2026-12-08T19:37:24+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 31790746,
+      "media_size_human": "30.32 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370640_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370640_video.mp4",
+      "media_local_path": "media/IranintlTV_370641_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370641_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583598+00:00"
+      "archived_at": "2026-12-08T21:40:37.137885+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.833963+00:00"
+      "archived_at": "2026-12-08T21:40:37.536464+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.102383+00:00"
+      "archived_at": "2026-12-08T21:40:37.958864+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.313873+00:00"
+      "archived_at": "2026-12-08T21:40:36.703832+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370639,
-      "message_link": "https://t.me/IranintlTV/370639",
-      "text": "🔻️تیم فوتبال النصر عربستان سعودی در هفته ششم لیگ نخبگان آسیا با نتیجه ۳-۱ برابر الغرافه قطر به پیروزی رسید تا با یک بازی کمتر نسبت به سه تیم بالای جدول، در جایگاه چهارم منطقه غرب آسیا قرار بگیرد.\n\n🔹️پس از تساوی بدون گل در نیمه نخست، عمرو سراج در دقیقه ۵۰ روی ارسال کریستیانو رونالدو به اشتباه دروازه خودی را باز کرد تا النصر پیش بیفتد. \n\n🔹️الغرافه در دقیقه ۷۲ گل تساوی را به ثمر رساند، اما ژوائو فلیکس در دقیقه ۸۹ روی پاس آنجلو و راکان الغامدی در دقیقه ۶+۹۰ روی پاس نواف بوشل برای النصر گلزنی کردند.\n\n🔹️رونالدو پس از گل سوم النصر به‌شدت از هم‌تیمی‌اش ناراحت شد؛ الغامدی فرصت به ثمر رساندن گل شماره ۹۸۹ دوران حرفه‌ای ستاره پرتغالی را از او گرفت. الغامدی از رونالدو عذرخواهی کرد و کاپیتان النصر نیز در نهایت او را در آغوش گرفت و به او دلداری داد.\n\n🔹️النصر با این پیروزی از پنج مسابقه ۱۲ امتیازی شد و بالاتر از الاهلی عربستان سعودی و استقلال در رده چهارم جدول قرار گرفت. القادسیه عربستان سعودی با ۱۴ امتیاز صدرنشین است و العین امارات و الهلال عربستان سعودی با ۱۳ امتیاز در رده‌های دوم و سوم قرار دارند.\n\n@iranintltvsport",
+      "message_id": 370640,
+      "message_link": "https://t.me/IranintlTV/370640",
+      "text": "یک شهروند با ارسال ویدیویی از شهر ایرانشهر در استان سیستان و بلوچستان، قطع درختان و وضعیت نامناسب پارک بوستان را نشان می‌دهد.",
       "shamsi_date": "1405/09/17",
-      "tehran_time": "22:58:22",
-      "gregorian_utc": "2026-12-08T19:28:22+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 262510,
-      "media_size_human": "256.36 KB",
+      "tehran_time": "23:00:56",
+      "gregorian_utc": "2026-12-08T19:30:56+00:00",
+      "media_type": "video",
+      "media_size_bytes": 11361032,
+      "media_size_human": "10.83 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370639_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370639_photo.jpg",
+      "media_local_path": "media/IranintlTV_370640_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370640_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-08T21:30:45.583751+00:00"
+      "archived_at": "2026-12-08T21:40:37.137927+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:45.833986+00:00"
+      "archived_at": "2026-12-08T21:40:37.536494+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-08T21:30:46.102404+00:00"
+      "archived_at": "2026-12-08T21:40:37.958892+00:00"
     }
   ]
 }
