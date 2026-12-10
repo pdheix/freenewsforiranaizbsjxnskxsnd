@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:12:54.105511+00:00",
-  "shamsi_generated": "1405/09/19 14:12:54 تهران",
+  "generated_at": "2026-12-10T14:22:48.749636+00:00",
+  "shamsi_generated": "1405/09/19 14:22:48 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668421+00:00"
+      "archived_at": "2026-12-10T14:20:37.501098+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370897,
-      "message_link": "https://t.me/IranintlTV/370897",
-      "text": "منابع آگاه به ایران‌اینترنشنال گفتند فشارهای امنیتی علیه حدود ۵۰ زندانی سیاسی زن در زندان اوین تشدید شده و محرومیت از تماس و ملاقات با خانواده، محدودیت دسترسی به امکانات بند، بازرسی‌های بدنی تعرض‌آمیز و تهدید به ضرب‌وشتم و تشکیل پرونده‌های قضایی جدید افزایش یافته است.\n\nاطلاعات رسیده نشان می‌دهد پس از اعتراضات دی‌ماه ۱۴۰۴ و جنگ اخیر، برخوردهای قهرآمیز مسئولان زندان و نیروهای امنیتی با اعتراضات زندانیان شدت گرفته است.\n\nاکنون ۴۶ زندانی، از جمله شماری از شهروندان خارجی، در بند زنان اوین محبوس‌اند و سه زندانی در مرخصی هستند. حدود ۴۰ زندانی جرایم مالی و دو کودک دو سال و نیمه همراه با مادرانشان نیز در این بند نگهداری می‌شوند.\n\nاین گزارش هم‌زمان با ۱۰ دسامبر، روز جهانی حقوق بشر، منتشر می‌شود؛ در حالی که شماری از این زندانیان که از مدافعان حقوق بشر هستند، خود با نقض مستمر حقوقشان مواجه‌اند.\n\nاطلاعات رسیده حاکی از افزایش دخالت نیروهای امنیتی در اداره زندان و تصمیم‌گیری درباره دسترسی زندانیان به دارو، اعزام درمانی، ملاقات با خانواده و ورود کتاب است.\n\nادامه این گزارش را در وب‌سایت ایران‌اینترنشنال بخوانید.\nhttps://www.iranintl.com/202612105838",
+      "message_id": 370899,
+      "message_link": "https://t.me/IranintlTV/370899",
+      "text": "فروغ کنعانی، پژوهشگر جامعه‌شناسی، با اشاره به گزارش مای ساتو، گزارشگر ویژه سازمان ملل در امور حقوق بشر ایران، گفت خشونت در ساختار جمهوری اسلامی نهادینه شده و سرکوب حتی پس از کشته شدن معترضان، با اعمال فشار بر خانواده‌های آنان ادامه دارد.\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "17:34:59",
-      "gregorian_utc": "2026-12-10T14:04:59+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 304483,
-      "media_size_human": "297.35 KB",
+      "tehran_time": "17:46:57",
+      "gregorian_utc": "2026-12-10T14:16:57+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4880567,
+      "media_size_human": "4.65 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370897_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370897_photo.jpg",
+      "media_local_path": "media/IranintlTV_370899_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370899_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.978696+00:00"
+      "archived_at": "2026-12-10T14:20:37.821410+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.299878+00:00"
+      "archived_at": "2026-12-10T14:20:38.151045+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": "media/Mellig_124028_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124028_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912296+00:00"
+      "archived_at": "2026-12-10T14:20:38.440996+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668453+00:00"
+      "archived_at": "2026-12-10T14:20:37.501131+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370896,
-      "message_link": "https://t.me/IranintlTV/370896",
-      "text": "🔻️شب گذشته پرونده هفته ششم لیگ قهرمانان اروپا با برگزارش ۹ مسابقه دیگر بسته شد. رئال مادرید با بازی درخشان امباپه، آرسنال را ۴ بر دو شکست داد و با ۱۸ امتیاز، صدرنشین رقابت‌ها باقی ماند.\n\n🔹️توضیحات مزدک میرزایی، عضو تحریریه ایران اینترنشنال\n\n@iranintltvsport",
+      "message_id": 370898,
+      "message_link": "https://t.me/IranintlTV/370898",
+      "text": "رسانه‌های ایران پنج‌شنبه ۱۹ آذر گزارش دادند که آموزش حضوری در مدارس و دانشگاه‌های استان‌های گیلان، لرستان، یزد، اردبیل کردستان، کرمانشاه، فارس، آذربایجان شرقی و آذربایجان غربی تا پایان آذر تعطیل خواهد بود و فعالیت آموزشی به‌صورت غیرحضوری ادامه خواهد داشت.\n\nبه گفته مقام‌ها، افزایش موارد ابتلا به آنفلوانزا و ضرورت مدیریت مصرف انرژی از دلایل این تصمیم بوده است.\n\nدر برخی از این استان‌ها، فعالیت مهدکودک‌ها، مراکز پیش‌دبستانی و آموزشگاه‌های غیردولتی نیز تعطیل یا غیرحضوری اعلام شده است.\n\nهمچنین مقام‌های استان آذربایجان شرقی از تعطیلی تمامی ادارات این استان در روز شنبه ۲۱ آذر با هدف اعلام‌شده مدیریت مصرف انرژی خبر داده‌اند.\n\nروابط عمومی دانشگاه یزد اعلام کرد کلاس‌های آموزشی این دانشگاه در تمامی مقاطع تحصیلی از شنبه ۲۱ آذر تا اطلاع ثانوی تعطیل خواهند بود و آموزش به‌صورت غیرحضوری ادامه خواهد داشت.\nhttps://iranintl.com/202612102405",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "17:29:49",
-      "gregorian_utc": "2026-12-10T13:59:49+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2151368,
-      "media_size_human": "2.05 MB",
+      "tehran_time": "17:45:17",
+      "gregorian_utc": "2026-12-10T14:15:17+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 222735,
+      "media_size_human": "217.51 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370896_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370896_video.mp4",
+      "media_local_path": "media/IranintlTV_370898_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370898_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989427+00:00"
+      "archived_at": "2026-12-10T14:20:37.821519+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76866_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76866_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.299991+00:00"
+      "archived_at": "2026-12-10T14:20:38.151151+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912320+00:00"
+      "archived_at": "2026-12-10T14:20:38.441024+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668548+00:00"
+      "archived_at": "2026-12-10T14:20:37.501151+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370895,
-      "message_link": "https://t.me/IranintlTV/370895",
-      "text": "سرخط خبرهای پنج‌شنبه ۱۹ آذر\n@iranintltv",
+      "message_id": 370897,
+      "message_link": "https://t.me/IranintlTV/370897",
+      "text": "منابع آگاه به ایران‌اینترنشنال گفتند فشارهای امنیتی علیه حدود ۵۰ زندانی سیاسی زن در زندان اوین تشدید شده و محرومیت از تماس و ملاقات با خانواده، محدودیت دسترسی به امکانات بند، بازرسی‌های بدنی تعرض‌آمیز و تهدید به ضرب‌وشتم و تشکیل پرونده‌های قضایی جدید افزایش یافته است.\n\nاطلاعات رسیده نشان می‌دهد پس از اعتراضات دی‌ماه ۱۴۰۴ و جنگ اخیر، برخوردهای قهرآمیز مسئولان زندان و نیروهای امنیتی با اعتراضات زندانیان شدت گرفته است.\n\nاکنون ۴۶ زندانی، از جمله شماری از شهروندان خارجی، در بند زنان اوین محبوس‌اند و سه زندانی در مرخصی هستند. حدود ۴۰ زندانی جرایم مالی و دو کودک دو سال و نیمه همراه با مادرانشان نیز در این بند نگهداری می‌شوند.\n\nاین گزارش هم‌زمان با ۱۰ دسامبر، روز جهانی حقوق بشر، منتشر می‌شود؛ در حالی که شماری از این زندانیان که از مدافعان حقوق بشر هستند، خود با نقض مستمر حقوقشان مواجه‌اند.\n\nاطلاعات رسیده حاکی از افزایش دخالت نیروهای امنیتی در اداره زندان و تصمیم‌گیری درباره دسترسی زندانیان به دارو، اعزام درمانی، ملاقات با خانواده و ورود کتاب است.\n\nادامه این گزارش را در وب‌سایت ایران‌اینترنشنال بخوانید.\nhttps://www.iranintl.com/202612105838",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "17:13:55",
-      "gregorian_utc": "2026-12-10T13:43:55+00:00",
-      "media_type": "video",
-      "media_size_bytes": 1091376,
-      "media_size_human": "1.04 MB",
+      "tehran_time": "17:34:59",
+      "gregorian_utc": "2026-12-10T14:04:59+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 304483,
+      "media_size_human": "297.35 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370895_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370895_video.mp4",
+      "media_local_path": "media/IranintlTV_370897_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370897_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989509+00:00"
+      "archived_at": "2026-12-10T14:20:37.821610+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76865_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300035+00:00"
+      "archived_at": "2026-12-10T14:20:38.151198+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124026_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124026_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912352+00:00"
+      "archived_at": "2026-12-10T14:20:38.441055+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668576+00:00"
+      "archived_at": "2026-12-10T14:20:37.501173+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370894,
-      "message_link": "https://t.me/IranintlTV/370894",
-      "text": "یک شهروند با ارسال ویدیویی از اهواز به ایران‌اینترنشنال، قطع مکرر برق در ساعات کاری را گزارش کرد و با انتقاد از این وضعیت، خطاب به مقام‌های جمهوری اسلامی گفت: «اگر نمی‌توانید کشور را اداره کنید، کنار بروید و بگویید نمی‌توانیم.",
+      "message_id": 370896,
+      "message_link": "https://t.me/IranintlTV/370896",
+      "text": "🔻️شب گذشته پرونده هفته ششم لیگ قهرمانان اروپا با برگزارش ۹ مسابقه دیگر بسته شد. رئال مادرید با بازی درخشان امباپه، آرسنال را ۴ بر دو شکست داد و با ۱۸ امتیاز، صدرنشین رقابت‌ها باقی ماند.\n\n🔹️توضیحات مزدک میرزایی، عضو تحریریه ایران اینترنشنال\n\n@iranintltvsport",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "17:01:23",
-      "gregorian_utc": "2026-12-10T13:31:23+00:00",
+      "tehran_time": "17:29:49",
+      "gregorian_utc": "2026-12-10T13:59:49+00:00",
       "media_type": "video",
-      "media_size_bytes": 7031117,
-      "media_size_human": "6.71 MB",
+      "media_size_bytes": 2151368,
+      "media_size_human": "2.05 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370894_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370894_video.mp4",
+      "media_local_path": "media/IranintlTV_370896_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370896_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989538+00:00"
+      "archived_at": "2026-12-10T14:20:37.865995+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300068+00:00"
+      "archived_at": "2026-12-10T14:20:38.151234+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": "media/Mellig_124025_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124025_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912417+00:00"
+      "archived_at": "2026-12-10T14:20:38.441122+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668597+00:00"
+      "archived_at": "2026-12-10T14:20:37.501191+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370893,
-      "message_link": "https://t.me/IranintlTV/370893",
-      "text": "یک شهروند با ارسال ویدیویی از اهواز به ایران‌اینترنشنال، قطع مکرر برق در ساعات کاری را گزارش کرد و با انتقاد از این وضعیت، خطاب به مقام‌های جمهوری اسلامی گفت: «اگر نمی‌توانید کشور را اداره کنید، کنار بروید و بگویید نمی‌توانیم.»",
+      "message_id": 370895,
+      "message_link": "https://t.me/IranintlTV/370895",
+      "text": "سرخط خبرهای پنج‌شنبه ۱۹ آذر\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "17:01:23",
-      "gregorian_utc": "2026-12-10T13:31:23+00:00",
+      "tehran_time": "17:13:55",
+      "gregorian_utc": "2026-12-10T13:43:55+00:00",
       "media_type": "video",
-      "media_size_bytes": 7379736,
-      "media_size_human": "7.04 MB",
+      "media_size_bytes": 1091376,
+      "media_size_human": "1.04 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370893_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370893_video.mp4",
+      "media_local_path": "media/IranintlTV_370895_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370895_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989559+00:00"
+      "archived_at": "2026-12-10T14:20:37.866080+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.300100+00:00"
+      "archived_at": "2026-12-10T14:20:38.151268+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912453+00:00"
+      "archived_at": "2026-12-10T14:20:38.441161+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668617+00:00"
+      "archived_at": "2026-12-10T14:20:37.501210+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370892,
-      "message_link": "https://t.me/IranintlTV/370892",
-      "text": "بنیامین نتانیاهو، طولانی‌ترین نخست‌وزیر تاریخ اسرائیل، در آستانه از دست دادن قدرت است.\n\nکنست امروز درباره تشکیل دولت جدید به نخست‌وزیری گادی آیزنکوت رای‌گیری می‌کند؛ دولتی که در صورت کسب رای اعتماد، شماری از چهره‌های سرشناس کابینه نتانیاهو را نیز از قدرت کنار خواهد زد.\n\nترکیب کابینه پیشنهادی آیزنکوت از تغییرات مهمی در سیاست داخلی و خارجی اسرائیل حکایت دارد، اما تغییر دولت لزوما به معنای تغییر رویکرد نظامی این کشور در قبال جمهوری اسلامی و دیگر تهدیدهای منطقه‌ای نیست.\n@iranintltv",
+      "message_id": 370894,
+      "message_link": "https://t.me/IranintlTV/370894",
+      "text": "یک شهروند با ارسال ویدیویی از اهواز به ایران‌اینترنشنال، قطع مکرر برق در ساعات کاری را گزارش کرد و با انتقاد از این وضعیت، خطاب به مقام‌های جمهوری اسلامی گفت: «اگر نمی‌توانید کشور را اداره کنید، کنار بروید و بگویید نمی‌توانیم.",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "16:38:01",
-      "gregorian_utc": "2026-12-10T13:08:01+00:00",
+      "tehran_time": "17:01:23",
+      "gregorian_utc": "2026-12-10T13:31:23+00:00",
       "media_type": "video",
-      "media_size_bytes": 3639163,
-      "media_size_human": "3.47 MB",
+      "media_size_bytes": 7031117,
+      "media_size_human": "6.71 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370892_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370892_video.mp4",
+      "media_local_path": "media/IranintlTV_370894_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370894_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989610+00:00"
+      "archived_at": "2026-12-10T14:20:37.866106+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.300115+00:00"
+      "archived_at": "2026-12-10T14:20:38.151283+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912586+00:00"
+      "archived_at": "2026-12-10T14:20:38.441319+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668633+00:00"
+      "archived_at": "2026-12-10T14:20:37.501225+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370891,
-      "message_link": "https://t.me/IranintlTV/370891",
-      "text": "برد کوپر، فرمانده ستاد فرماندهی مرکزی آمریکا (سنتکام)، با تاکید بر ادامه تلاش‌های شبانه‌روزی نیروهای آمریکایی برای اجرای محاصره دریایی ایران و تشدید فشار اقتصادی بر سپاه پاسداران و تمامی بخش‌های اقتصاد ایران گفت: «کار ما هنوز به پایان نرسیده است.»\n\nکوپر اعلام کرد که محاصره دریایی آمریکا تاکنون مانع دستیابی جمهوری اسلامی به بیش از ۳۵ میلیارد دلار درآمد نفتی شده است؛ منابعی که به گفته او، سپاه پاسداران از آن برای بازسازی توان نظامی خود و تامین مالی فعالیت‌های نیروهای نیابتی‌اش استفاده می‌کرد.\n\nفرمانده سنتکام با اشاره به تاثیر فشارهای اقتصادی آمریکا بر سپاه پاسداران گفت که بدهی مربوط به مستمری بازنشستگی نیروهای نظامی ایران از سه میلیارد دلار فراتر رفته و بانک دولتی ارایه‌دهنده خدمات به سپاه پاسداران نیز حدود دو هفته پیش فروپاشیده است.\nhttps://iranintl.com/202612101662",
+      "message_id": 370893,
+      "message_link": "https://t.me/IranintlTV/370893",
+      "text": "یک شهروند با ارسال ویدیویی از اهواز به ایران‌اینترنشنال، قطع مکرر برق در ساعات کاری را گزارش کرد و با انتقاد از این وضعیت، خطاب به مقام‌های جمهوری اسلامی گفت: «اگر نمی‌توانید کشور را اداره کنید، کنار بروید و بگویید نمی‌توانیم.»",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "16:29:05",
-      "gregorian_utc": "2026-12-10T12:59:05+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 175346,
-      "media_size_human": "171.24 KB",
+      "tehran_time": "17:01:23",
+      "gregorian_utc": "2026-12-10T13:31:23+00:00",
+      "media_type": "video",
+      "media_size_bytes": 7379736,
+      "media_size_human": "7.04 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370891_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370891_photo.jpg",
+      "media_local_path": "media/IranintlTV_370893_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370893_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989686+00:00"
+      "archived_at": "2026-12-10T14:20:37.866128+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300209+00:00"
+      "archived_at": "2026-12-10T14:20:38.151377+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912611+00:00"
+      "archived_at": "2026-12-10T14:20:38.441350+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": "media/zedTV_16643_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16643_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.668894+00:00"
+      "archived_at": "2026-12-10T14:20:37.501292+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370890,
-      "message_link": "https://t.me/IranintlTV/370890",
-      "text": "یک شهروند با انتشار ویدیویی در سانه‌های اجتماعی، درختان آسیب‌دیده و تنه‌های بدون پوست در محوطه تخت جمشید را نشان داد و با انتقاد از نبود آبیاری، آفت‌زدایی و نگهبانی گفت: «ما باید این درختان را به رسم امانتداری، سالم به نوادگان خود برسانیم.»",
+      "message_id": 370892,
+      "message_link": "https://t.me/IranintlTV/370892",
+      "text": "بنیامین نتانیاهو، طولانی‌ترین نخست‌وزیر تاریخ اسرائیل، در آستانه از دست دادن قدرت است.\n\nکنست امروز درباره تشکیل دولت جدید به نخست‌وزیری گادی آیزنکوت رای‌گیری می‌کند؛ دولتی که در صورت کسب رای اعتماد، شماری از چهره‌های سرشناس کابینه نتانیاهو را نیز از قدرت کنار خواهد زد.\n\nترکیب کابینه پیشنهادی آیزنکوت از تغییرات مهمی در سیاست داخلی و خارجی اسرائیل حکایت دارد، اما تغییر دولت لزوما به معنای تغییر رویکرد نظامی این کشور در قبال جمهوری اسلامی و دیگر تهدیدهای منطقه‌ای نیست.\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "16:00:20",
-      "gregorian_utc": "2026-12-10T12:30:20+00:00",
+      "tehran_time": "16:38:01",
+      "gregorian_utc": "2026-12-10T13:08:01+00:00",
       "media_type": "video",
-      "media_size_bytes": 7433269,
-      "media_size_human": "7.09 MB",
+      "media_size_bytes": 3639163,
+      "media_size_human": "3.47 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370890_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370890_video.mp4",
+      "media_local_path": "media/IranintlTV_370892_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370892_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989707+00:00"
+      "archived_at": "2026-12-10T14:20:37.866185+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300230+00:00"
+      "archived_at": "2026-12-10T14:20:38.151401+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912635+00:00"
+      "archived_at": "2026-12-10T14:20:38.441377+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668916+00:00"
+      "archived_at": "2026-12-10T14:20:37.501309+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370889,
-      "message_link": "https://t.me/IranintlTV/370889",
-      "text": "🔻اونای امری، سرمربی اسپانیایی استون‌ویلا، با امضای قراردادی جدید ماندن خود در ویلاپارک را تا سال ۲۰۳۱ قطعی کرد. باشگاه استون‌ویلا که از تابستان حفظ اونای امری ۵۵ ساله را در اولویت قرار داده بود، با ورود جدی ناصف ساویریس، مالک مشترک باشگاه، به مذاکرات سرعت داد.\n\n🔹امری که از نوامبر ۲۰۲۲ هدایت ویلا را بر عهده گرفته، فصل گذشته این تیم را قهرمان لیگ اروپا کرد تا نخستین جام بزرگ باشگاه از سال ۱۹۹۶ و نخستین عنوان اروپایی آن از سال ۱۹۸۲ به دست آید. او اکنون پس از میکل آرتتا، باسابقه‌ترین سرمربی فعلی لیگ برتر انگلیس است.\n\n🔹طبق گزارش‌ها، دامیان ویداگانی، مدیر اجرایی فوتبال و دست راست امری، به همراه روبرتو اولابه، رییس اجرایی فوتبال، نیز قراردادهای جدیدی امضا خواهند کرد. \n\n🔹این تمدید جایگاه امری را در ساختار باشگاه بیش از پیش تقویت می‌کند؛ همان‌طور که ویداگانی پیش‌تر گفته بود: «در استون‌ویلا تصمیم‌های ورزشی را اونای امری می‌گیرد و تمام. ما یک اصل داریم و آن پیروی از امری است، چون او رهبر ماست و بهتر از هر کسی نیازهای تیم را در هر لحظه می‌شناسد.»\n@iranintltvsport",
+      "message_id": 370891,
+      "message_link": "https://t.me/IranintlTV/370891",
+      "text": "برد کوپر، فرمانده ستاد فرماندهی مرکزی آمریکا (سنتکام)، با تاکید بر ادامه تلاش‌های شبانه‌روزی نیروهای آمریکایی برای اجرای محاصره دریایی ایران و تشدید فشار اقتصادی بر سپاه پاسداران و تمامی بخش‌های اقتصاد ایران گفت: «کار ما هنوز به پایان نرسیده است.»\n\nکوپر اعلام کرد که محاصره دریایی آمریکا تاکنون مانع دستیابی جمهوری اسلامی به بیش از ۳۵ میلیارد دلار درآمد نفتی شده است؛ منابعی که به گفته او، سپاه پاسداران از آن برای بازسازی توان نظامی خود و تامین مالی فعالیت‌های نیروهای نیابتی‌اش استفاده می‌کرد.\n\nفرمانده سنتکام با اشاره به تاثیر فشارهای اقتصادی آمریکا بر سپاه پاسداران گفت که بدهی مربوط به مستمری بازنشستگی نیروهای نظامی ایران از سه میلیارد دلار فراتر رفته و بانک دولتی ارایه‌دهنده خدمات به سپاه پاسداران نیز حدود دو هفته پیش فروپاشیده است.\nhttps://iranintl.com/202612101662",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:39:18",
-      "gregorian_utc": "2026-12-10T12:09:18+00:00",
+      "tehran_time": "16:29:05",
+      "gregorian_utc": "2026-12-10T12:59:05+00:00",
       "media_type": "photo",
-      "media_size_bytes": 214212,
-      "media_size_human": "209.19 KB",
+      "media_size_bytes": 175346,
+      "media_size_human": "171.24 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370889_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370889_photo.jpg",
+      "media_local_path": "media/IranintlTV_370891_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370891_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989800+00:00"
+      "archived_at": "2026-12-10T14:20:37.866265+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300267+00:00"
+      "archived_at": "2026-12-10T14:20:38.151438+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912659+00:00"
+      "archived_at": "2026-12-10T14:20:38.441403+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:38.668949+00:00"
+      "archived_at": "2026-12-10T14:20:37.501326+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370888,
-      "message_link": "https://t.me/IranintlTV/370888",
-      "text": "ویدیوهای رسیده به ایران‌اینترنشنال، مراسم خاکسپاری معین هرگلی، جوان ۱۹ ساله اهل ایذه در روز ۱۸ آذر را نشان می‌دهد. به‌گفته یک منبع آگاه، او ۱۶ آذر در بهارستان اصفهان با شلیک نیروهای بسیج کشته شد و نهادهای امنیتی خانواده‌اش را تهدید کردند که در صورت نپذیرفتن محدودیت‌های تحمیلی برای برگزاری مراسم، پیکرش را شبانه دفن خواهند کرد.",
+      "message_id": 370890,
+      "message_link": "https://t.me/IranintlTV/370890",
+      "text": "یک شهروند با انتشار ویدیویی در سانه‌های اجتماعی، درختان آسیب‌دیده و تنه‌های بدون پوست در محوطه تخت جمشید را نشان داد و با انتقاد از نبود آبیاری، آفت‌زدایی و نگهبانی گفت: «ما باید این درختان را به رسم امانتداری، سالم به نوادگان خود برسانیم.»",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:29:01",
-      "gregorian_utc": "2026-12-10T11:59:01+00:00",
+      "tehran_time": "16:00:20",
+      "gregorian_utc": "2026-12-10T12:30:20+00:00",
       "media_type": "video",
-      "media_size_bytes": 6025592,
-      "media_size_human": "5.75 MB",
+      "media_size_bytes": 7433269,
+      "media_size_human": "7.09 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370888_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370888_video.mp4",
+      "media_local_path": "media/IranintlTV_370890_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370890_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989821+00:00"
+      "archived_at": "2026-12-10T14:20:37.866288+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300298+00:00"
+      "archived_at": "2026-12-10T14:20:38.151471+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": "media/Mellig_124019_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124019_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912726+00:00"
+      "archived_at": "2026-12-10T14:20:38.441477+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": "media/zedTV_16640_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16640_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.668973+00:00"
+      "archived_at": "2026-12-10T14:20:37.501350+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370887,
-      "message_link": "https://t.me/IranintlTV/370887",
-      "text": "🎧نسخه صوتی اخبار نیمروزی | پنجشنبه ۱۹ آذر\n@iranintlTV",
+      "message_id": 370889,
+      "message_link": "https://t.me/IranintlTV/370889",
+      "text": "🔻اونای امری، سرمربی اسپانیایی استون‌ویلا، با امضای قراردادی جدید ماندن خود در ویلاپارک را تا سال ۲۰۳۱ قطعی کرد. باشگاه استون‌ویلا که از تابستان حفظ اونای امری ۵۵ ساله را در اولویت قرار داده بود، با ورود جدی ناصف ساویریس، مالک مشترک باشگاه، به مذاکرات سرعت داد.\n\n🔹امری که از نوامبر ۲۰۲۲ هدایت ویلا را بر عهده گرفته، فصل گذشته این تیم را قهرمان لیگ اروپا کرد تا نخستین جام بزرگ باشگاه از سال ۱۹۹۶ و نخستین عنوان اروپایی آن از سال ۱۹۸۲ به دست آید. او اکنون پس از میکل آرتتا، باسابقه‌ترین سرمربی فعلی لیگ برتر انگلیس است.\n\n🔹طبق گزارش‌ها، دامیان ویداگانی، مدیر اجرایی فوتبال و دست راست امری، به همراه روبرتو اولابه، رییس اجرایی فوتبال، نیز قراردادهای جدیدی امضا خواهند کرد. \n\n🔹این تمدید جایگاه امری را در ساختار باشگاه بیش از پیش تقویت می‌کند؛ همان‌طور که ویداگانی پیش‌تر گفته بود: «در استون‌ویلا تصمیم‌های ورزشی را اونای امری می‌گیرد و تمام. ما یک اصل داریم و آن پیروی از امری است، چون او رهبر ماست و بهتر از هر کسی نیازهای تیم را در هر لحظه می‌شناسد.»\n@iranintltvsport",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:23:18",
-      "gregorian_utc": "2026-12-10T11:53:18+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 30209569,
-      "media_size_human": "28.81 MB",
+      "tehran_time": "15:39:18",
+      "gregorian_utc": "2026-12-10T12:09:18+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 214212,
+      "media_size_human": "209.19 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370887_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370887_audio.mp3",
+      "media_local_path": "media/IranintlTV_370889_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370889_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989855+00:00"
+      "archived_at": "2026-12-10T14:20:37.866385+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.300332+00:00"
+      "archived_at": "2026-12-10T14:20:38.151507+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": "media/Mellig_124018_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124018_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912779+00:00"
+      "archived_at": "2026-12-10T14:20:38.441535+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": "media/zedTV_16639_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16639_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.668996+00:00"
+      "archived_at": "2026-12-10T14:20:37.501374+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370886,
-      "message_link": "https://t.me/IranintlTV/370886",
-      "text": "در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.\nبهترین بازیکن و مربی ۲۰۲۶ را هم شما انتخاب کنید.",
+      "message_id": 370888,
+      "message_link": "https://t.me/IranintlTV/370888",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال، مراسم خاکسپاری معین هرگلی، جوان ۱۹ ساله اهل ایذه در روز ۱۸ آذر را نشان می‌دهد. به‌گفته یک منبع آگاه، او ۱۶ آذر در بهارستان اصفهان با شلیک نیروهای بسیج کشته شد و نهادهای امنیتی خانواده‌اش را تهدید کردند که در صورت نپذیرفتن محدودیت‌های تحمیلی برای برگزاری مراسم، پیکرش را شبانه دفن خواهند کرد.",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:11:48",
-      "gregorian_utc": "2026-12-10T11:41:48+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 164778,
-      "media_size_human": "160.92 KB",
+      "tehran_time": "15:29:01",
+      "gregorian_utc": "2026-12-10T11:59:01+00:00",
+      "media_type": "video",
+      "media_size_bytes": 6025592,
+      "media_size_human": "5.75 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370886_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370886_photo.jpg",
+      "media_local_path": "media/IranintlTV_370888_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370888_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989876+00:00"
+      "archived_at": "2026-12-10T14:20:37.866409+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-10T14:10:39.300373+00:00"
+      "archived_at": "2026-12-10T14:20:38.151550+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": "media/Mellig_124017_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124017_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912831+00:00"
+      "archived_at": "2026-12-10T14:20:38.441591+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": "media/zedTV_16638_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16638_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.669061+00:00"
+      "archived_at": "2026-12-10T14:20:37.501398+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370885,
-      "message_link": "https://t.me/IranintlTV/370885",
-      "text": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، معین هرگلی، جوان ۱۹ ساله اهل ایذه، شامگاه دوشنبه ۱۶ آذر ۱۴۰۵ در منطقه بهارستان اصفهان با شلیک مستقیم نیروهای بسیج کشته شد.\n\nیک منبع آگاه به ایران‌اینترنشنال گفت نیروهای گشت بسیج به خودروی معین هرگلی دستور ایست دادند، اما او به دلیل نداشتن گواهینامه رانندگی و از ترس توقیف خودرو، به مسیر خود ادامه داد. ماموران در پی آن به سمت خودرو تیراندازی کردند و این جوان ۱۹ ساله بر اثر اصابت یکی از گلوله‌ها به کمرش کشته شد. یکی از دوستان او نیز که سرنشین خودرو بود، بازداشت شد.\n\nبه‌گفته این منبع، نهادهای امنیتی پس از گرفتن تعهد از خانواده معین هرگلی، از تحویل پیکر او خودداری کردند و خانواده را تحت فشار گذاشتند تا پیکر او را بدون برگزاری مراسم عمومی و صرفا با حضور اعضای درجه‌یک خانواده، در محل تعیین‌شده از سوی این نهادها به خاک بسپارند.\n\nاین منبع افزود نهادهای امنیتی خانواده را تهدید کردند که در صورت نپذیرفتن این شرایط، پیکر معین را شبانه دفن خواهند کرد و تنها محل قبر را به خانواده اطلاع خواهند داد.\n\nپیکر معین هرگلی روز چهارشنبه ۱۸ آذر، تحت فشارهای امنیتی و با محدودیت‌های تحمیل‌شده به خانواده، به خاک سپرده شد.",
+      "message_id": 370887,
+      "message_link": "https://t.me/IranintlTV/370887",
+      "text": "🎧نسخه صوتی اخبار نیمروزی | پنجشنبه ۱۹ آذر\n@iranintlTV",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:08:44",
-      "gregorian_utc": "2026-12-10T11:38:44+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 151064,
-      "media_size_human": "147.52 KB",
+      "tehran_time": "15:23:18",
+      "gregorian_utc": "2026-12-10T11:53:18+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 30209569,
+      "media_size_human": "28.81 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370885_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370885_photo.jpg",
+      "media_local_path": "media/IranintlTV_370887_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370887_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.989896+00:00"
+      "archived_at": "2026-12-10T14:20:37.866444+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300414+00:00"
+      "archived_at": "2026-12-10T14:20:38.151592+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": "media/Mellig_124016_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124016_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.912850+00:00"
+      "archived_at": "2026-12-10T14:20:38.441613+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": "media/zedTV_16637_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16637_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.669085+00:00"
+      "archived_at": "2026-12-10T14:20:37.501419+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370884,
-      "message_link": "https://t.me/IranintlTV/370884",
-      "text": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، معین هرگلی، جوان ۱۹ ساله اهل ایذه، شامگاه دوشنبه ۱۶ آذر ۱۴۰۵ در منطقه بهارستان اصفهان با شلیک مستقیم نیروهای بسیج کشته شد.\n\nیک منبع آگاه به ایران‌اینترنشنال گفت نیروهای گشت بسیج به خودروی معین هرگلی دستور ایست دادند، اما او به دلیل نداشتن گواهینامه رانندگی و از ترس توقیف خودرو، به مسیر خود ادامه داد. ماموران در پی آن به سمت خودرو تیراندازی کردند و این جوان ۱۹ ساله بر اثر اصابت یکی از گلوله‌ها به کمرش کشته شد. یکی از دوستان او نیز که سرنشین خودرو بود، بازداشت شد.\n\nبه‌گفته این منبع، نهادهای امنیتی پس از گرفتن تعهد از خانواده معین هرگلی، از تحویل پیکر او خودداری کردند و خانواده را تحت فشار گذاشتند تا پیکر او را بدون برگزاری مراسم عمومی و صرفا با حضور اعضای درجه‌یک خانواده، در محل تعیین‌شده از سوی این نهادها به خاک بسپارند.\n\nاین منبع افزود نهادهای امنیتی خانواده را تهدید کردند که در صورت نپذیرفتن این شرایط، پیکر معین را شبانه دفن خواهند کرد و تنها محل قبر را به خانواده اطلاع خواهند داد.\n\n\nhttps://iranintl.com/202612104077",
+      "message_id": 370886,
+      "message_link": "https://t.me/IranintlTV/370886",
+      "text": "در نظرسنجی بزرگ فوتبال رای بدهید و نتیجه را همان لحظه ببینید.\nبهترین بازیکن و مربی ۲۰۲۶ را هم شما انتخاب کنید.",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:01:47",
-      "gregorian_utc": "2026-12-10T11:31:47+00:00",
+      "tehran_time": "15:11:48",
+      "gregorian_utc": "2026-12-10T11:41:48+00:00",
       "media_type": "photo",
-      "media_size_bytes": 190662,
-      "media_size_human": "186.19 KB",
+      "media_size_bytes": 164778,
+      "media_size_human": "160.92 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370884_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370884_photo.jpg",
+      "media_local_path": "media/IranintlTV_370886_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370886_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.990012+00:00"
+      "archived_at": "2026-12-10T14:20:37.866467+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300492+00:00"
+      "archived_at": "2026-12-10T14:20:38.151688+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912875+00:00"
+      "archived_at": "2026-12-10T14:20:38.441641+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": "media/zedTV_16636_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16636_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.669108+00:00"
+      "archived_at": "2026-12-10T14:20:37.501439+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370883,
-      "message_link": "https://t.me/IranintlTV/370883",
-      "text": "ویدیوی ارسالی یک شهروند به ایران‌اینترنشنال، برخاستن دود تیره از محدوده پالایشگاه بیدبلند بهبهان را نشان می‌دهد.",
+      "message_id": 370885,
+      "message_link": "https://t.me/IranintlTV/370885",
+      "text": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، معین هرگلی، جوان ۱۹ ساله اهل ایذه، شامگاه دوشنبه ۱۶ آذر ۱۴۰۵ در منطقه بهارستان اصفهان با شلیک مستقیم نیروهای بسیج کشته شد.\n\nیک منبع آگاه به ایران‌اینترنشنال گفت نیروهای گشت بسیج به خودروی معین هرگلی دستور ایست دادند، اما او به دلیل نداشتن گواهینامه رانندگی و از ترس توقیف خودرو، به مسیر خود ادامه داد. ماموران در پی آن به سمت خودرو تیراندازی کردند و این جوان ۱۹ ساله بر اثر اصابت یکی از گلوله‌ها به کمرش کشته شد. یکی از دوستان او نیز که سرنشین خودرو بود، بازداشت شد.\n\nبه‌گفته این منبع، نهادهای امنیتی پس از گرفتن تعهد از خانواده معین هرگلی، از تحویل پیکر او خودداری کردند و خانواده را تحت فشار گذاشتند تا پیکر او را بدون برگزاری مراسم عمومی و صرفا با حضور اعضای درجه‌یک خانواده، در محل تعیین‌شده از سوی این نهادها به خاک بسپارند.\n\nاین منبع افزود نهادهای امنیتی خانواده را تهدید کردند که در صورت نپذیرفتن این شرایط، پیکر معین را شبانه دفن خواهند کرد و تنها محل قبر را به خانواده اطلاع خواهند داد.\n\nپیکر معین هرگلی روز چهارشنبه ۱۸ آذر، تحت فشارهای امنیتی و با محدودیت‌های تحمیل‌شده به خانواده، به خاک سپرده شد.",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "15:01:01",
-      "gregorian_utc": "2026-12-10T11:31:01+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4432231,
-      "media_size_human": "4.23 MB",
+      "tehran_time": "15:08:44",
+      "gregorian_utc": "2026-12-10T11:38:44+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 151064,
+      "media_size_human": "147.52 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370883_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370883_video.mp4",
+      "media_local_path": "media/IranintlTV_370885_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370885_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:38.990035+00:00"
+      "archived_at": "2026-12-10T14:20:37.866489+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T14:10:39.300520+00:00"
+      "archived_at": "2026-12-10T14:20:38.151720+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T14:10:39.912897+00:00"
+      "archived_at": "2026-12-10T14:20:38.441665+00:00"
     }
   ]
 }
