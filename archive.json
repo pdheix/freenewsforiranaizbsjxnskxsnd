@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:42:28.627020+00:00",
-  "shamsi_generated": "1405/09/19 00:42:28 تهران",
+  "generated_at": "2026-12-10T00:53:01.989088+00:00",
+  "shamsi_generated": "1405/09/19 00:53:01 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934376+00:00"
+      "archived_at": "2026-12-10T00:50:33.987468+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370831,
-      "message_link": "https://t.me/IranintlTV/370831",
-      "text": "مسرور بارزانی، نخست‌وزیر اقلیم کردستان عراق، چهارشنبه ۱۸ آذر در دیدار با عباس عراقچی، وزیر خارجه جمهوری اسلامی، گفت اجازه نخواهد داد از خاک اقلیم برای تهدید هیچ‌یک از کشورهای همسایه استفاده شود.\n\nعراقچی نیز در نشست خبری مشترک با بارزانی از موضع اقلیم کردستان قدردانی کرد و خواستار گسترش همکاری‌های امنیتی و اقتصادی شد.\n\nاین دیدار در حالی صورت گرفت که حضور احزاب کرد مخالف جمهوری اسلامی در اقلیم کردستان عراق از محورهای نگرانی تهران در مناسبات با اربیل و بغداد است.\nhttps://iranintl.com/202612094075",
+      "message_id": 370834,
+      "message_link": "https://t.me/IranintlTV/370834",
+      "text": "هم‌زمان با ادامه اعتراضات حامیان حزب‌الله به طرح خلع سلاح این گروه، رdیس‌جمهوری لبنان، درباره تهدید ثبات و صلح داخلی هشدار داد.\n\nگفت‌وگو با میثم مهرانی، تحلیلگر سیاسی\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "04:05:27",
-      "gregorian_utc": "2026-12-10T00:35:27+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 137378,
-      "media_size_human": "134.16 KB",
+      "tehran_time": "04:20:02",
+      "gregorian_utc": "2026-12-10T00:50:02+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3847865,
+      "media_size_human": "3.67 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370831_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370831_photo.jpg",
+      "media_local_path": "media/IranintlTV_370834_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370834_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.215804+00:00"
+      "archived_at": "2026-12-10T00:50:34.334779+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76866_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76866_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522231+00:00"
+      "archived_at": "2026-12-10T00:50:34.740162+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": "media/Mellig_124018_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124018_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.806894+00:00"
+      "archived_at": "2026-12-10T00:50:35.088162+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934408+00:00"
+      "archived_at": "2026-12-10T00:50:33.987505+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370830,
-      "message_link": "https://t.me/IranintlTV/370830",
-      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «آمریکا و دولت آینده اسرائیل در قبال جمهوری اسلامی چه رویکردی در پیش خواهند گرفت؟ مارکو روبیو، وزیر خارجه آمریکا، روز چهارشنبه در پاسخ به پرسشی درباره احتمال حمله اسرائیل به جمهوری اسلامی گفت واشینگتن منتظر است و پس از تشکیل دولت جدید با مقامات این کشور در این باره گفت‌وگو خواهد کرد.»\n@iranintltv",
+      "message_id": 370833,
+      "message_link": "https://t.me/IranintlTV/370833",
+      "text": "فاکس نیوز گزارش داد با نزدیک شدن به اولین سالگرد اعتراضات ضدحکومتی دی ماه، گمانه‌زنی‌ها درباره احتمال شکل‌گیری موج تازه‌ای از اعتراضات علیه جمهوری اسلامی افزایش یافته است.\n\nگزارش مریم رحمتی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "04:03:36",
-      "gregorian_utc": "2026-12-10T00:33:36+00:00",
+      "tehran_time": "04:14:37",
+      "gregorian_utc": "2026-12-10T00:44:37+00:00",
       "media_type": "video",
-      "media_size_bytes": 433927,
-      "media_size_human": "423.76 KB",
+      "media_size_bytes": 1723583,
+      "media_size_human": "1.64 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370830_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370830_video.mp4",
+      "media_local_path": "media/IranintlTV_370833_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370833_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.215870+00:00"
+      "archived_at": "2026-12-10T00:50:34.334846+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76865_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522283+00:00"
+      "archived_at": "2026-12-10T00:50:34.740231+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": "media/Mellig_124017_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124017_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.806969+00:00"
+      "archived_at": "2026-12-10T00:50:35.088258+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934427+00:00"
+      "archived_at": "2026-12-10T00:50:33.987529+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370829,
-      "message_link": "https://t.me/IranintlTV/370829",
-      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «رهبری مجتبی خامنه‌ای امروز ۹ ماهه شد ولی هنوز هیچ کس او را ندیده و حتی یک‌بار هم در انظار عمومی ظاهر نشده است.در این مدت، نه صدایی از او منتشر شده، نه تصویری، نه حتی یک سخنرانی.فقط 33 پیام مکتوب داده، وضعیتی که او را به یک رهبر قایمِ‌غایبِ تونل‌نشین تبدیل کرده است.»\n@iranintltv",
+      "message_id": 370832,
+      "message_link": "https://t.me/IranintlTV/370832",
+      "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، با رد درخواست دموکرات‌ها برای پایان دادن به جنگ با ایران و بازگرداندن نیروهای آمریکایی، تاکید کرد جمهوری اسلامی هرگز به سلاح هسته‌ای دست نخواهد یافت.\n\nترامپ در شبکه اجتماعی تروث سوشال نوشت: «در حال پیروزی در جنگ با ایران هستیم و دموکرات‌ها خواستار بازگرداندن نیروهایمان و پایان دادن به جنگ هستند، اما نمی‌توانیم چنین کاری کنیم، زیرا ایران هرگز نباید سلاح هسته‌ای داشته باشد و نخواهد داشت.»\n\nچاک شومر، رهبر دموکرات‌ها در سنای آمریکا، پیش‌تر اعلام کرده بود پایان دادن به جنگ با ایران از اولویت‌های دموکرات‌ها در ۱۰۰ روز نخست پس از آغاز به کار اکثریت جدید خواهد بود.\nhttps://iranintl.com/202612107010",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "03:29:43",
-      "gregorian_utc": "2026-12-09T23:59:43+00:00",
-      "media_type": "video",
-      "media_size_bytes": 760633,
-      "media_size_human": "742.81 KB",
+      "tehran_time": "04:14:28",
+      "gregorian_utc": "2026-12-10T00:44:28+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 264731,
+      "media_size_human": "258.53 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370829_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370829_video.mp4",
+      "media_local_path": "media/IranintlTV_370832_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370832_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.215915+00:00"
+      "archived_at": "2026-12-10T00:50:34.334950+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522316+00:00"
+      "archived_at": "2026-12-10T00:50:34.740274+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124016_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124016_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.806994+00:00"
+      "archived_at": "2026-12-10T00:50:35.088289+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934448+00:00"
+      "archived_at": "2026-12-10T00:50:33.987555+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370828,
-      "message_link": "https://t.me/IranintlTV/370828",
-      "text": "امیر گیتی، خبرنگار ایران‌اینترنشنال، با اشاره به پیام تازه منتسب به مجتبی خامنه‌ای گفت تفاوت در سبک نگارش پیام‌های او، اصالت این پیام‌ها را زیر سوال می‌برد. به گفته او، درخواست مجتبی خامنه‌ای از حامیان حکومت برای ماندن در خیابان‌ها، نشان‌دهنده ترس رهبران جمهوری اسلامی از شکل‌گیری موج تازه اعتراضات است.\n\nگیتی گفت تشدید بحران اقتصادی و اختلاف میان مقام‌های جمهوری اسلامی، نگرانی حاکمان را از بازگشت مردم به خیابان‌ها و پیوستن بخشی از بدنه حامی حکومت به اعتراضات افزایش داده است.\n@iranintltv",
+      "message_id": 370831,
+      "message_link": "https://t.me/IranintlTV/370831",
+      "text": "مسرور بارزانی، نخست‌وزیر اقلیم کردستان عراق، چهارشنبه ۱۸ آذر در دیدار با عباس عراقچی، وزیر خارجه جمهوری اسلامی، گفت اجازه نخواهد داد از خاک اقلیم برای تهدید هیچ‌یک از کشورهای همسایه استفاده شود.\n\nعراقچی نیز در نشست خبری مشترک با بارزانی از موضع اقلیم کردستان قدردانی کرد و خواستار گسترش همکاری‌های امنیتی و اقتصادی شد.\n\nاین دیدار در حالی صورت گرفت که حضور احزاب کرد مخالف جمهوری اسلامی در اقلیم کردستان عراق از محورهای نگرانی تهران در مناسبات با اربیل و بغداد است.\nhttps://iranintl.com/202612094075",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "03:24:47",
-      "gregorian_utc": "2026-12-09T23:54:47+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3800663,
-      "media_size_human": "3.62 MB",
+      "tehran_time": "04:05:27",
+      "gregorian_utc": "2026-12-10T00:35:27+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 137378,
+      "media_size_human": "134.16 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370828_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370828_video.mp4",
+      "media_local_path": "media/IranintlTV_370831_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370831_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.215966+00:00"
+      "archived_at": "2026-12-10T00:50:34.335023+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.522360+00:00"
+      "archived_at": "2026-12-10T00:50:34.740319+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807021+00:00"
+      "archived_at": "2026-12-10T00:50:35.088326+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934468+00:00"
+      "archived_at": "2026-12-10T00:50:33.987581+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370827,
-      "message_link": "https://t.me/IranintlTV/370827",
-      "text": "🎧نسخه صوتی اخبار شبانگاهی | چهارشنبه ۱۸ آذر\n@iranintlTV",
+      "message_id": 370830,
+      "message_link": "https://t.me/IranintlTV/370830",
+      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «آمریکا و دولت آینده اسرائیل در قبال جمهوری اسلامی چه رویکردی در پیش خواهند گرفت؟ مارکو روبیو، وزیر خارجه آمریکا، روز چهارشنبه در پاسخ به پرسشی درباره احتمال حمله اسرائیل به جمهوری اسلامی گفت واشینگتن منتظر است و پس از تشکیل دولت جدید با مقامات این کشور در این باره گفت‌وگو خواهد کرد.»\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "03:03:34",
-      "gregorian_utc": "2026-12-09T23:33:34+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 30205067,
-      "media_size_human": "28.81 MB",
+      "tehran_time": "04:03:36",
+      "gregorian_utc": "2026-12-10T00:33:36+00:00",
+      "media_type": "video",
+      "media_size_bytes": 433927,
+      "media_size_human": "423.76 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370827_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370827_audio.mp3",
+      "media_local_path": "media/IranintlTV_370830_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370830_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227185+00:00"
+      "archived_at": "2026-12-10T00:50:34.335078+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.522374+00:00"
+      "archived_at": "2026-12-10T00:50:34.740337+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807044+00:00"
+      "archived_at": "2026-12-10T00:50:35.088356+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934487+00:00"
+      "archived_at": "2026-12-10T00:50:33.987617+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370826,
-      "message_link": "https://t.me/IranintlTV/370826",
-      "text": "«یه چیزی تو همین حدود؟»\n\nعراقچی، اسم‌ها را بشنو!\n\nعباس عراقچی شمار کشته‌شدگان اعتراضات دی‌ماه ۱۴۰۴ را حدود ۳٬۱۷۰ نفر اعلام کرد و گفت حکومت نام همهٔ آن‌ها را منتشر کرده است. او افزود اگر کسی حتی یک نام به این فهرست اضافه کند، آمارهای بالاتر را می‌پذیرد.\n\nکامبیز حسینی در مونولوگ «برنامه» به این اظهارات می‌پردازد.\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
+      "message_id": 370829,
+      "message_link": "https://t.me/IranintlTV/370829",
+      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال گفت: «رهبری مجتبی خامنه‌ای امروز ۹ ماهه شد ولی هنوز هیچ کس او را ندیده و حتی یک‌بار هم در انظار عمومی ظاهر نشده است.در این مدت، نه صدایی از او منتشر شده، نه تصویری، نه حتی یک سخنرانی.فقط 33 پیام مکتوب داده، وضعیتی که او را به یک رهبر قایمِ‌غایبِ تونل‌نشین تبدیل کرده است.»\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:57:59",
-      "gregorian_utc": "2026-12-09T23:27:59+00:00",
+      "tehran_time": "03:29:43",
+      "gregorian_utc": "2026-12-09T23:59:43+00:00",
       "media_type": "video",
-      "media_size_bytes": 7100608,
-      "media_size_human": "6.77 MB",
+      "media_size_bytes": 760633,
+      "media_size_human": "742.81 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370826_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370826_video.mp4",
+      "media_local_path": "media/IranintlTV_370829_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370829_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227283+00:00"
+      "archived_at": "2026-12-10T00:50:34.335129+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76854_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522466+00:00"
+      "archived_at": "2026-12-10T00:50:34.740451+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807071+00:00"
+      "archived_at": "2026-12-10T00:50:35.088389+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934502+00:00"
+      "archived_at": "2026-12-10T00:50:33.987637+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370825,
-      "message_link": "https://t.me/IranintlTV/370825",
-      "text": "حمید بورد، سرپرست وزارت نفت جمهوری اسلامی، چهارشنبه ۱۸ آذر، اظهارات مقام‌های آمریکا درباره وضعیت نفت ایران را خلاف واقعیت خواند.\n\nبورد در شبکه اجتماعی ایکس نوشت: «گویا در واشینگتن مسابقه رجزخوانی برپاست، حال آنکه واقعیت نفت ایران با خیال‌پردازی‌های آنان بسیار متفاوت است. باد موافق همچنان بادبان‌ها را در دریاهای دوردست پر می‌کند.»\n\nمارکو روبیو، وزیر خارجه آمریکا، چهارشنبه گفت واشینگتن از عبور محموله‌های نفتی جهان از تنگه هرمز محافظت می‌کند و نفت ایران تنها نفتی است که از این آبراه عبور نمی‌کند.\n\nاسکات بسنت، وزیر خزانه‌داری آمریکا، نیز سه‌شنبه گفت ایران دیگر هیچ محموله نفت خامی در دریا ندارد و تاکید کرد واشینگتن در چارچوب عملیات «طرد اقتصادی» اجازه نخواهد داد تهران حتی یک قطره نفت بفروشد.\nhttps://iranintl.com/202612093389",
+      "message_id": 370828,
+      "message_link": "https://t.me/IranintlTV/370828",
+      "text": "امیر گیتی، خبرنگار ایران‌اینترنشنال، با اشاره به پیام تازه منتسب به مجتبی خامنه‌ای گفت تفاوت در سبک نگارش پیام‌های او، اصالت این پیام‌ها را زیر سوال می‌برد. به گفته او، درخواست مجتبی خامنه‌ای از حامیان حکومت برای ماندن در خیابان‌ها، نشان‌دهنده ترس رهبران جمهوری اسلامی از شکل‌گیری موج تازه اعتراضات است.\n\nگیتی گفت تشدید بحران اقتصادی و اختلاف میان مقام‌های جمهوری اسلامی، نگرانی حاکمان را از بازگشت مردم به خیابان‌ها و پیوستن بخشی از بدنه حامی حکومت به اعتراضات افزایش داده است.\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:56:54",
-      "gregorian_utc": "2026-12-09T23:26:54+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 151198,
-      "media_size_human": "147.65 KB",
+      "tehran_time": "03:24:47",
+      "gregorian_utc": "2026-12-09T23:54:47+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3800663,
+      "media_size_human": "3.62 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370825_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370825_photo.jpg",
+      "media_local_path": "media/IranintlTV_370828_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370828_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227394+00:00"
+      "archived_at": "2026-12-10T00:50:34.335191+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76853_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522487+00:00"
+      "archived_at": "2026-12-10T00:50:34.740479+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807097+00:00"
+      "archived_at": "2026-12-10T00:50:35.088425+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934531+00:00"
+      "archived_at": "2026-12-10T00:50:33.987671+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370824,
-      "message_link": "https://t.me/IranintlTV/370824",
-      "text": "شاهزاده رضا پهلوی گفت آمریکا برای جلوگیری دائمی از دستیابی جمهوری اسلامی به سلاح هسته‌ای باید از تلاش مردم ایران برای پایان دادن به این حکومت حمایت عملی کند.\n\nاو در پیامی که دفترش در شبکه اجتماعی ایکس منتشر کرد، گفت تا زمانی که جمهوری اسلامی در قدرت باشد، هر بار که فشارها کاهش یابد، حکومت فرصت خواهد یافت تلاش‌های خود را برای دستیابی به سلاح هسته‌ای تشدید کند.\n\nشاهزاده رضا پهلوی افزود: «ایرانیان برای تغییر آینده کشورشان به تصمیم واشینگتن چشم ندوخته‌اند. حمایت عملی آمریکا می‌تواند این مسیر را کوتاه‌تر کند و به سود هر دو ملت باشد.»\n\nاو پیش‌تر نیز ۱۶ آبان در مراسم دریافت جایزه آزادی بنیاد فریدریش ناومان تاکید کرده بود که فشار خارجی برای تضعیف جمهوری اسلامی ضروری است، اما نمی‌تواند جایگزین اراده مردم ایران شود. \nhttps://iranintl.com/202612094891",
+      "message_id": 370827,
+      "message_link": "https://t.me/IranintlTV/370827",
+      "text": "🎧نسخه صوتی اخبار شبانگاهی | چهارشنبه ۱۸ آذر\n@iranintlTV",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:37:05",
-      "gregorian_utc": "2026-12-09T23:07:05+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 193086,
-      "media_size_human": "188.56 KB",
+      "tehran_time": "03:03:34",
+      "gregorian_utc": "2026-12-09T23:33:34+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 30205067,
+      "media_size_human": "28.81 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370824_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370824_photo.jpg",
+      "media_local_path": "media/IranintlTV_370827_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370827_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227467+00:00"
+      "archived_at": "2026-12-10T00:50:34.344552+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76852_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522522+00:00"
+      "archived_at": "2026-12-10T00:50:34.740524+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807111+00:00"
+      "archived_at": "2026-12-10T00:50:35.088443+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934548+00:00"
+      "archived_at": "2026-12-10T00:50:33.987691+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370823,
-      "message_link": "https://t.me/IranintlTV/370823",
-      "text": "آرش از اصفهان: «آقای عراقچی! محسن رشیدی پدر سه دختر بود. پهلوانی که دیگر به خانه بازنگشت.»\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
+      "message_id": 370826,
+      "message_link": "https://t.me/IranintlTV/370826",
+      "text": "«یه چیزی تو همین حدود؟»\n\nعراقچی، اسم‌ها را بشنو!\n\nعباس عراقچی شمار کشته‌شدگان اعتراضات دی‌ماه ۱۴۰۴ را حدود ۳٬۱۷۰ نفر اعلام کرد و گفت حکومت نام همهٔ آن‌ها را منتشر کرده است. او افزود اگر کسی حتی یک نام به این فهرست اضافه کند، آمارهای بالاتر را می‌پذیرد.\n\nکامبیز حسینی در مونولوگ «برنامه» به این اظهارات می‌پردازد.\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:35:56",
-      "gregorian_utc": "2026-12-09T23:05:56+00:00",
+      "tehran_time": "02:57:59",
+      "gregorian_utc": "2026-12-09T23:27:59+00:00",
       "media_type": "video",
-      "media_size_bytes": 2230131,
-      "media_size_human": "2.13 MB",
+      "media_size_bytes": 7100608,
+      "media_size_human": "6.77 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370823_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370823_video.mp4",
+      "media_local_path": "media/IranintlTV_370826_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370826_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227507+00:00"
+      "archived_at": "2026-12-10T00:50:34.344710+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76851_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76851_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522556+00:00"
+      "archived_at": "2026-12-10T00:50:34.740564+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807133+00:00"
+      "archived_at": "2026-12-10T00:50:35.088475+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934562+00:00"
+      "archived_at": "2026-12-10T00:50:33.987708+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370822,
-      "message_link": "https://t.me/IranintlTV/370822",
-      "text": "حسام از مشهد: «آقای عراقچی! رضا قاسمی سه فرزند داشت. او در خیابان طبرسی با گلوله کشته شد.»\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
+      "message_id": 370825,
+      "message_link": "https://t.me/IranintlTV/370825",
+      "text": "حمید بورد، سرپرست وزارت نفت جمهوری اسلامی، چهارشنبه ۱۸ آذر، اظهارات مقام‌های آمریکا درباره وضعیت نفت ایران را خلاف واقعیت خواند.\n\nبورد در شبکه اجتماعی ایکس نوشت: «گویا در واشینگتن مسابقه رجزخوانی برپاست، حال آنکه واقعیت نفت ایران با خیال‌پردازی‌های آنان بسیار متفاوت است. باد موافق همچنان بادبان‌ها را در دریاهای دوردست پر می‌کند.»\n\nمارکو روبیو، وزیر خارجه آمریکا، چهارشنبه گفت واشینگتن از عبور محموله‌های نفتی جهان از تنگه هرمز محافظت می‌کند و نفت ایران تنها نفتی است که از این آبراه عبور نمی‌کند.\n\nاسکات بسنت، وزیر خزانه‌داری آمریکا، نیز سه‌شنبه گفت ایران دیگر هیچ محموله نفت خامی در دریا ندارد و تاکید کرد واشینگتن در چارچوب عملیات «طرد اقتصادی» اجازه نخواهد داد تهران حتی یک قطره نفت بفروشد.\nhttps://iranintl.com/202612093389",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:29:58",
-      "gregorian_utc": "2026-12-09T22:59:58+00:00",
-      "media_type": "video",
-      "media_size_bytes": 5752545,
-      "media_size_human": "5.49 MB",
+      "tehran_time": "02:56:54",
+      "gregorian_utc": "2026-12-09T23:26:54+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 151198,
+      "media_size_human": "147.65 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370822_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370822_video.mp4",
+      "media_local_path": "media/IranintlTV_370825_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370825_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227543+00:00"
+      "archived_at": "2026-12-10T00:50:34.344821+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.522589+00:00"
+      "archived_at": "2026-12-10T00:50:34.740619+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": "media/Mellig_124009_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124009_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.807155+00:00"
+      "archived_at": "2026-12-10T00:50:35.088501+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934575+00:00"
+      "archived_at": "2026-12-10T00:50:33.987724+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370821,
-      "message_link": "https://t.me/IranintlTV/370821",
-      "text": "ایال هولاتا، مشاور پیشین امنیت ملی اسرائیل، در گفت‌وگو با ایران‌اینترنشنال در واشینگتن هشدار داد جمهوری اسلامی در صورت دستیابی به تسلیحات شیمیایی، ممکن است از این سلاح‌ها علیه معترضان در ایران استفاده کند.\n\nهولاتا گفت: «این از جمله سلاح‌هایی است که آن‌ها می‌توانند علیه معترضان به کار ببرند. این موضوعی جدی است. ما نباید اجازه دهیم آن‌ها به چنین توانمندی‌هایی دست یابند.»\n\nاو تاکید کرد دستیابی جمهوری اسلامی به تسلیحات شیمیایی نه‌تنها برای اسرائیل و کشورهای حاشیه خلیج فارس، بلکه برای مردم ایران نیز تهدیدی به شمار می‌رود.\n\nهولاتا افزود اسرائیل باید توانمندی‌های اطلاعاتی و عملیاتی خود را برای شناسایی تلاش‌های جمهوری اسلامی در پنهان کردن فعالیت‌هایش تقویت کند و مانع دستیابی تهران به چنین تسلیحاتی شود.\n\nمشاور پیشین امنیت ملی اسرائیل همچنین این کشور را احتمالا قابل‌اعتمادترین متحد مردم ایران در منطقه توصیف کرد.\n\nهولاتا از سال ۲۰۲۱ تا ۲۰۲۳ ریاست شورای امنیت ملی اسرائیل را بر عهده داشت.\nhttps://iranintl.com/202612092864",
+      "message_id": 370824,
+      "message_link": "https://t.me/IranintlTV/370824",
+      "text": "شاهزاده رضا پهلوی گفت آمریکا برای جلوگیری دائمی از دستیابی جمهوری اسلامی به سلاح هسته‌ای باید از تلاش مردم ایران برای پایان دادن به این حکومت حمایت عملی کند.\n\nاو در پیامی که دفترش در شبکه اجتماعی ایکس منتشر کرد، گفت تا زمانی که جمهوری اسلامی در قدرت باشد، هر بار که فشارها کاهش یابد، حکومت فرصت خواهد یافت تلاش‌های خود را برای دستیابی به سلاح هسته‌ای تشدید کند.\n\nشاهزاده رضا پهلوی افزود: «ایرانیان برای تغییر آینده کشورشان به تصمیم واشینگتن چشم ندوخته‌اند. حمایت عملی آمریکا می‌تواند این مسیر را کوتاه‌تر کند و به سود هر دو ملت باشد.»\n\nاو پیش‌تر نیز ۱۶ آبان در مراسم دریافت جایزه آزادی بنیاد فریدریش ناومان تاکید کرده بود که فشار خارجی برای تضعیف جمهوری اسلامی ضروری است، اما نمی‌تواند جایگزین اراده مردم ایران شود. \nhttps://iranintl.com/202612094891",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:29:37",
-      "gregorian_utc": "2026-12-09T22:59:37+00:00",
+      "tehran_time": "02:37:05",
+      "gregorian_utc": "2026-12-09T23:07:05+00:00",
       "media_type": "photo",
-      "media_size_bytes": 192948,
-      "media_size_human": "188.43 KB",
+      "media_size_bytes": 193086,
+      "media_size_human": "188.56 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370821_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370821_photo.jpg",
+      "media_local_path": "media/IranintlTV_370824_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370824_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227616+00:00"
+      "archived_at": "2026-12-10T00:50:34.344914+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-10T00:40:36.522629+00:00"
+      "archived_at": "2026-12-10T00:50:34.740679+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807176+00:00"
+      "archived_at": "2026-12-10T00:50:35.088529+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934588+00:00"
+      "archived_at": "2026-12-10T00:50:33.987740+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370820,
-      "message_link": "https://t.me/IranintlTV/370820",
-      "text": "امشب ۲ دقیقه از زندگی علی‌اصغر صفری می‌گوییم\n\nعلی‌اصغر صفری حبیب‌آبادی رانندهٔ اتوبوس شرکت واحد اصفهان بود. هر روز مردم شهرش را به محل کار، مدرسه، دانشگاه و خانه می‌رساند. ۴۷ سال داشت و پدر دو فرزند بود. شامگاه ۱۹ دی ۱۴۰۴ در اعتراضات اصفهان کشته شد.\n\nامشب در «برنامه با کامبیز حسینی» ۲ دقیقه از زندگی علی‌اصغر می‌گوییم.\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
+      "message_id": 370823,
+      "message_link": "https://t.me/IranintlTV/370823",
+      "text": "آرش از اصفهان: «آقای عراقچی! محسن رشیدی پدر سه دختر بود. پهلوانی که دیگر به خانه بازنگشت.»\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:26:01",
-      "gregorian_utc": "2026-12-09T22:56:01+00:00",
+      "tehran_time": "02:35:56",
+      "gregorian_utc": "2026-12-09T23:05:56+00:00",
       "media_type": "video",
-      "media_size_bytes": 2328698,
-      "media_size_human": "2.22 MB",
+      "media_size_bytes": 2230131,
+      "media_size_human": "2.13 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370820_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370820_video.mp4",
+      "media_local_path": "media/IranintlTV_370823_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370823_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227662+00:00"
+      "archived_at": "2026-12-10T00:50:34.344969+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76848_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76848_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522668+00:00"
+      "archived_at": "2026-12-10T00:50:34.740732+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-10T00:40:36.807202+00:00"
+      "archived_at": "2026-12-10T00:50:35.088564+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934600+00:00"
+      "archived_at": "2026-12-10T00:50:33.987756+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370819,
-      "message_link": "https://t.me/IranintlTV/370819",
-      "text": "خبرگزاری مهر گزارش داد نیروهای اطلاعات سپاه پاسداران پنج نفر را در چالوس به‌دلیل «شعارنویسی و توزیع پرچم شیر و خورشید» بازداشت کردند.\n\nهم‌زمان با نزدیک شدن به سالگرد کشتار معترضان در ۱۸ و ۱۹ دی ۱۴۰۴، فشارهای امنیتی بر خانواده‌های کشته‌شدگان افزایش یافته است.\n\nاحضار به دادسرا، مسدود کردن حساب‌های بانکی و سیم‌کارت‌ها، حذف صفحات شبکه‌های اجتماعی و تهدید به بازداشت در صورت برگزاری مراسم سالگرد، از جمله این فشارهاست.\n\nبر اساس اطلاعات رسیده به ایران‌اینترنشنال، شماری از خانواده‌ها تحت فشار قرار گرفته‌اند تا صفحات اینستاگرام خود را حذف یا غیرفعال کنند و مطلب دیگری درباره عزیزانشان منتشر نکنند.\n\nاز برخی خانواده‌ها نیز خواسته شده است از واژه «جاویدنام» استفاده نکنند و این عبارت را از سنگ مزار عزیزانشان پاک کنند.\n\nماموران امنیتی با مراجعه به منازل شماری از خانواده‌ها تلاش کرده‌اند آنان را وادار کنند عزیزانشان را «شهید» معرفی کنند و مسوولیت کشته شدن آن‌ها را به اسرائیل و آمریکا نسبت دهند.\n\nخانواده‌هایی که در برابر این خواسته مقاومت کرده‌اند، به صدور حکم جلب تهدید شده‌اند.\nhttps://iranintl.com/202612097732",
+      "message_id": 370822,
+      "message_link": "https://t.me/IranintlTV/370822",
+      "text": "حسام از مشهد: «آقای عراقچی! رضا قاسمی سه فرزند داشت. او در خیابان طبرسی با گلوله کشته شد.»\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "02:04:17",
-      "gregorian_utc": "2026-12-09T22:34:17+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 280720,
-      "media_size_human": "274.14 KB",
+      "tehran_time": "02:29:58",
+      "gregorian_utc": "2026-12-09T22:59:58+00:00",
+      "media_type": "video",
+      "media_size_bytes": 5752545,
+      "media_size_human": "5.49 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370819_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370819_photo.jpg",
+      "media_local_path": "media/IranintlTV_370822_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370822_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227741+00:00"
+      "archived_at": "2026-12-10T00:50:34.345016+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76847_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76847_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522744+00:00"
+      "archived_at": "2026-12-10T00:50:34.740843+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807223+00:00"
+      "archived_at": "2026-12-10T00:50:35.088591+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934612+00:00"
+      "archived_at": "2026-12-10T00:50:33.987771+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370818,
-      "message_link": "https://t.me/IranintlTV/370818",
-      "text": "عفو بین‌الملل، یکی از شناخته‌شده‌ترین سازمان‌های مدافع حقوق بشر در جهان، با انتقادهایی از سوی یکی از فعالان پیشین خود درباره نحوه مواجهه با مسئله ایران روبه‌رو شده است. سارا ساعی، هماهنگ‌کننده داوطلب پیشین امور ایران در عفو بین‌الملل بریتانیا، در گفت‌وگو با روزنامه تایمز، این سازمان را به مدارا با دیدگاه‌های حامی جمهوری اسلامی و به حاشیه راندن مسئله نقض حقوق بشر در ایران، در سایه تمرکز بر غزه، متهم کرده است.\n@iranintltv",
+      "message_id": 370821,
+      "message_link": "https://t.me/IranintlTV/370821",
+      "text": "ایال هولاتا، مشاور پیشین امنیت ملی اسرائیل، در گفت‌وگو با ایران‌اینترنشنال در واشینگتن هشدار داد جمهوری اسلامی در صورت دستیابی به تسلیحات شیمیایی، ممکن است از این سلاح‌ها علیه معترضان در ایران استفاده کند.\n\nهولاتا گفت: «این از جمله سلاح‌هایی است که آن‌ها می‌توانند علیه معترضان به کار ببرند. این موضوعی جدی است. ما نباید اجازه دهیم آن‌ها به چنین توانمندی‌هایی دست یابند.»\n\nاو تاکید کرد دستیابی جمهوری اسلامی به تسلیحات شیمیایی نه‌تنها برای اسرائیل و کشورهای حاشیه خلیج فارس، بلکه برای مردم ایران نیز تهدیدی به شمار می‌رود.\n\nهولاتا افزود اسرائیل باید توانمندی‌های اطلاعاتی و عملیاتی خود را برای شناسایی تلاش‌های جمهوری اسلامی در پنهان کردن فعالیت‌هایش تقویت کند و مانع دستیابی تهران به چنین تسلیحاتی شود.\n\nمشاور پیشین امنیت ملی اسرائیل همچنین این کشور را احتمالا قابل‌اعتمادترین متحد مردم ایران در منطقه توصیف کرد.\n\nهولاتا از سال ۲۰۲۱ تا ۲۰۲۳ ریاست شورای امنیت ملی اسرائیل را بر عهده داشت.\nhttps://iranintl.com/202612092864",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "01:57:17",
-      "gregorian_utc": "2026-12-09T22:27:17+00:00",
-      "media_type": "video",
-      "media_size_bytes": 1371520,
-      "media_size_human": "1.31 MB",
+      "tehran_time": "02:29:37",
+      "gregorian_utc": "2026-12-09T22:59:37+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 192948,
+      "media_size_human": "188.43 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370818_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370818_video.mp4",
+      "media_local_path": "media/IranintlTV_370821_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370821_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227782+00:00"
+      "archived_at": "2026-12-10T00:50:34.345123+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76846_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76846_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522771+00:00"
+      "archived_at": "2026-12-10T00:50:34.740880+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807236+00:00"
+      "archived_at": "2026-12-10T00:50:35.088640+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:35.934624+00:00"
+      "archived_at": "2026-12-10T00:50:33.987786+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 370817,
-      "message_link": "https://t.me/IranintlTV/370817",
-      "text": "مارکو روبیو، وزیر خارجه آمریکا، گفت جمهوری اسلامی می‌تواند مانند دیگر کشورها از انرژی هسته‌ای غیرنظامی برخوردار باشد، اما برای این هدف نیازی به غنی‌سازی اورانیوم ندارد.\n\nاو با اشاره به شعار «مرگ بر آمریکا» گفت: «نمی‌خواهیم کشوری که خواهان مرگ برای آمریکا است، توانایی غنی‌سازی اورانیوم را داشته باشد.»\n\nروبیو جمهوری اسلامی را «حامی دولتی تروریسم» خواند و گفت اصرار تهران بر غنی‌سازی نشان می‌دهد هدف آن فراتر از دستیابی به انرژی هسته‌ای غیرنظامی است.\n@iranintltv",
+      "message_id": 370820,
+      "message_link": "https://t.me/IranintlTV/370820",
+      "text": "امشب ۲ دقیقه از زندگی علی‌اصغر صفری می‌گوییم\n\nعلی‌اصغر صفری حبیب‌آبادی رانندهٔ اتوبوس شرکت واحد اصفهان بود. هر روز مردم شهرش را به محل کار، مدرسه، دانشگاه و خانه می‌رساند. ۴۷ سال داشت و پدر دو فرزند بود. شامگاه ۱۹ دی ۱۴۰۴ در اعتراضات اصفهان کشته شد.\n\nامشب در «برنامه با کامبیز حسینی» ۲ دقیقه از زندگی علی‌اصغر می‌گوییم.\n\n\n\n«یک ایران صدای شما را می‌شنود»\n\nدوشنبه تا پنجشنبه ۱۱ شب تهران\n\nاز تلویزیون ایران اینترنشنال\n\n\n\nتماشای نسخه کامل این قسمت از «برنامه» در یوتیوب:\n\nhttps://youtu.be/8nwpCZHmQ_I\n@iranintltv",
       "shamsi_date": "1405/09/19",
-      "tehran_time": "01:54:12",
-      "gregorian_utc": "2026-12-09T22:24:12+00:00",
+      "tehran_time": "02:26:01",
+      "gregorian_utc": "2026-12-09T22:56:01+00:00",
       "media_type": "video",
-      "media_size_bytes": 1213753,
-      "media_size_human": "1.16 MB",
+      "media_size_bytes": 2328698,
+      "media_size_human": "2.22 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_370817_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370817_video.mp4",
+      "media_local_path": "media/IranintlTV_370820_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_370820_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.227825+00:00"
+      "archived_at": "2026-12-10T00:50:34.345185+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76841_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76841_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-10T00:40:36.522825+00:00"
+      "archived_at": "2026-12-10T00:50:34.740956+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-10T00:40:36.807248+00:00"
+      "archived_at": "2026-12-10T00:50:35.088663+00:00"
     }
   ]
 }
