@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:02:25.986636+00:00",
-  "shamsi_generated": "1405/09/24 11:02:25 تهران",
+  "generated_at": "2026-12-15T11:12:36.620518+00:00",
+  "shamsi_generated": "1405/09/24 11:12:36 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -24,48 +24,48 @@
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16803,
-      "message_link": "https://t.me/zedTV/16803",
-      "text": "بحران معیشت: جهش قیمت خدمات خودرو و قطع برق صنایع؛ تداوم آلودگی هوا ناشی از مازوت‌سوزی.\nگسترش فقر در زاهدان: بحران دارو و ناتوانی در تأمین کالاهای اساسی در سایه تورم افسارگسیخته.\nاعتراض به سوءمدیریت: اولویت‌بندی بودجه برای مراکز حکومتی همزمان با تعطیلی مدارس و دانشگاه‌ها.",
+      "message_id": 16804,
+      "message_link": "https://t.me/zedTV/16804",
+      "text": "صدور حکم نهایی برای ۲۶۳۲ معترض در تهران؛ ثبت بیش از ۵۳ هزار بازداشت در خیزش اخیر.\nبیش از ۲۰۰ نفر در خطر اعدام؛ تداوم استفاده از دستگاه قضایی برای سرکوب قیام‌های مردمی.\nفشار حداکثری بر مخالفان و تشکیل هزاران پرونده قضایی جهت بقای رژیم.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "14:00:11",
-      "gregorian_utc": "2026-12-15T10:30:11+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.924881+00:00"
+      "tehran_time": "14:33:18",
+      "gregorian_utc": "2026-12-15T11:03:18+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 61046,
+      "media_size_human": "59.62 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16804_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16804_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-15T11:10:33.398964+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371570,
-      "message_link": "https://t.me/IranintlTV/371570",
-      "text": "مسئول سیاست خارجی اتحادیه اروپا، در نشست خبری مشترک با وزیر خارجه اسرائیل گفت که همکاری نظامی روسیه و جمهوری اسلامی نشان می‌دهد امنیت اروپا و اسرائیل به یکدیگر پیوند خورده است. \nکایا کالاس گفت: «اقدامات ایران تهدیدی برای منطقه و فراتر از آن است و ما قاطعانه باور داریم که ایران هرگز نباید به سلاح هسته‌ای دست پیدا کند.»\n\n@iranintltv\n\n@iranintltv",
+      "message_id": 371571,
+      "message_link": "https://t.me/IranintlTV/371571",
+      "text": "مسئول سیاست خارجی اتحادیه اروپا، در نشست خبری مشترک با وزیر خارجه اسرائیل گفت که همکاری نظامی روسیه و جمهوری اسلامی نشان می‌دهد امنیت اروپا و اسرائیل به یکدیگر پیوند خورده است. \n\nکایا کالاس گفت: «اقدامات ایران تهدیدی برای منطقه و فراتر از آن است و ما قاطعانه باور داریم که ایران هرگز نباید به سلاح هسته‌ای دست پیدا کند.»\n\n@iranintltv",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "14:30:42",
-      "gregorian_utc": "2026-12-15T11:00:42+00:00",
+      "tehran_time": "14:31:01",
+      "gregorian_utc": "2026-12-15T11:01:01+00:00",
       "media_type": "video",
       "media_size_bytes": 1006073,
       "media_size_human": "982.49 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371570_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371570_video.mp4",
+      "media_local_path": "media/IranintlTV_371571_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371571_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171117+00:00"
+      "archived_at": "2026-12-15T11:10:33.765136+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76882,
-      "message_link": "https://t.me/satlastnews/76882",
-      "text": "⭕️ احتمال حذف تنها شبکه SD موسیقی فارسی زبان!\n\nزمزمه هایی از قطع نسخه SD رادیو جوان در آینده ای نزدیک به گوش می‌رسد.\n\nرادیو جوان تنها بازمانده شبکه های موسیقی فارسی زبان است که نسخه SD هم دارد.\n\n@SatLastNews",
-      "shamsi_date": "1405/09/23",
-      "tehran_time": "17:29:47",
-      "gregorian_utc": "2026-12-14T13:59:47+00:00",
+      "message_id": 76883,
+      "message_link": "https://t.me/satlastnews/76883",
+      "text": "⭕️ اطلاعیه درباره شبکه QC Test\n\nشبکه ای که تحت عنوان QC Test در ماهواره ترکمنعالم در دو فرکانس 10762 افقی 30000 و همچنین 11420 افقی 27500 روی آنتن رفته صرفا یک تست ابزار فنی جدید است و هیچ ربطی به پرشیانا و رادیو جوان و ... ندارد!\n\nروز گذشته برخی از کانال های تلگرامی اعلام کرده بودند که پرشیانا اسپورت 1 و رادیو جوان در حال پخش از این شبکه هستند که اطلاع رسانی شتاب زده بود.\n\nاین شبکه صرفا جهت تست است و حتی نام \"Test\" روی آن قرار دارد.\n\n@SatLastNews",
+      "shamsi_date": "1405/09/24",
+      "tehran_time": "14:37:11",
+      "gregorian_utc": "2026-12-15T11:07:11+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.425562+00:00"
+      "archived_at": "2026-12-15T11:10:34.076932+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,17 +91,17 @@
       "media_local_path": "media/Mellig_124141_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124141_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667416+00:00"
+      "archived_at": "2026-12-15T11:10:34.459952+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16802,
-      "message_link": "https://t.me/zedTV/16802",
-      "text": "الشرق الاوسط: حمایت ۶۵ درصدی اسرائیلی‌ها از حمله نظامی فوری به جمهوری اسلامی.\nافزایش فشار افکار عمومی برای اقدام قاطع علیه مواضع رژیم.\nاجماع گسترده در اسرائیل جهت آغاز عملیات نظامی.",
+      "message_id": 16803,
+      "message_link": "https://t.me/zedTV/16803",
+      "text": "بحران معیشت: جهش قیمت خدمات خودرو و قطع برق صنایع؛ تداوم آلودگی هوا ناشی از مازوت‌سوزی.\nگسترش فقر در زاهدان: بحران دارو و ناتوانی در تأمین کالاهای اساسی در سایه تورم افسارگسیخته.\nاعتراض به سوءمدیریت: اولویت‌بندی بودجه برای مراکز حکومتی همزمان با تعطیلی مدارس و دانشگاه‌ها.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "12:22:35",
-      "gregorian_utc": "2026-12-15T08:52:35+00:00",
+      "tehran_time": "14:00:11",
+      "gregorian_utc": "2026-12-15T10:30:11+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -109,7 +109,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.924915+00:00"
+      "archived_at": "2026-12-15T11:10:33.398996+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,25 +127,25 @@
       "media_local_path": "media/IranintlTV_371569_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371569_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171167+00:00"
+      "archived_at": "2026-12-15T11:10:33.765184+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76881,
-      "message_link": "https://t.me/satlastnews/76881",
-      "text": "",
+      "message_id": 76882,
+      "message_link": "https://t.me/satlastnews/76882",
+      "text": "⭕️ احتمال حذف تنها شبکه SD موسیقی فارسی زبان!\n\nزمزمه هایی از قطع نسخه SD رادیو جوان در آینده ای نزدیک به گوش می‌رسد.\n\nرادیو جوان تنها بازمانده شبکه های موسیقی فارسی زبان است که نسخه SD هم دارد.\n\n@SatLastNews",
       "shamsi_date": "1405/09/23",
-      "tehran_time": "00:12:58",
-      "gregorian_utc": "2026-12-13T20:42:58+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 34349,
-      "media_size_human": "33.54 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76881_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76881_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425618+00:00"
+      "tehran_time": "17:29:47",
+      "gregorian_utc": "2026-12-14T13:59:47+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-15T11:10:34.076986+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,25 +163,25 @@
       "media_local_path": "media/Mellig_124140_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124140_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667512+00:00"
+      "archived_at": "2026-12-15T11:10:34.460011+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16801,
-      "message_link": "https://t.me/zedTV/16801",
-      "text": "محسن رضایی: آغاز تلاش‌های جمهوری اسلامی برای شکستن محاصره دریایی آمریکا.\nصدور نخستین دستور عملیاتی توسط ستاد کل نیروهای مسلح در این رابطه.\nتداوم لفاظی‌های مقامات حکومتی در پی تشدید فشارهای بین‌المللی.",
+      "message_id": 16802,
+      "message_link": "https://t.me/zedTV/16802",
+      "text": "الشرق الاوسط: حمایت ۶۵ درصدی اسرائیلی‌ها از حمله نظامی فوری به جمهوری اسلامی.\nافزایش فشار افکار عمومی برای اقدام قاطع علیه مواضع رژیم.\nاجماع گسترده در اسرائیل جهت آغاز عملیات نظامی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "11:22:53",
-      "gregorian_utc": "2026-12-15T07:52:53+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 133470,
-      "media_size_human": "130.34 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_16801_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16801_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:47.924979+00:00"
+      "tehran_time": "12:22:35",
+      "gregorian_utc": "2026-12-15T08:52:35+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-15T11:10:33.399015+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,25 +199,25 @@
       "media_local_path": "media/IranintlTV_371568_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371568_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171203+00:00"
+      "archived_at": "2026-12-15T11:10:33.765220+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76880,
-      "message_link": "https://t.me/satlastnews/76880",
-      "text": "⭕️ دو شبکه آینه تی‌وی و همبستگی متعلق به داریوش اقبالی، خواننده ایرانی، از ماهواره یاهست قطع شدند.\n\n@SatLastNews",
+      "message_id": 76881,
+      "message_link": "https://t.me/satlastnews/76881",
+      "text": "",
       "shamsi_date": "1405/09/23",
       "tehran_time": "00:12:58",
       "gregorian_utc": "2026-12-13T20:42:58+00:00",
       "media_type": "photo",
-      "media_size_bytes": 83013,
-      "media_size_human": "81.07 KB",
+      "media_size_bytes": 34349,
+      "media_size_human": "33.54 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76880_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76880_photo.jpg",
+      "media_local_path": "media/satlastnews_76881_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76881_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425654+00:00"
+      "archived_at": "2026-12-15T11:10:34.077030+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,25 +235,25 @@
       "media_local_path": "media/Mellig_124139_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124139_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667546+00:00"
+      "archived_at": "2026-12-15T11:10:34.460039+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16799,
-      "message_link": "https://t.me/zedTV/16799",
-      "text": "تمدید بازداشت امیرسالار داوودی برای سومین بار توسط دادسرای عمومی اصفهان.\nانتقال این مدافع حقوق بشر به شعبه بازپرسی با دست‌بند و پابند.\nتداوم فشارهای امنیتی و قضایی رژیم علیه وکلای مستقل در ایران.",
+      "message_id": 16801,
+      "message_link": "https://t.me/zedTV/16801",
+      "text": "محسن رضایی: آغاز تلاش‌های جمهوری اسلامی برای شکستن محاصره دریایی آمریکا.\nصدور نخستین دستور عملیاتی توسط ستاد کل نیروهای مسلح در این رابطه.\nتداوم لفاظی‌های مقامات حکومتی در پی تشدید فشارهای بین‌المللی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "11:20:59",
-      "gregorian_utc": "2026-12-15T07:50:59+00:00",
+      "tehran_time": "11:22:53",
+      "gregorian_utc": "2026-12-15T07:52:53+00:00",
       "media_type": "photo",
-      "media_size_bytes": 161855,
-      "media_size_human": "158.06 KB",
+      "media_size_bytes": 133470,
+      "media_size_human": "130.34 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_16799_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16799_photo.jpg",
+      "media_local_path": "media/zedTV_16801_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16801_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:47.925011+00:00"
+      "archived_at": "2026-12-15T11:10:33.399047+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,25 +271,25 @@
       "media_local_path": "media/IranintlTV_371567_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371567_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171228+00:00"
+      "archived_at": "2026-12-15T11:10:33.765245+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76878,
-      "message_link": "https://t.me/satlastnews/76878",
-      "text": "**پخش ماهواره‌ای شبکه پیشران فراتر**\n\nدوستان عزیزی که ساکن خارج از کشور هستید و نمیتوانید شبکه فراتر را از طریق پخش زمینی دریافت کنید، شما می‌توانید از طریق ماهواره بدر یا اکسپرس، با استفاده از یک گیرنده تلویزیونی 4K با امکان دریافت به صورت DVBS2 و کدک HEVC 10bit که از فناوری HLG HDR نیز پشتیبانی کند، فرکانس‌ شبکه IRIB UHD را روی ماهواره بدر ۸ در موقعیت ۲۶ درجه شرقی یا اکسپرس AM7 در موقعیت ۴۰ درجه شرقی دریافت کرده و از تصاویر با کیفیت 4K-HDR شبکه پیشران فراتر لذت ببرید.\n\nمشخصات ماهواره:\n\nپخش شبکه فراتر از ماهواره بدر:\nSatellite: Badr8@26'E\nFrequency: 11900 MHZ\nPolarization: Vertical\nSymbolRate: 30000\nDVBS2-8PSK\n\nپخش شبکه فراتر از ماهواره اکسپرس:\nSatellite: Express AM7@40'E\nFrequency: 11637 MHZ\nPolarization: Horizontal\nSymbolRate: 30000\n\n شبــکه پیشــران فـراتـر\nفنــــاوری بـرتـر\n@IRIBUHD\nhttps://www.iribuhd.ir/",
-      "shamsi_date": "1405/09/22",
-      "tehran_time": "15:35:45",
-      "gregorian_utc": "2026-12-13T12:05:45+00:00",
+      "message_id": 76880,
+      "message_link": "https://t.me/satlastnews/76880",
+      "text": "⭕️ دو شبکه آینه تی‌وی و همبستگی متعلق به داریوش اقبالی، خواننده ایرانی، از ماهواره یاهست قطع شدند.\n\n@SatLastNews",
+      "shamsi_date": "1405/09/23",
+      "tehran_time": "00:12:58",
+      "gregorian_utc": "2026-12-13T20:42:58+00:00",
       "media_type": "photo",
-      "media_size_bytes": 217995,
-      "media_size_human": "212.89 KB",
+      "media_size_bytes": 83013,
+      "media_size_human": "81.07 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76878_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76878_photo.jpg",
+      "media_local_path": "media/satlastnews_76880_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76880_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425738+00:00"
+      "archived_at": "2026-12-15T11:10:34.077062+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,25 +307,25 @@
       "media_local_path": "media/Mellig_124138_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124138_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667579+00:00"
+      "archived_at": "2026-12-15T11:10:34.460067+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16798,
-      "message_link": "https://t.me/zedTV/16798",
-      "text": "وزیر خزانه‌داری آمریکا: وابستگی رژیم به بازارهای جهانی بسیار بیشتر از نیاز بازار به نفت ایران است.\nگزارش‌ها از اتمام ذخایر ارزی و بلوکه شدن ۹ میلیارد دلار درآمد نفتی توسط واسطه‌های خارجی خبر می‌دهند.\nاورشلیم پست: برآورد اطلاعاتی از وقوع شوک اقتصادی مرگبار و تهدید بقای جمهوری اسلامی ظرف یک سال آینده.",
+      "message_id": 16799,
+      "message_link": "https://t.me/zedTV/16799",
+      "text": "تمدید بازداشت امیرسالار داوودی برای سومین بار توسط دادسرای عمومی اصفهان.\nانتقال این مدافع حقوق بشر به شعبه بازپرسی با دست‌بند و پابند.\nتداوم فشارهای امنیتی و قضایی رژیم علیه وکلای مستقل در ایران.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "11:16:46",
-      "gregorian_utc": "2026-12-15T07:46:46+00:00",
+      "tehran_time": "11:20:59",
+      "gregorian_utc": "2026-12-15T07:50:59+00:00",
       "media_type": "photo",
-      "media_size_bytes": 57358,
-      "media_size_human": "56.01 KB",
+      "media_size_bytes": 161855,
+      "media_size_human": "158.06 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_16798_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16798_photo.jpg",
+      "media_local_path": "media/zedTV_16799_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16799_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:47.925038+00:00"
+      "archived_at": "2026-12-15T11:10:33.399076+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,25 +343,25 @@
       "media_local_path": "media/IranintlTV_371566_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371566_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171288+00:00"
+      "archived_at": "2026-12-15T11:10:33.765295+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76877,
-      "message_link": "https://t.me/satlastnews/76877",
-      "text": "⭕️ قابل توجه علاقمندان به فوتبال\n\nنکته جالب: در صورتی که پرشیانا اسپورت ۱ رو از 10762 عمودی و پرشیانا اسپورت ۲ رو از 10803 افقی دریافت می‌کنید، تصاویر رقابت های ورزشی را ۱۱ ثانیه زودتر از دو فرکانس 11382 و 11343 مشاهده خواهید نمود!\n\nاین به دلیل اختلاف جغرافیایی در محل آپلینک فرکانس های نامبرده است.\n\n@SatLastNews",
+      "message_id": 76878,
+      "message_link": "https://t.me/satlastnews/76878",
+      "text": "**پخش ماهواره‌ای شبکه پیشران فراتر**\n\nدوستان عزیزی که ساکن خارج از کشور هستید و نمیتوانید شبکه فراتر را از طریق پخش زمینی دریافت کنید، شما می‌توانید از طریق ماهواره بدر یا اکسپرس، با استفاده از یک گیرنده تلویزیونی 4K با امکان دریافت به صورت DVBS2 و کدک HEVC 10bit که از فناوری HLG HDR نیز پشتیبانی کند، فرکانس‌ شبکه IRIB UHD را روی ماهواره بدر ۸ در موقعیت ۲۶ درجه شرقی یا اکسپرس AM7 در موقعیت ۴۰ درجه شرقی دریافت کرده و از تصاویر با کیفیت 4K-HDR شبکه پیشران فراتر لذت ببرید.\n\nمشخصات ماهواره:\n\nپخش شبکه فراتر از ماهواره بدر:\nSatellite: Badr8@26'E\nFrequency: 11900 MHZ\nPolarization: Vertical\nSymbolRate: 30000\nDVBS2-8PSK\n\nپخش شبکه فراتر از ماهواره اکسپرس:\nSatellite: Express AM7@40'E\nFrequency: 11637 MHZ\nPolarization: Horizontal\nSymbolRate: 30000\n\n شبــکه پیشــران فـراتـر\nفنــــاوری بـرتـر\n@IRIBUHD\nhttps://www.iribuhd.ir/",
       "shamsi_date": "1405/09/22",
-      "tehran_time": "01:00:20",
-      "gregorian_utc": "2026-12-12T21:30:20+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.425777+00:00"
+      "tehran_time": "15:35:45",
+      "gregorian_utc": "2026-12-13T12:05:45+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 217995,
+      "media_size_human": "212.89 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/satlastnews_76878_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76878_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-15T11:10:34.077133+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,25 +379,25 @@
       "media_local_path": "media/Mellig_124137_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124137_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667614+00:00"
+      "archived_at": "2026-12-15T11:10:34.460098+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16797,
-      "message_link": "https://t.me/zedTV/16797",
-      "text": "آمادگی ملت ایران برای سالگرد قیام‌های مردمی همزمان با جشن‌های جهانی.\nتداوم فراخوان‌ها برای ایستادگی ملی و یادبود جان‌باختگان راه آزادی.\nتمرکز بر همبستگی سراسری در آستانه سالگرد خیزش‌های دی‌ماه.",
+      "message_id": 16798,
+      "message_link": "https://t.me/zedTV/16798",
+      "text": "وزیر خزانه‌داری آمریکا: وابستگی رژیم به بازارهای جهانی بسیار بیشتر از نیاز بازار به نفت ایران است.\nگزارش‌ها از اتمام ذخایر ارزی و بلوکه شدن ۹ میلیارد دلار درآمد نفتی توسط واسطه‌های خارجی خبر می‌دهند.\nاورشلیم پست: برآورد اطلاعاتی از وقوع شوک اقتصادی مرگبار و تهدید بقای جمهوری اسلامی ظرف یک سال آینده.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "11:06:59",
-      "gregorian_utc": "2026-12-15T07:36:59+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925059+00:00"
+      "tehran_time": "11:16:46",
+      "gregorian_utc": "2026-12-15T07:46:46+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 57358,
+      "media_size_human": "56.01 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16798_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16798_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-15T11:10:33.399104+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,25 +415,25 @@
       "media_local_path": "media/IranintlTV_371565_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371565_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.171385+00:00"
+      "archived_at": "2026-12-15T11:10:33.765388+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76875,
-      "message_link": "https://t.me/satlastnews/76875",
-      "text": "⭕️ اگر ساکن جنوب کشور هستید:\n\nهمواره می توانید چندین شبکه تلویزیونی فارسی زبان را بر روی فرکانس اختصاصی نیمه جنوبی کشور، از طریق ماهواره ترکمنعالم دریافت نمایید.\n\nاین دو فرکانس گزیده ای از بهترین شبکه های واقع بر روی ماهواره ترکمنعالم به زبان فارسی هستند:\n\n**TurkmenAlem / Yahsat\n11420 H 27500\n11343 H 27500**\n\n@SatLastNews",
-      "shamsi_date": "1405/09/21",
-      "tehran_time": "19:44:12",
-      "gregorian_utc": "2026-12-12T16:14:12+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 87858,
-      "media_size_human": "85.80 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76875_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76875_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425824+00:00"
+      "message_id": 76877,
+      "message_link": "https://t.me/satlastnews/76877",
+      "text": "⭕️ قابل توجه علاقمندان به فوتبال\n\nنکته جالب: در صورتی که پرشیانا اسپورت ۱ رو از 10762 عمودی و پرشیانا اسپورت ۲ رو از 10803 افقی دریافت می‌کنید، تصاویر رقابت های ورزشی را ۱۱ ثانیه زودتر از دو فرکانس 11382 و 11343 مشاهده خواهید نمود!\n\nاین به دلیل اختلاف جغرافیایی در محل آپلینک فرکانس های نامبرده است.\n\n@SatLastNews",
+      "shamsi_date": "1405/09/22",
+      "tehran_time": "01:00:20",
+      "gregorian_utc": "2026-12-12T21:30:20+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-15T11:10:34.077169+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,17 +451,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667631+00:00"
+      "archived_at": "2026-12-15T11:10:34.460115+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16796,
-      "message_link": "https://t.me/zedTV/16796",
-      "text": "بحران آموزش در پرند؛ قطعی برق همزمان با ساعات کلاس‌های آنلاین و ناتوانی در تأمین انرژی.\nفلج شدن اپلیکیشن شاد و اختلال گسترده در شبکه موبایل؛ دانش‌آموزان از تحصیل بازماندند.\nفشار روانی و اضطراب خانواده‌ها در پی فروپاشی زیرساخت‌های ارتباطی و بی‌کفایتی مدیریتی.",
+      "message_id": 16797,
+      "message_link": "https://t.me/zedTV/16797",
+      "text": "آمادگی ملت ایران برای سالگرد قیام‌های مردمی همزمان با جشن‌های جهانی.\nتداوم فراخوان‌ها برای ایستادگی ملی و یادبود جان‌باختگان راه آزادی.\nتمرکز بر همبستگی سراسری در آستانه سالگرد خیزش‌های دی‌ماه.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "10:38:29",
-      "gregorian_utc": "2026-12-15T07:08:29+00:00",
+      "tehran_time": "11:06:59",
+      "gregorian_utc": "2026-12-15T07:36:59+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -469,7 +469,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925077+00:00"
+      "archived_at": "2026-12-15T11:10:33.399119+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,25 +487,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.180847+00:00"
+      "archived_at": "2026-12-15T11:10:33.767421+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76871,
-      "message_link": "https://t.me/satlastnews/76871",
-      "text": "⭕️ شبکه (الوسم beIN) با پخش این تصویر و آهنگ بیکلام روی در ماهواره بدر روی ایر رفت\n\nلازم به ذکر است که این شبکه پنجشنبه ۲۶ آذر ساعت ۱۵:۳۰ به وقت تهران پخش آزمایشی خودش را آغاز میکند\n\n**beIN ALWASM\nBadr 26E\n10725 V 27500**\n\n@SatLastNews",
-      "shamsi_date": "1405/09/20",
-      "tehran_time": "13:57:47",
-      "gregorian_utc": "2026-12-11T10:27:47+00:00",
+      "message_id": 76875,
+      "message_link": "https://t.me/satlastnews/76875",
+      "text": "⭕️ اگر ساکن جنوب کشور هستید:\n\nهمواره می توانید چندین شبکه تلویزیونی فارسی زبان را بر روی فرکانس اختصاصی نیمه جنوبی کشور، از طریق ماهواره ترکمنعالم دریافت نمایید.\n\nاین دو فرکانس گزیده ای از بهترین شبکه های واقع بر روی ماهواره ترکمنعالم به زبان فارسی هستند:\n\n**TurkmenAlem / Yahsat\n11420 H 27500\n11343 H 27500**\n\n@SatLastNews",
+      "shamsi_date": "1405/09/21",
+      "tehran_time": "19:44:12",
+      "gregorian_utc": "2026-12-12T16:14:12+00:00",
       "media_type": "photo",
-      "media_size_bytes": 153162,
-      "media_size_human": "149.57 KB",
+      "media_size_bytes": 87858,
+      "media_size_human": "85.80 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76871_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76871_photo.jpg",
+      "media_local_path": "media/satlastnews_76875_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76875_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425866+00:00"
+      "archived_at": "2026-12-15T11:10:34.077210+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,14 +523,14 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667660+00:00"
+      "archived_at": "2026-12-15T11:10:34.460142+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16795,
-      "message_link": "https://t.me/zedTV/16795",
-      "text": "تجمع اعتراضی بازنشستگان مخابرات در ۱۸ شهر از جمله تهران، تبریز و اهواز؛\nتداوم اعتراضات هفتگی در سراسر کشور در پی بی‌توجهی به مطالبات؛\nگسترش موج نارضایتی‌های معیشتی در شهرهای مختلف ایران.",
+      "message_id": 16796,
+      "message_link": "https://t.me/zedTV/16796",
+      "text": "بحران آموزش در پرند؛ قطعی برق همزمان با ساعات کلاس‌های آنلاین و ناتوانی در تأمین انرژی.\nفلج شدن اپلیکیشن شاد و اختلال گسترده در شبکه موبایل؛ دانش‌آموزان از تحصیل بازماندند.\nفشار روانی و اضطراب خانواده‌ها در پی فروپاشی زیرساخت‌های ارتباطی و بی‌کفایتی مدیریتی.",
       "shamsi_date": "1405/09/24",
       "tehran_time": "10:38:29",
       "gregorian_utc": "2026-12-15T07:08:29+00:00",
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925111+00:00"
+      "archived_at": "2026-12-15T11:10:33.399148+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,25 +559,25 @@
       "media_local_path": "media/IranintlTV_371563_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371563_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.180948+00:00"
+      "archived_at": "2026-12-15T11:10:33.767517+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76866,
-      "message_link": "https://t.me/satlastnews/76866",
-      "text": "⭕️ فرآیند بازسازی در تلویزیون دولتی آذربایجان (AzTV) آغاز شده است. طبق اعلام رسمی، تغییرات در کانال‌ها به این صورت برنامه‌ریزی شده است:\n\nاز امروز آغاز به کار: کانال اصلی، AzTV، از امروز با نام AzTV 1 به عنوان یک کانال خبری 24 ساعته و بدون وقفه فعالیت خواهد کرد.\n\nکانال‌هایی که به زودی تغییر خواهند کرد و راه‌اندازی می‌شوند:\n\nکانال \"Mədəniyyət TV\" به کانال AzTV 2 (کانال فرهنگ) تبدیل خواهد شد.\n\nکانال \"İdman TV\" با نام AzTV İdman (کانال ورزشی) به فعالیت خود ادامه خواهد داد.\n\nیک کانال جدید با نام AzTV İrs برای تاریخ، میراث فرهنگی و ارزش‌های ملی و معنوی راه‌اندازی خواهد شد.\n\nیک کانال جدید کودکان با نام AzTV Uşaq آغاز به کار خواهد کرد\n\nتمامی شبکه ها توسط مشخصات زیر در ماهواره آذراسپیس قابل دریافت می باشند\n\nAzerspace 46°E\n11175 H 30000\n\n@SatLastNews",
-      "shamsi_date": "1405/09/18",
-      "tehran_time": "15:26:00",
-      "gregorian_utc": "2026-12-09T11:56:00+00:00",
+      "message_id": 76871,
+      "message_link": "https://t.me/satlastnews/76871",
+      "text": "⭕️ شبکه (الوسم beIN) با پخش این تصویر و آهنگ بیکلام روی در ماهواره بدر روی ایر رفت\n\nلازم به ذکر است که این شبکه پنجشنبه ۲۶ آذر ساعت ۱۵:۳۰ به وقت تهران پخش آزمایشی خودش را آغاز میکند\n\n**beIN ALWASM\nBadr 26E\n10725 V 27500**\n\n@SatLastNews",
+      "shamsi_date": "1405/09/20",
+      "tehran_time": "13:57:47",
+      "gregorian_utc": "2026-12-11T10:27:47+00:00",
       "media_type": "photo",
-      "media_size_bytes": 206976,
-      "media_size_human": "202.12 KB",
+      "media_size_bytes": 153162,
+      "media_size_human": "149.57 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76866_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76866_photo.jpg",
+      "media_local_path": "media/satlastnews_76871_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76871_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425937+00:00"
+      "archived_at": "2026-12-15T11:10:34.077249+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,17 +595,17 @@
       "media_local_path": "media/Mellig_124134_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124134_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667693+00:00"
+      "archived_at": "2026-12-15T11:10:34.460170+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16794,
-      "message_link": "https://t.me/zedTV/16794",
-      "text": "ادعای رضایی: صادرات فرآورده‌های نفتی جایگزین نفت خام شد.\nافزایش ۵۰ درصدی ارزش صادرات محصولات نفتی نسبت به نفت خام.\nتغییر استراتژی انرژی رژیم در پی محدودیت‌های بین‌المللی.",
+      "message_id": 16795,
+      "message_link": "https://t.me/zedTV/16795",
+      "text": "تجمع اعتراضی بازنشستگان مخابرات در ۱۸ شهر از جمله تهران، تبریز و اهواز؛\nتداوم اعتراضات هفتگی در سراسر کشور در پی بی‌توجهی به مطالبات؛\nگسترش موج نارضایتی‌های معیشتی در شهرهای مختلف ایران.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "10:22:24",
-      "gregorian_utc": "2026-12-15T06:52:24+00:00",
+      "tehran_time": "10:38:29",
+      "gregorian_utc": "2026-12-15T07:08:29+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925128+00:00"
+      "archived_at": "2026-12-15T11:10:33.399163+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,25 +631,25 @@
       "media_local_path": "media/IranintlTV_371562_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371562_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181032+00:00"
+      "archived_at": "2026-12-15T11:10:33.767592+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76865,
-      "message_link": "https://t.me/satlastnews/76865",
-      "text": "⭕️ تبدیل شبکه تلویزیونی آذربایجان به شبکه خبری 24 ساعته\n\nشبکه اصلی تلویزیون دولتی جمهوری آذربایجان (AzTV) امروز 8 دسامبر با تغییر نام به AzTV 1 و تغییر ساختار برنامه‌های خود، به یک شبکه خبری 24 ساعته تبدیل شد.\n\nاین شبکه از طریق ماهواره آذراسپیس در مدار 46 درجه شرقی قابل دریافت است.\n\nAzTV 1 HD\nAzerspace\n11175 H 30000\n\n@SatLastNews",
+      "message_id": 76866,
+      "message_link": "https://t.me/satlastnews/76866",
+      "text": "⭕️ فرآیند بازسازی در تلویزیون دولتی آذربایجان (AzTV) آغاز شده است. طبق اعلام رسمی، تغییرات در کانال‌ها به این صورت برنامه‌ریزی شده است:\n\nاز امروز آغاز به کار: کانال اصلی، AzTV، از امروز با نام AzTV 1 به عنوان یک کانال خبری 24 ساعته و بدون وقفه فعالیت خواهد کرد.\n\nکانال‌هایی که به زودی تغییر خواهند کرد و راه‌اندازی می‌شوند:\n\nکانال \"Mədəniyyət TV\" به کانال AzTV 2 (کانال فرهنگ) تبدیل خواهد شد.\n\nکانال \"İdman TV\" با نام AzTV İdman (کانال ورزشی) به فعالیت خود ادامه خواهد داد.\n\nیک کانال جدید با نام AzTV İrs برای تاریخ، میراث فرهنگی و ارزش‌های ملی و معنوی راه‌اندازی خواهد شد.\n\nیک کانال جدید کودکان با نام AzTV Uşaq آغاز به کار خواهد کرد\n\nتمامی شبکه ها توسط مشخصات زیر در ماهواره آذراسپیس قابل دریافت می باشند\n\nAzerspace 46°E\n11175 H 30000\n\n@SatLastNews",
       "shamsi_date": "1405/09/18",
-      "tehran_time": "00:09:32",
-      "gregorian_utc": "2026-12-08T20:39:32+00:00",
+      "tehran_time": "15:26:00",
+      "gregorian_utc": "2026-12-09T11:56:00+00:00",
       "media_type": "photo",
-      "media_size_bytes": 97942,
-      "media_size_human": "95.65 KB",
+      "media_size_bytes": 206976,
+      "media_size_human": "202.12 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76865_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
+      "media_local_path": "media/satlastnews_76866_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76866_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.425980+00:00"
+      "archived_at": "2026-12-15T11:10:34.077309+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,17 +667,17 @@
       "media_local_path": "media/Mellig_124133_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124133_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667734+00:00"
+      "archived_at": "2026-12-15T11:10:34.460212+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16793,
-      "message_link": "https://t.me/zedTV/16793",
-      "text": "جروزالم پست: برآورد اطلاعاتی غرب از وقوع بحران شدید اقتصادی در ایران.\nتهدید جدی علیه بقای جمهوری اسلامی در پی فشارهای مالی فزاینده.\nمنابع اطلاعاتی: بحران اقتصادی موجودیت رژیم را با خطر مواجه می‌کند.",
+      "message_id": 16794,
+      "message_link": "https://t.me/zedTV/16794",
+      "text": "ادعای رضایی: صادرات فرآورده‌های نفتی جایگزین نفت خام شد.\nافزایش ۵۰ درصدی ارزش صادرات محصولات نفتی نسبت به نفت خام.\nتغییر استراتژی انرژی رژیم در پی محدودیت‌های بین‌المللی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "10:08:02",
-      "gregorian_utc": "2026-12-15T06:38:02+00:00",
+      "tehran_time": "10:22:24",
+      "gregorian_utc": "2026-12-15T06:52:24+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925143+00:00"
+      "archived_at": "2026-12-15T11:10:33.399177+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,25 +703,25 @@
       "media_local_path": "media/IranintlTV_371561_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371561_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181087+00:00"
+      "archived_at": "2026-12-15T11:10:33.767639+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76857,
-      "message_link": "https://t.me/satlastnews/76857",
-      "text": "⭕️ اطلاعیه شبکه عرفان حلقه:\n\nاین شبکه به زودی از ماهواره یوتلست قطع می‌شود و تنها از طریق ماهواره ترکمنعالم هم مسیر یاهست در دسترس خواهد بود.\n\n@SatLastNews",
-      "shamsi_date": "1405/09/11",
-      "tehran_time": "17:31:17",
-      "gregorian_utc": "2026-12-02T14:01:17+00:00",
+      "message_id": 76865,
+      "message_link": "https://t.me/satlastnews/76865",
+      "text": "⭕️ تبدیل شبکه تلویزیونی آذربایجان به شبکه خبری 24 ساعته\n\nشبکه اصلی تلویزیون دولتی جمهوری آذربایجان (AzTV) امروز 8 دسامبر با تغییر نام به AzTV 1 و تغییر ساختار برنامه‌های خود، به یک شبکه خبری 24 ساعته تبدیل شد.\n\nاین شبکه از طریق ماهواره آذراسپیس در مدار 46 درجه شرقی قابل دریافت است.\n\nAzTV 1 HD\nAzerspace\n11175 H 30000\n\n@SatLastNews",
+      "shamsi_date": "1405/09/18",
+      "tehran_time": "00:09:32",
+      "gregorian_utc": "2026-12-08T20:39:32+00:00",
       "media_type": "photo",
-      "media_size_bytes": 389776,
-      "media_size_human": "380.64 KB",
+      "media_size_bytes": 97942,
+      "media_size_human": "95.65 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76857_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
+      "media_local_path": "media/satlastnews_76865_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.426014+00:00"
+      "archived_at": "2026-12-15T11:10:34.077346+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,17 +739,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667764+00:00"
+      "archived_at": "2026-12-15T11:10:34.460237+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16792,
-      "message_link": "https://t.me/zedTV/16792",
-      "text": "فریب جدید رژیم در طرح کالابرگ؛ حذف نیازمندان به بهانه واهی حذف ثروتمندان.\nفشار مضاعف بر معیشت شهروندان در سایه سیاست‌های فریبکارانه اقتصادی.\nتداوم بحران معیشتی و کوچک‌تر شدن سفره مردم توسط نهادهای حکومتی.",
+      "message_id": 16793,
+      "message_link": "https://t.me/zedTV/16793",
+      "text": "جروزالم پست: برآورد اطلاعاتی غرب از وقوع بحران شدید اقتصادی در ایران.\nتهدید جدی علیه بقای جمهوری اسلامی در پی فشارهای مالی فزاینده.\nمنابع اطلاعاتی: بحران اقتصادی موجودیت رژیم را با خطر مواجه می‌کند.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "09:37:10",
-      "gregorian_utc": "2026-12-15T06:07:10+00:00",
+      "tehran_time": "10:08:02",
+      "gregorian_utc": "2026-12-15T06:38:02+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -757,7 +757,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925156+00:00"
+      "archived_at": "2026-12-15T11:10:33.399190+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,25 +775,25 @@
       "media_local_path": "media/IranintlTV_371560_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371560_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181137+00:00"
+      "archived_at": "2026-12-15T11:10:33.767682+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76856,
-      "message_link": "https://t.me/satlastnews/76856",
-      "text": "⭕️شبکه راه نجات از طریق ماهواره ترکمنعالم در دسترس قرار گرفته\n\nشبکه مسیحی فارسی‌زبان \"راه نجات\" به مدیریت شاپور میرزایی که مدتی قبل از ماهواره ترکمنعالم (همجهت‌ یاهست) قطع شده بود مجددا به این ماهواره بازگشت.\n\nRahe Nejat HD\nOn TürkmenÄlem (Yahsat)\nFrq: 10762\nPol: Vertical (عمودی)\nS/R: 27500\nFEC: 2/3\n\n@SatLastNews",
-      "shamsi_date": "1405/09/10",
-      "tehran_time": "23:19:31",
-      "gregorian_utc": "2026-12-01T19:49:31+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.426049+00:00"
+      "message_id": 76857,
+      "message_link": "https://t.me/satlastnews/76857",
+      "text": "⭕️ اطلاعیه شبکه عرفان حلقه:\n\nاین شبکه به زودی از ماهواره یوتلست قطع می‌شود و تنها از طریق ماهواره ترکمنعالم هم مسیر یاهست در دسترس خواهد بود.\n\n@SatLastNews",
+      "shamsi_date": "1405/09/11",
+      "tehran_time": "17:31:17",
+      "gregorian_utc": "2026-12-02T14:01:17+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 389776,
+      "media_size_human": "380.64 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/satlastnews_76857_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-15T11:10:34.077374+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,17 +811,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667789+00:00"
+      "archived_at": "2026-12-15T11:10:34.460259+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16791,
-      "message_link": "https://t.me/zedTV/16791",
-      "text": "ترامپ: برای پایان همیشگی جنگ، باید وارد نبرد شد.\nتأکید رئیس‌جمهور آمریکا بر لزوم مقابله نظامی با رژیم ایران.\nضرورت ورود به جنگ برای دستیابی به صلح پایدار.",
+      "message_id": 16792,
+      "message_link": "https://t.me/zedTV/16792",
+      "text": "فریب جدید رژیم در طرح کالابرگ؛ حذف نیازمندان به بهانه واهی حذف ثروتمندان.\nفشار مضاعف بر معیشت شهروندان در سایه سیاست‌های فریبکارانه اقتصادی.\nتداوم بحران معیشتی و کوچک‌تر شدن سفره مردم توسط نهادهای حکومتی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "09:21:34",
-      "gregorian_utc": "2026-12-15T05:51:34+00:00",
+      "tehran_time": "09:37:10",
+      "gregorian_utc": "2026-12-15T06:07:10+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -829,7 +829,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925171+00:00"
+      "archived_at": "2026-12-15T11:10:33.399205+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,17 +847,17 @@
       "media_local_path": "media/IranintlTV_371559_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371559_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181228+00:00"
+      "archived_at": "2026-12-15T11:10:33.767760+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76855,
-      "message_link": "https://t.me/satlastnews/76855",
-      "text": "همراهان نازنین\n\nمن به دلیل یک جراحی کوچک اما فوری، احتمالا چند روزی نتوتم در خدمتتون باشم\n\nمتاسفانه حجم دارو ها انقدر زیاده که تقریبا ۲۴ ساعت شبانه روز خوابم و بیهوشم\n\nازتون خیلی معذرت می‌خوام، کانال رو به بقیه بچه ها می‌سپارم و امیدوارم تا اخر هفته سرپا بشم 🙏\n\nاهورا (بهنام)",
-      "shamsi_date": "1405/09/09",
-      "tehran_time": "13:12:47",
-      "gregorian_utc": "2026-11-30T09:42:47+00:00",
+      "message_id": 76856,
+      "message_link": "https://t.me/satlastnews/76856",
+      "text": "⭕️شبکه راه نجات از طریق ماهواره ترکمنعالم در دسترس قرار گرفته\n\nشبکه مسیحی فارسی‌زبان \"راه نجات\" به مدیریت شاپور میرزایی که مدتی قبل از ماهواره ترکمنعالم (همجهت‌ یاهست) قطع شده بود مجددا به این ماهواره بازگشت.\n\nRahe Nejat HD\nOn TürkmenÄlem (Yahsat)\nFrq: 10762\nPol: Vertical (عمودی)\nS/R: 27500\nFEC: 2/3\n\n@SatLastNews",
+      "shamsi_date": "1405/09/10",
+      "tehran_time": "23:19:31",
+      "gregorian_utc": "2026-12-01T19:49:31+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -865,7 +865,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.426063+00:00"
+      "archived_at": "2026-12-15T11:10:34.077405+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,17 +883,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667803+00:00"
+      "archived_at": "2026-12-15T11:10:34.460273+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16790,
-      "message_link": "https://t.me/zedTV/16790",
-      "text": "احتمال تداوم تعطیلی مدارس و دانشگاه‌های تهران به دلیل ناترازی شدید انرژی.\nرئیس کمیته انرژی استان: تداوم بحران سوخت مانع فعالیت مراکز آموزشی است.\nناتوانی در مدیریت زیرساخت‌ها؛ پایتخت در بن‌بست تأمین انرژی.",
+      "message_id": 16791,
+      "message_link": "https://t.me/zedTV/16791",
+      "text": "ترامپ: برای پایان همیشگی جنگ، باید وارد نبرد شد.\nتأکید رئیس‌جمهور آمریکا بر لزوم مقابله نظامی با رژیم ایران.\nضرورت ورود به جنگ برای دستیابی به صلح پایدار.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "09:07:46",
-      "gregorian_utc": "2026-12-15T05:37:46+00:00",
+      "tehran_time": "09:21:34",
+      "gregorian_utc": "2026-12-15T05:51:34+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -901,7 +901,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925183+00:00"
+      "archived_at": "2026-12-15T11:10:33.399217+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,25 +919,25 @@
       "media_local_path": "media/IranintlTV_371558_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371558_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181268+00:00"
+      "archived_at": "2026-12-15T11:10:33.767795+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76854,
-      "message_link": "https://t.me/satlastnews/76854",
-      "text": "**⭕️ پرشیانا با دو شبکه جدید وارد بازار ۱٫۷ میلیارد نفری جنوب آسیا می‌شود**\n\nبه گزارش ست‌لست نیوز، گروه رسانه‌ای پرشیانا در راستای توسعه فعالیت‌های بین‌المللی خود و با همکاری اپراتور ماهواره‌ای ترکست، از اول ژانویه ۲۰۲۷ با راه‌اندازی دو شبکه جدید **Persiana World** و **Persiana Pulse** وارد بازار جنوب آسیا خواهد شد.\n\nاین دو شبکه از طریق بیم شرقی ماهواره ترکست ۶A پخش خواهند شد.\n\nورود به این بازار با جمعیتی بالغ بر ۱٫۷ میلیارد نفر، گامی مهم در مسیر توسعه جهانی پرشیانا و گسترش فعالیت‌های این گروه رسانه‌ای در حوزه سرگرمی چندزبانه، فراتر از بازار فارسی‌زبان محسوب می‌شود.\n\nاطلاعات تکمیلی و مشخصات فرکانس دریافت این دو شبکه متعاقباً اعلام خواهد شد.\n\nاین شبکه ها فارسی نیستند و برای مارکت  جنوب آسیا آماده می شوند .\n\n🔗 [منبع خبر: Great Reporter](https://greatreporter.com/2026/11/28/persiana-media-group-enters-south-asia-with-persiana-world-and-persiana-pulse-on/)⁠\n\n@SatLastNews",
-      "shamsi_date": "1405/09/08",
-      "tehran_time": "22:39:38",
-      "gregorian_utc": "2026-11-29T19:09:38+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 133885,
-      "media_size_human": "130.75 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76854_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.426156+00:00"
+      "message_id": 76855,
+      "message_link": "https://t.me/satlastnews/76855",
+      "text": "همراهان نازنین\n\nمن به دلیل یک جراحی کوچک اما فوری، احتمالا چند روزی نتوتم در خدمتتون باشم\n\nمتاسفانه حجم دارو ها انقدر زیاده که تقریبا ۲۴ ساعت شبانه روز خوابم و بیهوشم\n\nازتون خیلی معذرت می‌خوام، کانال رو به بقیه بچه ها می‌سپارم و امیدوارم تا اخر هفته سرپا بشم 🙏\n\nاهورا (بهنام)",
+      "shamsi_date": "1405/09/09",
+      "tehran_time": "13:12:47",
+      "gregorian_utc": "2026-11-30T09:42:47+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-15T11:10:34.077418+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,17 +955,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667828+00:00"
+      "archived_at": "2026-12-15T11:10:34.460295+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16789,
-      "message_link": "https://t.me/zedTV/16789",
-      "text": "بحران در بند نسوان زندان عادل‌آباد شیراز؛ قطع سیستم گرمایشی همزمان با سرمای شدید و شیوع آنفولانزا.\nامتناع مقامات از روشن کردن بخاری‌ها علیرغم درخواست‌های مکرر و وخامت وضعیت سلامت زندانیان.\nتداوم بی‌کفایتی سیستماتیک و نقض حقوق اولیه انسانی در سایه بی‌مسئولیتی نهادهای قضایی.",
+      "message_id": 16790,
+      "message_link": "https://t.me/zedTV/16790",
+      "text": "احتمال تداوم تعطیلی مدارس و دانشگاه‌های تهران به دلیل ناترازی شدید انرژی.\nرئیس کمیته انرژی استان: تداوم بحران سوخت مانع فعالیت مراکز آموزشی است.\nناتوانی در مدیریت زیرساخت‌ها؛ پایتخت در بن‌بست تأمین انرژی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "08:51:24",
-      "gregorian_utc": "2026-12-15T05:21:24+00:00",
+      "tehran_time": "09:07:46",
+      "gregorian_utc": "2026-12-15T05:37:46+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -973,7 +973,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925198+00:00"
+      "archived_at": "2026-12-15T11:10:33.399230+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,25 +991,25 @@
       "media_local_path": "media/IranintlTV_371557_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371557_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181291+00:00"
+      "archived_at": "2026-12-15T11:10:33.767815+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76853,
-      "message_link": "https://t.me/satlastnews/76853",
-      "text": "",
-      "shamsi_date": "1405/09/07",
-      "tehran_time": "18:10:06",
-      "gregorian_utc": "2026-11-28T14:40:06+00:00",
+      "message_id": 76854,
+      "message_link": "https://t.me/satlastnews/76854",
+      "text": "**⭕️ پرشیانا با دو شبکه جدید وارد بازار ۱٫۷ میلیارد نفری جنوب آسیا می‌شود**\n\nبه گزارش ست‌لست نیوز، گروه رسانه‌ای پرشیانا در راستای توسعه فعالیت‌های بین‌المللی خود و با همکاری اپراتور ماهواره‌ای ترکست، از اول ژانویه ۲۰۲۷ با راه‌اندازی دو شبکه جدید **Persiana World** و **Persiana Pulse** وارد بازار جنوب آسیا خواهد شد.\n\nاین دو شبکه از طریق بیم شرقی ماهواره ترکست ۶A پخش خواهند شد.\n\nورود به این بازار با جمعیتی بالغ بر ۱٫۷ میلیارد نفر، گامی مهم در مسیر توسعه جهانی پرشیانا و گسترش فعالیت‌های این گروه رسانه‌ای در حوزه سرگرمی چندزبانه، فراتر از بازار فارسی‌زبان محسوب می‌شود.\n\nاطلاعات تکمیلی و مشخصات فرکانس دریافت این دو شبکه متعاقباً اعلام خواهد شد.\n\nاین شبکه ها فارسی نیستند و برای مارکت  جنوب آسیا آماده می شوند .\n\n🔗 [منبع خبر: Great Reporter](https://greatreporter.com/2026/11/28/persiana-media-group-enters-south-asia-with-persiana-world-and-persiana-pulse-on/)⁠\n\n@SatLastNews",
+      "shamsi_date": "1405/09/08",
+      "tehran_time": "22:39:38",
+      "gregorian_utc": "2026-11-29T19:09:38+00:00",
       "media_type": "photo",
-      "media_size_bytes": 62820,
-      "media_size_human": "61.35 KB",
+      "media_size_bytes": 133885,
+      "media_size_human": "130.75 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76853_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
+      "media_local_path": "media/satlastnews_76854_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76854_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.426181+00:00"
+      "archived_at": "2026-12-15T11:10:34.077516+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,17 +1027,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:48.667867+00:00"
+      "archived_at": "2026-12-15T11:10:34.460328+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16788,
-      "message_link": "https://t.me/zedTV/16788",
-      "text": "بحران در مدارس بروجرد؛ توقف آموزش مجازی در پی قطع اینترنت و ناتوانی مالی در خرید تجهیزات.\nفروپاشی زیرساخت‌های آموزشی؛ مدارس بدون برق، گرما و کاغذ با دانش‌آموزان رها شده.\nهشدار جدی نسبت به نابودی آینده دانش‌آموزان در سایه فقر گسترده و ناکارآمدی سیستماتیک.",
+      "message_id": 16789,
+      "message_link": "https://t.me/zedTV/16789",
+      "text": "بحران در بند نسوان زندان عادل‌آباد شیراز؛ قطع سیستم گرمایشی همزمان با سرمای شدید و شیوع آنفولانزا.\nامتناع مقامات از روشن کردن بخاری‌ها علیرغم درخواست‌های مکرر و وخامت وضعیت سلامت زندانیان.\nتداوم بی‌کفایتی سیستماتیک و نقض حقوق اولیه انسانی در سایه بی‌مسئولیتی نهادهای قضایی.",
       "shamsi_date": "1405/09/24",
-      "tehran_time": "08:51:19",
-      "gregorian_utc": "2026-12-15T05:21:19+00:00",
+      "tehran_time": "08:51:24",
+      "gregorian_utc": "2026-12-15T05:21:24+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1045,7 +1045,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-15T11:00:47.925211+00:00"
+      "archived_at": "2026-12-15T11:10:33.399241+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,25 +1063,25 @@
       "media_local_path": "media/IranintlTV_371556_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371556_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.181311+00:00"
+      "archived_at": "2026-12-15T11:10:33.767832+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 76852,
-      "message_link": "https://t.me/satlastnews/76852",
-      "text": "⭕️ دلار تا ساعاتی دیگر و احتمالا تا فردا 300 هزار تومان را رد می کند و تمامی رکورد های قبلی را خواهد شکست\n\nتتر در حال حاضر 299,499 تومان و دلار بازار آزاد 298,700 تومان است.\n\nدلار در بازار آزاد امروز به 299,010 تومان نیز رسیده بود.\n\n@SatLastNews",
+      "message_id": 76853,
+      "message_link": "https://t.me/satlastnews/76853",
+      "text": "",
       "shamsi_date": "1405/09/07",
       "tehran_time": "18:10:06",
       "gregorian_utc": "2026-11-28T14:40:06+00:00",
       "media_type": "photo",
-      "media_size_bytes": 43955,
-      "media_size_human": "42.92 KB",
+      "media_size_bytes": 62820,
+      "media_size_human": "61.35 KB",
       "media_downloaded": true,
-      "media_local_path": "media/satlastnews_76852_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76852_photo.jpg",
+      "media_local_path": "media/satlastnews_76853_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76853_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.426219+00:00"
+      "archived_at": "2026-12-15T11:10:34.077536+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124127_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124127_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-15T11:00:48.667889+00:00"
+      "archived_at": "2026-12-15T11:10:34.460348+00:00"
     }
   ]
 }
