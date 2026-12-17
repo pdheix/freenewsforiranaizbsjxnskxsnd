@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T13:36:34.205162+00:00",
-  "shamsi_generated": "1405/09/26 13:36:34 تهران",
+  "generated_at": "2026-12-17T13:45:57.643670+00:00",
+  "shamsi_generated": "1405/09/26 13:45:57 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696366+00:00"
+      "archived_at": "2026-12-17T13:40:42.677217+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371909,
-      "message_link": "https://t.me/IranintlTV/371909",
-      "text": "مسعود پزشکیان، رییس دولت جمهوری اسلامی، پنجشنبه ۲۶ آذر در بازدید از تخت جمشید، بدون اشاره به نام پادشاهان هخامنشی از جمله کوروش بزرگ و داریوش بزرگ، گفت: «شناخت گذشته و عبرت گرفتن از آن، زمینه‌ساز ساخت آینده‌ای بهتر است.»\n\nپزشکیان با تاکید بر اینکه نباید هویت ایرانی و اسلامی را در مقابل یکدیگر قرار داد، درخواست علی خامنه‌ای برای خواندن سرود «ای ایران» در شب عاشورا را نشانه توجه او به هویت ایرانی دانست.\n\nاو همچنین با استناد به نامه امام اول شیعیان به مالک اشتر، بر ضرورت پاسداشت سنت‌های گذشتگان تاکید کرد و خواستار بهره‌گیری از ظرفیت‌های تاریخی تخت جمشید برای درآمدزایی شد.\n\nپزشکیان یادداشت خود در دفتر یادبود تخت جمشید را نیز با آیه‌ای از قرآن آغاز کرد و نوشت: «گذشته چراغ آینده است.»",
+      "message_id": 371910,
+      "message_link": "https://t.me/IranintlTV/371910",
+      "text": "سرخط خبرهای پنج‌شنبه ۲۶ آذر\n@iranintltv",
       "shamsi_date": "1405/09/26",
-      "tehran_time": "16:54:11",
-      "gregorian_utc": "2026-12-17T13:24:11+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 120065,
-      "media_size_human": "117.25 KB",
+      "tehran_time": "17:06:33",
+      "gregorian_utc": "2026-12-17T13:36:33+00:00",
+      "media_type": "video",
+      "media_size_bytes": 1354410,
+      "media_size_human": "1.29 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371909_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371909_photo.jpg",
+      "media_local_path": "media/IranintlTV_371910_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371910_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049245+00:00"
+      "archived_at": "2026-12-17T13:40:42.967425+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-17T13:30:50.413110+00:00"
+      "archived_at": "2026-12-17T13:40:43.396796+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758679+00:00"
+      "archived_at": "2026-12-17T13:40:43.722456+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696398+00:00"
+      "archived_at": "2026-12-17T13:40:42.677260+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371908,
-      "message_link": "https://t.me/IranintlTV/371908",
-      "text": "بر اساس گزارش‌های رسیده به ایران‌اینترنشنال، امیر ستاری‌راد، معلم، نویسنده و مربی ورزش‌های رزمی، در جریان اعتراضات دی ۱۴۰۴ در کیانمهر کرج با شلیک مستقیم نیروهای حکومتی کشته شد. او برای تهیه داروی برادرش از خانه خارج شده بود و پس از زخمی شدن از ناحیه پا، هنگام کمک به معترضان مجروح، بر اثر اصابت گلوله به سرش جان باخت.\n\nگزارش فرنوش فرجی، عضو تحریریه ایران‌اینترنشنال",
+      "message_id": 371909,
+      "message_link": "https://t.me/IranintlTV/371909",
+      "text": "مسعود پزشکیان، رییس دولت جمهوری اسلامی، پنجشنبه ۲۶ آذر در بازدید از تخت جمشید، بدون اشاره به نام پادشاهان هخامنشی از جمله کوروش بزرگ و داریوش بزرگ، گفت: «شناخت گذشته و عبرت گرفتن از آن، زمینه‌ساز ساخت آینده‌ای بهتر است.»\n\nپزشکیان با تاکید بر اینکه نباید هویت ایرانی و اسلامی را در مقابل یکدیگر قرار داد، درخواست علی خامنه‌ای برای خواندن سرود «ای ایران» در شب عاشورا را نشانه توجه او به هویت ایرانی دانست.\n\nاو همچنین با استناد به نامه امام اول شیعیان به مالک اشتر، بر ضرورت پاسداشت سنت‌های گذشتگان تاکید کرد و خواستار بهره‌گیری از ظرفیت‌های تاریخی تخت جمشید برای درآمدزایی شد.\n\nپزشکیان یادداشت خود در دفتر یادبود تخت جمشید را نیز با آیه‌ای از قرآن آغاز کرد و نوشت: «گذشته چراغ آینده است.»",
       "shamsi_date": "1405/09/26",
-      "tehran_time": "16:52:58",
-      "gregorian_utc": "2026-12-17T13:22:58+00:00",
-      "media_type": "video",
-      "media_size_bytes": 21926558,
-      "media_size_human": "20.91 MB",
+      "tehran_time": "16:54:11",
+      "gregorian_utc": "2026-12-17T13:24:11+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 120065,
+      "media_size_human": "117.25 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371908_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371908_video.mp4",
+      "media_local_path": "media/IranintlTV_371909_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371909_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049291+00:00"
+      "archived_at": "2026-12-17T13:40:42.967503+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76886_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76886_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413206+00:00"
+      "archived_at": "2026-12-17T13:40:43.396929+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758721+00:00"
+      "archived_at": "2026-12-17T13:40:43.722535+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696417+00:00"
+      "archived_at": "2026-12-17T13:40:42.677289+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371907,
-      "message_link": "https://t.me/IranintlTV/371907",
-      "text": "دولت دونالد ترامپ ماموریت تام باراک، فرستاده ویژه رییس‌جمهوری آمریکا در امور سوریه و عراق، را تا ۲۲ خرداد ۱۴۰۶ تمدید کرد. باراک گفت واشینگتن در پی ازسرگیری مذاکرات سوریه و اسرائیل پس از تشکیل دولت جدید اسرائیل است.\nجزییات بیشتر در گفت‌وگو با عبدالرحمن داوود، روزنامه‌نگار\n@iranintltv",
+      "message_id": 371908,
+      "message_link": "https://t.me/IranintlTV/371908",
+      "text": "بر اساس گزارش‌های رسیده به ایران‌اینترنشنال، امیر ستاری‌راد، معلم، نویسنده و مربی ورزش‌های رزمی، در جریان اعتراضات دی ۱۴۰۴ در کیانمهر کرج با شلیک مستقیم نیروهای حکومتی کشته شد. او برای تهیه داروی برادرش از خانه خارج شده بود و پس از زخمی شدن از ناحیه پا، هنگام کمک به معترضان مجروح، بر اثر اصابت گلوله به سرش جان باخت.\n\nگزارش فرنوش فرجی، عضو تحریریه ایران‌اینترنشنال",
       "shamsi_date": "1405/09/26",
-      "tehran_time": "16:49:53",
-      "gregorian_utc": "2026-12-17T13:19:53+00:00",
+      "tehran_time": "16:52:58",
+      "gregorian_utc": "2026-12-17T13:22:58+00:00",
       "media_type": "video",
-      "media_size_bytes": 3921912,
-      "media_size_human": "3.74 MB",
+      "media_size_bytes": 21926558,
+      "media_size_human": "20.91 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371907_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371907_video.mp4",
+      "media_local_path": "media/IranintlTV_371908_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371908_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049355+00:00"
+      "archived_at": "2026-12-17T13:40:42.967539+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.413291+00:00"
+      "archived_at": "2026-12-17T13:40:43.397072+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124194_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124194_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758766+00:00"
+      "archived_at": "2026-12-17T13:40:43.722595+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696441+00:00"
+      "archived_at": "2026-12-17T13:40:42.677321+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371906,
-      "message_link": "https://t.me/IranintlTV/371906",
-      "text": "دادگاه مرکزی کیفری لندن پنج‌شنبه ۲۶ آذر حکم مصطفی سپه‌وند و فرهاد جوادی‌منش را اعلام می‌کند. این دو به کمک به سپاه پاسداران جمهوری اسلامی برای جاسوسی از خبرنگاران ایران‌اینترنشنال مجرم شناخته شدند.\nجزییات بیشتر با تاج‌الدین سروش، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 371907,
+      "message_link": "https://t.me/IranintlTV/371907",
+      "text": "دولت دونالد ترامپ ماموریت تام باراک، فرستاده ویژه رییس‌جمهوری آمریکا در امور سوریه و عراق، را تا ۲۲ خرداد ۱۴۰۶ تمدید کرد. باراک گفت واشینگتن در پی ازسرگیری مذاکرات سوریه و اسرائیل پس از تشکیل دولت جدید اسرائیل است.\nجزییات بیشتر در گفت‌وگو با عبدالرحمن داوود، روزنامه‌نگار\n@iranintltv",
       "shamsi_date": "1405/09/26",
-      "tehran_time": "16:43:13",
-      "gregorian_utc": "2026-12-17T13:13:13+00:00",
+      "tehran_time": "16:49:53",
+      "gregorian_utc": "2026-12-17T13:19:53+00:00",
       "media_type": "video",
-      "media_size_bytes": 2113524,
-      "media_size_human": "2.02 MB",
+      "media_size_bytes": 3921912,
+      "media_size_human": "3.74 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371906_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371906_video.mp4",
+      "media_local_path": "media/IranintlTV_371907_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371907_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049395+00:00"
+      "archived_at": "2026-12-17T13:40:42.967611+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.413330+00:00"
+      "archived_at": "2026-12-17T13:40:43.397136+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758781+00:00"
+      "archived_at": "2026-12-17T13:40:43.722618+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696457+00:00"
+      "archived_at": "2026-12-17T13:40:42.677344+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 371905,
-      "message_link": "https://t.me/IranintlTV/371905",
-      "text": "گروه بورس آلمان اعلام کرد دادگاهی در آمریکا حکم داده است دست‌کم یک میلیارد و ۹۸۰ میلیون دلار از دارایی‌های مسدودشده بانک مرکزی جمهوری اسلامی، به‌همراه سود انباشته آن، به صندوقی در آمریکا برای پرداخت غرامت به طلبکاران منتقل شود.\n\nبه گزارش وال‌استریت ژورنال در پنج‌شنبه ۲۶ آذر، این حکم در چارچوب پرونده حقوقی «پیترسون ۲» از سوی دادگاه فدرال نیویورک صادر شده است.\n\nدارایی‌های مورد نظر در حسابی نزد شرکت «کلیر استریم بانکینگ»، زیرمجموعه بورس آلمان در لوکزامبورگ، نگهداری می‌شوند.\n\nبورس آلمان اعلام کرد کلیر استریم قصد تجدیدنظرخواهی دارد و اجرای حکم تا پایان رسیدگی یا تحقق شرایط دیگر دادگاه متوقف خواهد ماند. بنابراین فعلا پولی منتقل نمی‌شود.\n\nبانک مرکزی جمهوری اسلامی نیز از سال ۲۰۱۸ برای بازپس‌گیری همین دارایی‌ها علیه کلیر استریم شکایت کرده است.",
+      "message_id": 371906,
+      "message_link": "https://t.me/IranintlTV/371906",
+      "text": "دادگاه مرکزی کیفری لندن پنج‌شنبه ۲۶ آذر حکم مصطفی سپه‌وند و فرهاد جوادی‌منش را اعلام می‌کند. این دو به کمک به سپاه پاسداران جمهوری اسلامی برای جاسوسی از خبرنگاران ایران‌اینترنشنال مجرم شناخته شدند.\nجزییات بیشتر با تاج‌الدین سروش، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/26",
-      "tehran_time": "16:36:27",
-      "gregorian_utc": "2026-12-17T13:06:27+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 155347,
-      "media_size_human": "151.71 KB",
+      "tehran_time": "16:43:13",
+      "gregorian_utc": "2026-12-17T13:13:13+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2113524,
+      "media_size_human": "2.02 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_371905_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371905_photo.jpg",
+      "media_local_path": "media/IranintlTV_371906_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371906_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049419+00:00"
+      "archived_at": "2026-12-17T13:40:42.967670+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.413359+00:00"
+      "archived_at": "2026-12-17T13:40:43.397183+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": "media/Mellig_124192_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124192_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758826+00:00"
+      "archived_at": "2026-12-17T13:40:43.722679+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,7 +397,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696476+00:00"
+      "archived_at": "2026-12-17T13:40:42.677373+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_371904_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371904_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049466+00:00"
+      "archived_at": "2026-12-17T13:40:42.967743+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76881_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76881_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413381+00:00"
+      "archived_at": "2026-12-17T13:40:43.397217+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": "media/Mellig_124191_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124191_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758848+00:00"
+      "archived_at": "2026-12-17T13:40:43.722711+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,7 +469,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696491+00:00"
+      "archived_at": "2026-12-17T13:40:42.677396+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_371903_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371903_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.049488+00:00"
+      "archived_at": "2026-12-17T13:40:42.967781+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76880_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76880_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413408+00:00"
+      "archived_at": "2026-12-17T13:40:43.397261+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": "media/Mellig_124190_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124190_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758868+00:00"
+      "archived_at": "2026-12-17T13:40:43.722737+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696520+00:00"
+      "archived_at": "2026-12-17T13:40:42.677442+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_371902_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371902_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057206+00:00"
+      "archived_at": "2026-12-17T13:40:42.978799+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76878_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76878_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413468+00:00"
+      "archived_at": "2026-12-17T13:40:43.397359+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_124189_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124189_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758886+00:00"
+      "archived_at": "2026-12-17T13:40:43.722765+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696538+00:00"
+      "archived_at": "2026-12-17T13:40:42.677480+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_371901_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371901_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057323+00:00"
+      "archived_at": "2026-12-17T13:40:42.978928+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.413500+00:00"
+      "archived_at": "2026-12-17T13:40:43.397423+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": "media/Mellig_124188_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124188_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.758903+00:00"
+      "archived_at": "2026-12-17T13:40:43.722791+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696553+00:00"
+      "archived_at": "2026-12-17T13:40:42.677504+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_371900_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371900_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057420+00:00"
+      "archived_at": "2026-12-17T13:40:42.979084+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76875_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76875_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413539+00:00"
+      "archived_at": "2026-12-17T13:40:43.397502+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758930+00:00"
+      "archived_at": "2026-12-17T13:40:43.722835+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,7 +757,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696566+00:00"
+      "archived_at": "2026-12-17T13:40:42.677523+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_371899_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371899_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057441+00:00"
+      "archived_at": "2026-12-17T13:40:42.979123+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76871_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76871_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413573+00:00"
+      "archived_at": "2026-12-17T13:40:43.397562+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758963+00:00"
+      "archived_at": "2026-12-17T13:40:43.722886+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,7 +829,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696579+00:00"
+      "archived_at": "2026-12-17T13:40:42.677542+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_371897_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371897_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057459+00:00"
+      "archived_at": "2026-12-17T13:40:42.979155+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76866_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76866_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413643+00:00"
+      "archived_at": "2026-12-17T13:40:43.397661+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.758988+00:00"
+      "archived_at": "2026-12-17T13:40:43.722926+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,7 +901,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:49.696592+00:00"
+      "archived_at": "2026-12-17T13:40:42.677561+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_371896_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371896_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057494+00:00"
+      "archived_at": "2026-12-17T13:40:42.979214+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76865_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76865_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413678+00:00"
+      "archived_at": "2026-12-17T13:40:43.397722+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.759015+00:00"
+      "archived_at": "2026-12-17T13:40:43.722970+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,7 +973,7 @@
       "media_local_path": "media/zedTV_16850_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16850_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:49.696661+00:00"
+      "archived_at": "2026-12-17T13:40:42.677632+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_371895_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371895_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057513+00:00"
+      "archived_at": "2026-12-17T13:40:42.979245+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76857_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76857_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.413705+00:00"
+      "archived_at": "2026-12-17T13:40:43.397768+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.759040+00:00"
+      "archived_at": "2026-12-17T13:40:43.723012+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,7 +1045,7 @@
       "media_local_path": "media/zedTV_16849_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16849_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:49.696685+00:00"
+      "archived_at": "2026-12-17T13:40:42.677669+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_371894_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_371894_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-17T13:30:50.057600+00:00"
+      "archived_at": "2026-12-17T13:40:42.979388+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-17T13:30:50.413734+00:00"
+      "archived_at": "2026-12-17T13:40:43.397816+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-17T13:30:50.759072+00:00"
+      "archived_at": "2026-12-17T13:40:43.723061+00:00"
     }
   ]
 }
