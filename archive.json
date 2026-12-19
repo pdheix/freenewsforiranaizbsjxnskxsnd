@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T13:27:40.902741+00:00",
-  "shamsi_generated": "1405/09/28 13:27:40 تهران",
+  "generated_at": "2026-12-19T13:37:19.017162+00:00",
+  "shamsi_generated": "1405/09/28 13:37:19 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680847+00:00"
+      "archived_at": "2026-12-19T13:30:52.278000+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372159,
-      "message_link": "https://t.me/IranintlTV/372159",
-      "text": "اکسیوس گزارش داد جنگ با جمهوری اسلامی مهم‌ترین محور نخستین دیدار دونالد ترامپ، رییس‌جمهور آمریکا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، در سه‌شنبه خواهد بود. ترامپ همچنان احتمال ازسرگیری حملات گسترده به جمهوری اسلامی در سال جدید میلادی را بررسی می‌کند.\n\nمقام‌های اسرائیلی به اکسیوس گفتند آیزنکوت برخلاف نتانیاهو، به دنبال تغییر حکومت جمهوری اسلامی نیست و خواهان راه‌حلی بلندمدت برای بحران ایران به‌جای ادامه درگیری‌های نظامی است.\n\nبا این حال، مقام‌های آمریکایی و اسرائیلی گفتند آیزنکوت دو هفته پیش در تماس تلفنی با ترامپ اعلام کرده است اگر رییس‌جمهور آمریکا حملات گسترده‌تر علیه جمهوری اسلامی را ضروری بداند، از آن حمایت خواهد کرد.\n\nبه گزارش اکسیوس، آیزنکوت همچنین برخلاف نتانیاهو، برنامه تسلیحات شیمیایی ادعایی جمهوری اسلامی را تهدیدی فوری که نیازمند اقدام نظامی باشد، نمی‌داند.\nhttps://iranintl.com/202612191403",
+      "message_id": 372160,
+      "message_link": "https://t.me/IranintlTV/372160",
+      "text": "دیدار تیم‌های کود گلفام آمل و آتا والیبال گنبد در هفته هشتم لیگ دسته اول والیبال مردان ایران با نتیجه سه بر صفر به سود کود گلفام آمل به پایان رسید. اما ماجرا به همین‌جا ختم نشد و پس از پایان بازی، بازیکنان دو تیم با یکدیگر درگیر شدند. با ورود تعدادی از تماشاگران به درگیری، سالن به صحنه‌ای آشفته تبدیل شد؛ اتفاقی که فضای مسابقه والیبال را بیشتر به یک «رینگ بوکس» شبیه کرد.\n@iranintltv",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "16:09:48",
-      "gregorian_utc": "2026-12-19T12:39:48+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 228662,
-      "media_size_human": "223.30 KB",
+      "tehran_time": "16:54:33",
+      "gregorian_utc": "2026-12-19T13:24:33+00:00",
+      "media_type": "video",
+      "media_size_bytes": 311702,
+      "media_size_human": "304.40 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372159_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372159_photo.jpg",
+      "media_local_path": "media/IranintlTV_372160_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372160_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.213675+00:00"
+      "archived_at": "2026-12-19T13:30:52.631533+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76942_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76942_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620268+00:00"
+      "archived_at": "2026-12-19T13:30:52.994226+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": "media/Mellig_124236_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124236_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977032+00:00"
+      "archived_at": "2026-12-19T13:30:53.435026+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680884+00:00"
+      "archived_at": "2026-12-19T13:30:52.278031+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372158,
-      "message_link": "https://t.me/IranintlTV/372158",
-      "text": "🔻️بر اساس اطلاعات رسیده به ایران اینترنشنال، مرضیه خندان، عضو تیم ملی کشتی آلیش ایران و برنده مدال برنز رقابت‌های قهرمانی جهان ۲۰۲۶ در هند، پس از مسابقات در شهر گوا، اردوی تیم ملی را ترک کرده است.\n\n🔹او بدون هماهنگی و با جا گذاشتن وسایل شخصی خود، از جمله تلفن همراهش، اردوی تیم را ترک کرده است. هنگام بازگشت تیم به تهران، این ورزشکار در جمع اعضای کاروان حضور نداشت.\n\n🔹خبرگزاری فارس نیز نوشت خندان از قبل قصد داشته است به یکی از کشورهای همسایه سفر کند، اما خانواده‌اش با این تصمیم مخالف بوده‌اند.\n\n@iranintltvsport",
+      "message_id": 372159,
+      "message_link": "https://t.me/IranintlTV/372159",
+      "text": "اکسیوس گزارش داد جنگ با جمهوری اسلامی مهم‌ترین محور نخستین دیدار دونالد ترامپ، رییس‌جمهور آمریکا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، در سه‌شنبه خواهد بود. ترامپ همچنان احتمال ازسرگیری حملات گسترده به جمهوری اسلامی در سال جدید میلادی را بررسی می‌کند.\n\nمقام‌های اسرائیلی به اکسیوس گفتند آیزنکوت برخلاف نتانیاهو، به دنبال تغییر حکومت جمهوری اسلامی نیست و خواهان راه‌حلی بلندمدت برای بحران ایران به‌جای ادامه درگیری‌های نظامی است.\n\nبا این حال، مقام‌های آمریکایی و اسرائیلی گفتند آیزنکوت دو هفته پیش در تماس تلفنی با ترامپ اعلام کرده است اگر رییس‌جمهور آمریکا حملات گسترده‌تر علیه جمهوری اسلامی را ضروری بداند، از آن حمایت خواهد کرد.\n\nبه گزارش اکسیوس، آیزنکوت همچنین برخلاف نتانیاهو، برنامه تسلیحات شیمیایی ادعایی جمهوری اسلامی را تهدیدی فوری که نیازمند اقدام نظامی باشد، نمی‌داند.\nhttps://iranintl.com/202612191403",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "16:04:33",
-      "gregorian_utc": "2026-12-19T12:34:33+00:00",
+      "tehran_time": "16:09:48",
+      "gregorian_utc": "2026-12-19T12:39:48+00:00",
       "media_type": "photo",
-      "media_size_bytes": 120120,
-      "media_size_human": "117.30 KB",
+      "media_size_bytes": 228662,
+      "media_size_human": "223.30 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372158_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372158_photo.jpg",
+      "media_local_path": "media/IranintlTV_372159_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372159_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215042+00:00"
+      "archived_at": "2026-12-19T13:30:52.631628+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.620298+00:00"
+      "archived_at": "2026-12-19T13:30:52.994249+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977059+00:00"
+      "archived_at": "2026-12-19T13:30:53.435050+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680911+00:00"
+      "archived_at": "2026-12-19T13:30:52.278051+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372157,
-      "message_link": "https://t.me/IranintlTV/372157",
-      "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد یک شهروند در تهران تصویر شاهزاده رضا پهلوی را کنار یک دستگاه خودپرداز چسباند.",
+      "message_id": 372158,
+      "message_link": "https://t.me/IranintlTV/372158",
+      "text": "🔻️بر اساس اطلاعات رسیده به ایران اینترنشنال، مرضیه خندان، عضو تیم ملی کشتی آلیش ایران و برنده مدال برنز رقابت‌های قهرمانی جهان ۲۰۲۶ در هند، پس از مسابقات در شهر گوا، اردوی تیم ملی را ترک کرده است.\n\n🔹او بدون هماهنگی و با جا گذاشتن وسایل شخصی خود، از جمله تلفن همراهش، اردوی تیم را ترک کرده است. هنگام بازگشت تیم به تهران، این ورزشکار در جمع اعضای کاروان حضور نداشت.\n\n🔹خبرگزاری فارس نیز نوشت خندان از قبل قصد داشته است به یکی از کشورهای همسایه سفر کند، اما خانواده‌اش با این تصمیم مخالف بوده‌اند.\n\n@iranintltvsport",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "16:00:46",
-      "gregorian_utc": "2026-12-19T12:30:46+00:00",
-      "media_type": "video",
-      "media_size_bytes": 15693052,
-      "media_size_human": "14.97 MB",
+      "tehran_time": "16:04:33",
+      "gregorian_utc": "2026-12-19T12:34:33+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 120120,
+      "media_size_human": "117.30 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372157_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372157_video.mp4",
+      "media_local_path": "media/IranintlTV_372158_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372158_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215104+00:00"
+      "archived_at": "2026-12-19T13:30:52.633472+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76940_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76940_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620372+00:00"
+      "archived_at": "2026-12-19T13:30:52.994308+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977124+00:00"
+      "archived_at": "2026-12-19T13:30:53.435106+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680938+00:00"
+      "archived_at": "2026-12-19T13:30:52.278072+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372156,
-      "message_link": "https://t.me/IranintlTV/372156",
-      "text": "🔻ویدیوهای منتشر شده در فضای مجازی از لحظه ورود تماشاگر زن در جریان بازی استقلال و فجرسپاسی، در آغوش گرفتن یاسر آسانی و در ادامه برخورد نیروهای انتظامی با این دختر جیمی‌جامپ، با واکنش‌های مختلفی مواجه شده است.\n\n🔹از جمله خط و نشان این جیمی‌جامپ نوجوان و هوادار استقلال برای ماموران بسیار مورد توجه قرار گرفته؛ «به من دست نزن».\n\n🔹به عنوان مثال پیمان معادی، بازیگر سینما و تلویزیون که برای او نوشته است: «قربان این نسل بروم که حد و حدود را خودشان تعیین می‌کنند.»\n\n🔹این درحالی است که ۷ سال پیش، در ۱۸ شهریور ۱۳۹۸، سحر خدایاری، «دختر آبی»، هوادار استقلال، بر اثر جراحات ناشی از خودسوزی جان باخت. او از بیم زندانی شدن به‌دلیل تلاش برای ورود به استادیوم آزادی با پوشش مردانه، خودسوزی کرده بود.\n\n🔹سحر خدایاری، هوادار ۲۹ ساله استقلال، ۲۱ اسفند ۱۳۹۷ هنگام تلاش برای ورود به استادیوم آزادی بازداشت شد و تا ۲۹ اسفند در زندان قرچک ورامین نگهداری شد.\n\n[**جزییات بیشتر **](https://www.iranintl.com/202612197174)\n\n@iranintltvsport",
+      "message_id": 372157,
+      "message_link": "https://t.me/IranintlTV/372157",
+      "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد یک شهروند در تهران تصویر شاهزاده رضا پهلوی را کنار یک دستگاه خودپرداز چسباند.",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "15:44:18",
-      "gregorian_utc": "2026-12-19T12:14:18+00:00",
+      "tehran_time": "16:00:46",
+      "gregorian_utc": "2026-12-19T12:30:46+00:00",
       "media_type": "video",
-      "media_size_bytes": 9710822,
-      "media_size_human": "9.26 MB",
+      "media_size_bytes": 15693052,
+      "media_size_human": "14.97 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372156_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372156_video.mp4",
+      "media_local_path": "media/IranintlTV_372157_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372157_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215235+00:00"
+      "archived_at": "2026-12-19T13:30:52.633518+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76939_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76939_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620402+00:00"
+      "archived_at": "2026-12-19T13:30:52.994329+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977167+00:00"
+      "archived_at": "2026-12-19T13:30:53.435138+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680959+00:00"
+      "archived_at": "2026-12-19T13:30:52.278087+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372155,
-      "message_link": "https://t.me/IranintlTV/372155",
-      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهند گروهی از ایرانیان مقیم شهر تورین ایتالیا جمعه ۲۷ آذر در کنار درخت کریسمس، مراسم یادبودی برای جاویدنامان اعتراضات دی ۱۴۰۴ برگزار کرده و شعار «قسم به خون یاران، ایستاده‌ایم تا پایان» سردادند.",
+      "message_id": 372156,
+      "message_link": "https://t.me/IranintlTV/372156",
+      "text": "🔻ویدیوهای منتشر شده در فضای مجازی از لحظه ورود تماشاگر زن در جریان بازی استقلال و فجرسپاسی، در آغوش گرفتن یاسر آسانی و در ادامه برخورد نیروهای انتظامی با این دختر جیمی‌جامپ، با واکنش‌های مختلفی مواجه شده است.\n\n🔹از جمله خط و نشان این جیمی‌جامپ نوجوان و هوادار استقلال برای ماموران بسیار مورد توجه قرار گرفته؛ «به من دست نزن».\n\n🔹به عنوان مثال پیمان معادی، بازیگر سینما و تلویزیون که برای او نوشته است: «قربان این نسل بروم که حد و حدود را خودشان تعیین می‌کنند.»\n\n🔹این درحالی است که ۷ سال پیش، در ۱۸ شهریور ۱۳۹۸، سحر خدایاری، «دختر آبی»، هوادار استقلال، بر اثر جراحات ناشی از خودسوزی جان باخت. او از بیم زندانی شدن به‌دلیل تلاش برای ورود به استادیوم آزادی با پوشش مردانه، خودسوزی کرده بود.\n\n🔹سحر خدایاری، هوادار ۲۹ ساله استقلال، ۲۱ اسفند ۱۳۹۷ هنگام تلاش برای ورود به استادیوم آزادی بازداشت شد و تا ۲۹ اسفند در زندان قرچک ورامین نگهداری شد.\n\n[**جزییات بیشتر **](https://www.iranintl.com/202612197174)\n\n@iranintltvsport",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "15:01:41",
-      "gregorian_utc": "2026-12-19T11:31:41+00:00",
+      "tehran_time": "15:44:18",
+      "gregorian_utc": "2026-12-19T12:14:18+00:00",
       "media_type": "video",
-      "media_size_bytes": 68449141,
-      "media_size_human": "65.28 MB",
+      "media_size_bytes": 9710822,
+      "media_size_human": "9.26 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372155_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372155_video.mp4",
+      "media_local_path": "media/IranintlTV_372156_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372156_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215269+00:00"
+      "archived_at": "2026-12-19T13:30:52.633614+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76938_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76938_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620441+00:00"
+      "archived_at": "2026-12-19T13:30:52.994346+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": "media/Mellig_124232_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124232_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977209+00:00"
+      "archived_at": "2026-12-19T13:30:53.435171+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.680983+00:00"
+      "archived_at": "2026-12-19T13:30:52.278106+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372154,
-      "message_link": "https://t.me/IranintlTV/372154",
-      "text": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، صمد پورشه، فعال سیاسی ساکن یاسوج، به همراه دو برادرش، ایلیا و محمود پورشه، بازداشت شده است. فرزاد پورشه، دیگر برادر این خانواده، نیز از سوی نهادهای امنیتی احضار شده است.\n\nصمد پورشه دوشنبه ۲۳ آذر بازداشت شد. برادر کوچک‌تر او، ایلیا پورشه، ۱۶ ساله، نیز یک روز پیش از او بازداشت و به کانون اصلاح و تربیت منتقل شد.\n\nبر اساس اطلاعات رسیده، بازداشت صمد و ایلیا پورشه با خشونت شدید نیروهای امنیتی همراه بوده است.\n\nمحمود پورشه، دیگر برادر آن‌ها، نیز در ادامه بازداشت و به زندان مرکزی یاسوج منتقل شده است.\n\nفرزاد پورشه نیز از سوی نهادهای امنیتی احضار شده، اما تاکنون به این احضار تن نداده و احتمال بازداشت او نیز وجود دارد.\n\nبنا بر اطلاعات رسیده، تمامی اعضای خانواده پورشه تحت فشار شدید نهادهای امنیتی قرار دارند.\nhttps://iranintl.com/202612191588",
+      "message_id": 372155,
+      "message_link": "https://t.me/IranintlTV/372155",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهند گروهی از ایرانیان مقیم شهر تورین ایتالیا جمعه ۲۷ آذر در کنار درخت کریسمس، مراسم یادبودی برای جاویدنامان اعتراضات دی ۱۴۰۴ برگزار کرده و شعار «قسم به خون یاران، ایستاده‌ایم تا پایان» سردادند.",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:55:38",
-      "gregorian_utc": "2026-12-19T11:25:38+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 131844,
-      "media_size_human": "128.75 KB",
+      "tehran_time": "15:01:41",
+      "gregorian_utc": "2026-12-19T11:31:41+00:00",
+      "media_type": "video",
+      "media_size_bytes": 68449141,
+      "media_size_human": "65.28 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372154_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372154_photo.jpg",
+      "media_local_path": "media/IranintlTV_372155_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372155_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215364+00:00"
+      "archived_at": "2026-12-19T13:30:52.633643+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76937_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76937_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620464+00:00"
+      "archived_at": "2026-12-19T13:30:52.994365+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": "media/Mellig_124231_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124231_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977259+00:00"
+      "archived_at": "2026-12-19T13:30:53.435208+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681001+00:00"
+      "archived_at": "2026-12-19T13:30:52.278120+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372153,
-      "message_link": "https://t.me/IranintlTV/372153",
-      "text": "وب‌سایت ارم‌نیوز شنبه ۲۸ آذر به نقل از منابع سیاسی آمریکایی نزدیک به اعضای سنا گزارش داد دونالد ترامپ در حال بررسی گزینه حملات نظامی محدود و کوتاه‌مدت به جمهوری اسلامی است تا بدون نیاز به تامین بودجه جدید از کنگره، فشار نظامی بر تهران را افزایش دهد.\n\nبر اساس این گزارش، با نزدیک شدن به زمان تسلط دموکرات‌ها بر کنگره و احتمال مخالفت آنان با تامین بودجه جنگ، دولت ترامپ ممکن است با جابه‌جایی منابع مالی در بودجه پنتاگون، عملیاتی چندروزه با اهداف مشخص علیه جمهوری اسلامی انجام دهد. \n\nمنابع ارم‌نیوز احتمال داده‌اند این حملات به‌جای آغاز جنگی گسترده، با هدف افزایش فشار بر تهران و وادار کردن آن به مذاکره انجام شود.\n\nنبیل میخائیل، استاد روابط بین‌الملل دانشگاه جورج واشینگتن، نیز در گفت‌وگو با ارم‌نیوز احتمال بازگشت ترامپ به جنگی تمام‌عیار را پایین دانست و گفت محدودیت‌های مالی و سیاسی، گزینه حملات محدود را محتمل‌تر کرده است. \n\nبه گفته او، ترامپ همچنین احتمال انجام حملات بدون مشارکت اسرائیل را بررسی می‌کند تا این تصور تقویت نشود که آمریکا برای منافع اسرائیل وارد جنگ شده است.\nhttps://iranintl.com/202612192963",
+      "message_id": 372154,
+      "message_link": "https://t.me/IranintlTV/372154",
+      "text": "بر اساس اطلاعات رسیده به ایران‌اینترنشنال، صمد پورشه، فعال سیاسی ساکن یاسوج، به همراه دو برادرش، ایلیا و محمود پورشه، بازداشت شده است. فرزاد پورشه، دیگر برادر این خانواده، نیز از سوی نهادهای امنیتی احضار شده است.\n\nصمد پورشه دوشنبه ۲۳ آذر بازداشت شد. برادر کوچک‌تر او، ایلیا پورشه، ۱۶ ساله، نیز یک روز پیش از او بازداشت و به کانون اصلاح و تربیت منتقل شد.\n\nبر اساس اطلاعات رسیده، بازداشت صمد و ایلیا پورشه با خشونت شدید نیروهای امنیتی همراه بوده است.\n\nمحمود پورشه، دیگر برادر آن‌ها، نیز در ادامه بازداشت و به زندان مرکزی یاسوج منتقل شده است.\n\nفرزاد پورشه نیز از سوی نهادهای امنیتی احضار شده، اما تاکنون به این احضار تن نداده و احتمال بازداشت او نیز وجود دارد.\n\nبنا بر اطلاعات رسیده، تمامی اعضای خانواده پورشه تحت فشار شدید نهادهای امنیتی قرار دارند.\nhttps://iranintl.com/202612191588",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:53:12",
-      "gregorian_utc": "2026-12-19T11:23:12+00:00",
+      "tehran_time": "14:55:38",
+      "gregorian_utc": "2026-12-19T11:25:38+00:00",
       "media_type": "photo",
-      "media_size_bytes": 109994,
-      "media_size_human": "107.42 KB",
+      "media_size_bytes": 131844,
+      "media_size_human": "128.75 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372153_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372153_photo.jpg",
+      "media_local_path": "media/IranintlTV_372154_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372154_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215503+00:00"
+      "archived_at": "2026-12-19T13:30:52.633708+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76936_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76936_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620487+00:00"
+      "archived_at": "2026-12-19T13:30:52.994382+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": "media/Mellig_124230_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124230_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977291+00:00"
+      "archived_at": "2026-12-19T13:30:53.435235+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681034+00:00"
+      "archived_at": "2026-12-19T13:30:52.278148+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372152,
-      "message_link": "https://t.me/IranintlTV/372152",
-      "text": "مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی، روزنامه‌نگار\n@iranintltv",
+      "message_id": 372153,
+      "message_link": "https://t.me/IranintlTV/372153",
+      "text": "وب‌سایت ارم‌نیوز شنبه ۲۸ آذر به نقل از منابع سیاسی آمریکایی نزدیک به اعضای سنا گزارش داد دونالد ترامپ در حال بررسی گزینه حملات نظامی محدود و کوتاه‌مدت به جمهوری اسلامی است تا بدون نیاز به تامین بودجه جدید از کنگره، فشار نظامی بر تهران را افزایش دهد.\n\nبر اساس این گزارش، با نزدیک شدن به زمان تسلط دموکرات‌ها بر کنگره و احتمال مخالفت آنان با تامین بودجه جنگ، دولت ترامپ ممکن است با جابه‌جایی منابع مالی در بودجه پنتاگون، عملیاتی چندروزه با اهداف مشخص علیه جمهوری اسلامی انجام دهد. \n\nمنابع ارم‌نیوز احتمال داده‌اند این حملات به‌جای آغاز جنگی گسترده، با هدف افزایش فشار بر تهران و وادار کردن آن به مذاکره انجام شود.\n\nنبیل میخائیل، استاد روابط بین‌الملل دانشگاه جورج واشینگتن، نیز در گفت‌وگو با ارم‌نیوز احتمال بازگشت ترامپ به جنگی تمام‌عیار را پایین دانست و گفت محدودیت‌های مالی و سیاسی، گزینه حملات محدود را محتمل‌تر کرده است. \n\nبه گفته او، ترامپ همچنین احتمال انجام حملات بدون مشارکت اسرائیل را بررسی می‌کند تا این تصور تقویت نشود که آمریکا برای منافع اسرائیل وارد جنگ شده است.\nhttps://iranintl.com/202612192963",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:49:30",
-      "gregorian_utc": "2026-12-19T11:19:30+00:00",
-      "media_type": "video",
-      "media_size_bytes": 5322721,
-      "media_size_human": "5.08 MB",
+      "tehran_time": "14:53:12",
+      "gregorian_utc": "2026-12-19T11:23:12+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 109994,
+      "media_size_human": "107.42 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372152_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372152_video.mp4",
+      "media_local_path": "media/IranintlTV_372153_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372153_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215554+00:00"
+      "archived_at": "2026-12-19T13:30:52.633783+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76935_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76935_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620509+00:00"
+      "archived_at": "2026-12-19T13:30:52.994399+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_124229_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124229_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977313+00:00"
+      "archived_at": "2026-12-19T13:30:53.435255+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681054+00:00"
+      "archived_at": "2026-12-19T13:30:52.278163+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372151,
-      "message_link": "https://t.me/IranintlTV/372151",
-      "text": "🎧نسخه صوتی اخبار نیم‌روزی | شنبه ۲۸ آذر\n@iranintlTV",
+      "message_id": 372152,
+      "message_link": "https://t.me/IranintlTV/372152",
+      "text": "مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی، روزنامه‌نگار\n@iranintltv",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:37:01",
-      "gregorian_utc": "2026-12-19T11:07:01+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 29909275,
-      "media_size_human": "28.52 MB",
+      "tehran_time": "14:49:30",
+      "gregorian_utc": "2026-12-19T11:19:30+00:00",
+      "media_type": "video",
+      "media_size_bytes": 5322721,
+      "media_size_human": "5.08 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372151_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372151_audio.mp3",
+      "media_local_path": "media/IranintlTV_372152_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372152_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215595+00:00"
+      "archived_at": "2026-12-19T13:30:52.633808+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76934_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76934_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620530+00:00"
+      "archived_at": "2026-12-19T13:30:52.994414+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977351+00:00"
+      "archived_at": "2026-12-19T13:30:53.435286+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681073+00:00"
+      "archived_at": "2026-12-19T13:30:52.278177+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372150,
-      "message_link": "https://t.me/IranintlTV/372150",
-      "text": "🔻خبرگزاری فارس و برخی رسانه‌های ایران به استناد تصویری از یک دوره دانش‌افزایی ورزشکاران و مربیان تیم‌های ملی دوومیدانی که فدراسیون منتشر کرده، نوشته‌اند که مربی تیم ملی دوومیدانی ایران که در پرونده تجاوز جنسی در کره جنوبی بازداشت و سپس به دلیل کافی نبودن شواهد تبرئه شده بود، بار دیگر در اردوی تیم ملی حضور یافته است.\n\n🔹️این پرونده از ۱۰ خرداد ۱۴۰۴ و هم‌زمان با برگزاری مسابقات قهرمانی دوومیدانی آسیا در شهر گومی کره جنوبی آغاز شد؛ جایی که چهار عضو تیم ملی دو و میدانی ایران به اتهام تجاوز گروهی به یک زن ۲۰ ساله بازداشت شدند.\n\n🔹️پلیس پس از شکایت یک زن جوان درباره تجاوز جنسی در هتل محل اقامت کاروان ایران، آنها را بازداشت کرد.\n\n🔹️به گزارش شبکه اسپوتی‌وی دو دونده ایرانی به نام‌های «م.ک» و «ح.ر» قربانی را در یک بازار شبانه ملاقات کرده و به هتل محل اقامت خود کشاندند. دادگاه تایید کرد که این دو نفر به‌صورت مشترک و برخلاف میل قربانی به او تجاوز کردند و آنها را به ۴ سال حبس محکوم کرد.\n\n🔹️دادگاه همچنین دو نفر دیگر را که در محل حضور داشتند، تبرئه کرد و آنها مهر ۱۴۰۵ به ایران برگشتند.\n\n[جزییات بیشتر ](https://iranintl.com/202612199183)\n\n@iranintltvsport",
+      "message_id": 372151,
+      "message_link": "https://t.me/IranintlTV/372151",
+      "text": "🎧نسخه صوتی اخبار نیم‌روزی | شنبه ۲۸ آذر\n@iranintlTV",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:33:20",
-      "gregorian_utc": "2026-12-19T11:03:20+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 137147,
-      "media_size_human": "133.93 KB",
+      "tehran_time": "14:37:01",
+      "gregorian_utc": "2026-12-19T11:07:01+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 29909275,
+      "media_size_human": "28.52 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372150_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372150_photo.jpg",
+      "media_local_path": "media/IranintlTV_372151_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372151_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215726+00:00"
+      "archived_at": "2026-12-19T13:30:52.633837+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76933_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76933_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620550+00:00"
+      "archived_at": "2026-12-19T13:30:52.994430+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977392+00:00"
+      "archived_at": "2026-12-19T13:30:53.435317+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681092+00:00"
+      "archived_at": "2026-12-19T13:30:52.278190+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372149,
-      "message_link": "https://t.me/IranintlTV/372149",
-      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد با نزدیک شدن به نخستین سالگرد انقلاب ملی ایرانیان، شعارنویسی در حمایت از شاهزاده رضا پهلوی در شهرهای مختلف ایران افزایش یافته است. در این تصاویر، شعارهای «جاوید شاه» و نصب تصاویر شاهان و شاهزاده پهلوی در اماکن عمومی دیده می‌شود.\n\nجزییات بیشتر با محسن مهیمنی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 372150,
+      "message_link": "https://t.me/IranintlTV/372150",
+      "text": "🔻خبرگزاری فارس و برخی رسانه‌های ایران به استناد تصویری از یک دوره دانش‌افزایی ورزشکاران و مربیان تیم‌های ملی دوومیدانی که فدراسیون منتشر کرده، نوشته‌اند که مربی تیم ملی دوومیدانی ایران که در پرونده تجاوز جنسی در کره جنوبی بازداشت و سپس به دلیل کافی نبودن شواهد تبرئه شده بود، بار دیگر در اردوی تیم ملی حضور یافته است.\n\n🔹️این پرونده از ۱۰ خرداد ۱۴۰۴ و هم‌زمان با برگزاری مسابقات قهرمانی دوومیدانی آسیا در شهر گومی کره جنوبی آغاز شد؛ جایی که چهار عضو تیم ملی دو و میدانی ایران به اتهام تجاوز گروهی به یک زن ۲۰ ساله بازداشت شدند.\n\n🔹️پلیس پس از شکایت یک زن جوان درباره تجاوز جنسی در هتل محل اقامت کاروان ایران، آنها را بازداشت کرد.\n\n🔹️به گزارش شبکه اسپوتی‌وی دو دونده ایرانی به نام‌های «م.ک» و «ح.ر» قربانی را در یک بازار شبانه ملاقات کرده و به هتل محل اقامت خود کشاندند. دادگاه تایید کرد که این دو نفر به‌صورت مشترک و برخلاف میل قربانی به او تجاوز کردند و آنها را به ۴ سال حبس محکوم کرد.\n\n🔹️دادگاه همچنین دو نفر دیگر را که در محل حضور داشتند، تبرئه کرد و آنها مهر ۱۴۰۵ به ایران برگشتند.\n\n[جزییات بیشتر ](https://iranintl.com/202612199183)\n\n@iranintltvsport",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:32:14",
-      "gregorian_utc": "2026-12-19T11:02:14+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3312789,
-      "media_size_human": "3.16 MB",
+      "tehran_time": "14:33:20",
+      "gregorian_utc": "2026-12-19T11:03:20+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 137147,
+      "media_size_human": "133.93 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372149_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372149_video.mp4",
+      "media_local_path": "media/IranintlTV_372150_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372150_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215782+00:00"
+      "archived_at": "2026-12-19T13:30:52.633950+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76932_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76932_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620569+00:00"
+      "archived_at": "2026-12-19T13:30:52.994446+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977434+00:00"
+      "archived_at": "2026-12-19T13:30:53.435339+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681109+00:00"
+      "archived_at": "2026-12-19T13:30:52.278203+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372148,
-      "message_link": "https://t.me/IranintlTV/372148",
-      "text": "علی شیرازی، عضو تحریریه ایران‌اینترنشنال، گفت جمهوری اسلامی ابزار نظامی لازم برای شکستن محاصره دریایی آمریکا را ندارد و تهدیدهای مقام‌های آن به عملیات تهاجمی، نشانه اثرگذاری این محاصره است.\n\nاو افزود دونالد ترامپ پس از اجرا نشدن توافق اسلام‌آباد و مخالفت جمهوری اسلامی با مذاکره درباره برنامه هسته‌ای، دیگر تمایلی به گفت‌وگو و دستیابی به توافق ندارد.\n@iranintltv",
+      "message_id": 372149,
+      "message_link": "https://t.me/IranintlTV/372149",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد با نزدیک شدن به نخستین سالگرد انقلاب ملی ایرانیان، شعارنویسی در حمایت از شاهزاده رضا پهلوی در شهرهای مختلف ایران افزایش یافته است. در این تصاویر، شعارهای «جاوید شاه» و نصب تصاویر شاهان و شاهزاده پهلوی در اماکن عمومی دیده می‌شود.\n\nجزییات بیشتر با محسن مهیمنی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:25:23",
-      "gregorian_utc": "2026-12-19T10:55:23+00:00",
+      "tehran_time": "14:32:14",
+      "gregorian_utc": "2026-12-19T11:02:14+00:00",
       "media_type": "video",
-      "media_size_bytes": 3633007,
-      "media_size_human": "3.46 MB",
+      "media_size_bytes": 3312789,
+      "media_size_human": "3.16 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372148_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372148_video.mp4",
+      "media_local_path": "media/IranintlTV_372149_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372149_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215835+00:00"
+      "archived_at": "2026-12-19T13:30:52.633993+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76931_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76931_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620589+00:00"
+      "archived_at": "2026-12-19T13:30:52.994462+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:43.977472+00:00"
+      "archived_at": "2026-12-19T13:30:53.435367+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-19T13:20:42.681125+00:00"
+      "archived_at": "2026-12-19T13:30:52.278215+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372147,
-      "message_link": "https://t.me/IranintlTV/372147",
-      "text": "در جریان دیدار استقلال و فجر سپاسی، یک هوادار زن بدون حجاب اجباری وارد زمین شد و یاسر آسانی، بازیکن استقلال را در آغوش گرفت. این اتفاق برای دقایقی بازی را متوقف کرد.\n\nآسیه امینی، تحلیلگر مسائل اجتماعی، درباره این اتفاق، استقبال تماشاگران از حرکت این هوادار و معنای آن در شرایط محدودیت‌های اعمال‌شده علیه زنان در ایران توضیح می‌دهد.\n@iranintltv",
+      "message_id": 372148,
+      "message_link": "https://t.me/IranintlTV/372148",
+      "text": "علی شیرازی، عضو تحریریه ایران‌اینترنشنال، گفت جمهوری اسلامی ابزار نظامی لازم برای شکستن محاصره دریایی آمریکا را ندارد و تهدیدهای مقام‌های آن به عملیات تهاجمی، نشانه اثرگذاری این محاصره است.\n\nاو افزود دونالد ترامپ پس از اجرا نشدن توافق اسلام‌آباد و مخالفت جمهوری اسلامی با مذاکره درباره برنامه هسته‌ای، دیگر تمایلی به گفت‌وگو و دستیابی به توافق ندارد.\n@iranintltv",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:22:02",
-      "gregorian_utc": "2026-12-19T10:52:02+00:00",
+      "tehran_time": "14:25:23",
+      "gregorian_utc": "2026-12-19T10:55:23+00:00",
       "media_type": "video",
-      "media_size_bytes": 4328803,
-      "media_size_human": "4.13 MB",
+      "media_size_bytes": 3633007,
+      "media_size_human": "3.46 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372147_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372147_video.mp4",
+      "media_local_path": "media/IranintlTV_372148_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372148_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215886+00:00"
+      "archived_at": "2026-12-19T13:30:52.634032+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76930_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76930_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620625+00:00"
+      "archived_at": "2026-12-19T13:30:52.994488+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": "media/Mellig_124224_sticker.webp",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124224_sticker.webp",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977499+00:00"
+      "archived_at": "2026-12-19T13:30:53.435388+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": "media/zedTV_16850_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16850_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:42.681182+00:00"
+      "archived_at": "2026-12-19T13:30:52.278277+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372146,
-      "message_link": "https://t.me/IranintlTV/372146",
-      "text": "شبکه سی‌ان‌ان شنبه ۲۸ آذر به نقل از منابع آگاه گزارش داد اطلاعات جمع‌آوری‌شده از سوی نهادهای اطلاعاتی آمریکا و اسرائیل نشان می‌دهد جمهوری اسلامی احتمالا در حال بررسی طرح‌هایی برای هدف قرار دادن مقام‌های ارشد آمریکایی در واشینگتن با سلاح‌های شیمیایی، بیولوژیکی یا «بمب کثیف» حاوی مواد رادیواکتیو است.\n\nبه گزارش سی‌ان‌ان، این اطلاعات چندین بار در گزارش اطلاعاتی روزانه رییس‌جمهور آمریکا گنجانده شده و پنتاگون با اف‌بی‌آی درباره احتمال بازداشت افراد مظنون به ارتباط با تهران گفت‌وگو کرده است. با این حال، شواهدی از وجود طرحی مشخص و قریب‌الوقوع برای حمله به دست نیامده است.\n\nسی‌ان‌ان افزود در پی این تهدیدها، تدابیر حفاظتی برای مقام‌هایی از جمله مارکو روبیو، وزیر خارجه، و اسکات بسنت، وزیر خزانه‌داری آمریکا، و شماری از اعضای خانواده‌هایشان افزایش یافته است.\n\nبه گفته منابع این شبکه، مقام‌های آمریکایی معتقدند جمهوری اسلامی احتمالا تنها در صورت تشدید جنگ از سوی واشینگتن برای اجرای چنین حملاتی اقدام خواهد کرد.\nhttps://iranintl.com/202612199611",
+      "message_id": 372147,
+      "message_link": "https://t.me/IranintlTV/372147",
+      "text": "در جریان دیدار استقلال و فجر سپاسی، یک هوادار زن بدون حجاب اجباری وارد زمین شد و یاسر آسانی، بازیکن استقلال را در آغوش گرفت. این اتفاق برای دقایقی بازی را متوقف کرد.\n\nآسیه امینی، تحلیلگر مسائل اجتماعی، درباره این اتفاق، استقبال تماشاگران از حرکت این هوادار و معنای آن در شرایط محدودیت‌های اعمال‌شده علیه زنان در ایران توضیح می‌دهد.\n@iranintltv",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:02:55",
-      "gregorian_utc": "2026-12-19T10:32:55+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 197629,
-      "media_size_human": "193.00 KB",
+      "tehran_time": "14:22:02",
+      "gregorian_utc": "2026-12-19T10:52:02+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4328803,
+      "media_size_human": "4.13 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372146_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372146_photo.jpg",
+      "media_local_path": "media/IranintlTV_372147_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372147_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.215990+00:00"
+      "archived_at": "2026-12-19T13:30:52.634068+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76929_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76929_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620646+00:00"
+      "archived_at": "2026-12-19T13:30:52.994504+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-19T13:20:43.977539+00:00"
+      "archived_at": "2026-12-19T13:30:53.435418+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": "media/zedTV_16849_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16849_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:42.681214+00:00"
+      "archived_at": "2026-12-19T13:30:52.278300+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372145,
-      "message_link": "https://t.me/IranintlTV/372145",
-      "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد پدر جاویدنام محمد فاتح بر مزار پسرش تصنیف «در این دنیا» را خواند. محمد فاتح، مهندس، شامگاه ۱۸ دی ۱۴۰۴ با شلیک مستقیم نیروهای جمهوری اسلامی در الوند استان قزوین مجروح شد و به کما رفت و پس از چند روز بستری در بیمارستان جان باخت.\n\n⚠️ پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 109.51 MB)",
+      "message_id": 372146,
+      "message_link": "https://t.me/IranintlTV/372146",
+      "text": "شبکه سی‌ان‌ان شنبه ۲۸ آذر به نقل از منابع آگاه گزارش داد اطلاعات جمع‌آوری‌شده از سوی نهادهای اطلاعاتی آمریکا و اسرائیل نشان می‌دهد جمهوری اسلامی احتمالا در حال بررسی طرح‌هایی برای هدف قرار دادن مقام‌های ارشد آمریکایی در واشینگتن با سلاح‌های شیمیایی، بیولوژیکی یا «بمب کثیف» حاوی مواد رادیواکتیو است.\n\nبه گزارش سی‌ان‌ان، این اطلاعات چندین بار در گزارش اطلاعاتی روزانه رییس‌جمهور آمریکا گنجانده شده و پنتاگون با اف‌بی‌آی درباره احتمال بازداشت افراد مظنون به ارتباط با تهران گفت‌وگو کرده است. با این حال، شواهدی از وجود طرحی مشخص و قریب‌الوقوع برای حمله به دست نیامده است.\n\nسی‌ان‌ان افزود در پی این تهدیدها، تدابیر حفاظتی برای مقام‌هایی از جمله مارکو روبیو، وزیر خارجه، و اسکات بسنت، وزیر خزانه‌داری آمریکا، و شماری از اعضای خانواده‌هایشان افزایش یافته است.\n\nبه گفته منابع این شبکه، مقام‌های آمریکایی معتقدند جمهوری اسلامی احتمالا تنها در صورت تشدید جنگ از سوی واشینگتن برای اجرای چنین حملاتی اقدام خواهد کرد.\nhttps://iranintl.com/202612199611",
       "shamsi_date": "1405/09/28",
-      "tehran_time": "14:01:48",
-      "gregorian_utc": "2026-12-19T10:31:48+00:00",
-      "media_type": "video",
-      "media_size_bytes": 114826425,
-      "media_size_human": "109.51 MB",
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 109.51 MB)",
-      "archived_at": "2026-12-19T13:20:43.216017+00:00"
+      "tehran_time": "14:02:55",
+      "gregorian_utc": "2026-12-19T10:32:55+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 197629,
+      "media_size_human": "193.00 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/IranintlTV_372146_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372146_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-19T13:30:52.634147+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76928_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76928_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.620678+00:00"
+      "archived_at": "2026-12-19T13:30:52.994527+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124222_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124222_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-19T13:20:43.977563+00:00"
+      "archived_at": "2026-12-19T13:30:53.435438+00:00"
     }
   ]
 }
