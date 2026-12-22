@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:34:29.332184+00:00",
-  "shamsi_generated": "1405/10/01 15:34:29 تهران",
+  "generated_at": "2026-12-22T15:46:22.553858+00:00",
+  "shamsi_generated": "1405/10/01 15:46:22 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456330+00:00"
+      "archived_at": "2026-12-22T15:40:46.097550+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372628,
-      "message_link": "https://t.me/IranintlTV/372628",
-      "text": "🔻️در نخستین یلدا پس از کشتار خونین دی‌ماه ۱۴۰۴، خانواده‌های بسیاری در سوگ عزیزان از دست‌رفته خود، جای خالی جاویدنامان را خالی کردند.\n\n🔹گزارش آیدین مقیمی، ایران اینترنشنال از یادبودهای خانواده‌های مهنا دوکوشکانی، کاراته‌کای ۱۸ ساله، صهبا رشتیان، داور فوتبال، بابک صادقی محسنی، کوهنورد، رهام سعادتی، والیبالیست و معین بصیری، هوادار سرسخت پرسپولیس و رئال مادرید در شب یلدای ۱۴۰۵\n\n@iranintltvsport",
+      "message_id": 372629,
+      "message_link": "https://t.me/IranintlTV/372629",
+      "text": "جامعه مدرسین حوزه علمیه قم، در بیانیه‌ای اعلام کرد که «پاسداری از اسلامیت نظام، ولایت فقیه، جمهوریت، استقلال ملی و ارزش‌های دینی، مسئولیتی مشترک و غیرقابل تفکیک است.»\n\nدر بخشی از این بیانیه آمده است: «عالمان دین، نخبگان و مسئولان باید با روشنگری، استدلال و اقدام مسئولانه، در برابر تحریف مبانی انقلاب و تضعیف هویت اسلامی جامعه ایستادگی کنند.»\n\nجامعه مدرسین حوزه علمیه قم در بیانیه خود همچنین نوشت: «طرح کلیدواژه‌هایی چون اصلاح قانون اساسی یا اصلاح ساز و کارهای مرتبط با ولایت فقیه، تقویت جمهوریت و تغییر بنیادین ساختار نظام اسلامی و بازگشت به دوران پیش از جمهوری اسلامی که اخیرا در اظهارات برخی افراد مسبوق به سابقه فتنه‌انگیزی در کشور آمده، گامی در همراهی غرب برای براندازی نظام اسلامی است.»\nhttps://iranintl.com/202612220970",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:52:53",
-      "gregorian_utc": "2026-12-22T15:22:53+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3339226,
-      "media_size_human": "3.18 MB",
+      "tehran_time": "19:09:22",
+      "gregorian_utc": "2026-12-22T15:39:22+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 275669,
+      "media_size_human": "269.21 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372628_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372628_video.mp4",
+      "media_local_path": "media/IranintlTV_372629_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372629_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.777705+00:00"
+      "archived_at": "2026-12-22T15:40:46.448256+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76949_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76949_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036568+00:00"
+      "archived_at": "2026-12-22T15:40:46.972239+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": "media/Mellig_124321_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124321_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301339+00:00"
+      "archived_at": "2026-12-22T15:40:47.315915+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456373+00:00"
+      "archived_at": "2026-12-22T15:40:46.097604+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372627,
-      "message_link": "https://t.me/IranintlTV/372627",
-      "text": "🎧نسخه صوتی اخبار عصرگاهی | سه‌شنبه ۱ دی\n@iranintlTV",
+      "message_id": 372628,
+      "message_link": "https://t.me/IranintlTV/372628",
+      "text": "🔻️در نخستین یلدا پس از کشتار خونین دی‌ماه ۱۴۰۴، خانواده‌های بسیاری در سوگ عزیزان از دست‌رفته خود، جای خالی جاویدنامان را خالی کردند.\n\n🔹گزارش آیدین مقیمی، ایران اینترنشنال از یادبودهای خانواده‌های مهنا دوکوشکانی، کاراته‌کای ۱۸ ساله، صهبا رشتیان، داور فوتبال، بابک صادقی محسنی، کوهنورد، رهام سعادتی، والیبالیست و معین بصیری، هوادار سرسخت پرسپولیس و رئال مادرید در شب یلدای ۱۴۰۵\n\n@iranintltvsport",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:45:37",
-      "gregorian_utc": "2026-12-22T15:15:37+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 30219473,
-      "media_size_human": "28.82 MB",
+      "tehran_time": "18:52:53",
+      "gregorian_utc": "2026-12-22T15:22:53+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3339226,
+      "media_size_human": "3.18 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372627_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372627_audio.mp3",
+      "media_local_path": "media/IranintlTV_372628_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372628_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.777836+00:00"
+      "archived_at": "2026-12-22T15:40:46.459373+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76946_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76946_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036634+00:00"
+      "archived_at": "2026-12-22T15:40:46.972296+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301414+00:00"
+      "archived_at": "2026-12-22T15:40:47.315966+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456405+00:00"
+      "archived_at": "2026-12-22T15:40:46.097629+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372626,
-      "message_link": "https://t.me/IranintlTV/372626",
-      "text": "ویدیوی منتشرشده، بی‌تابی خانواده جاویدنام ادریس درویشوند را بر سر مزار او در شب یلدا نشان می‌دهد. این معترض ۳۴ ساله، ۱۸ دی‌ ۱۴۰۴ با سه گلوله جنگی مجروح شد و روز ۲۰ دی‌ ۱۴۰۴ درگذشت.",
+      "message_id": 372627,
+      "message_link": "https://t.me/IranintlTV/372627",
+      "text": "🎧نسخه صوتی اخبار عصرگاهی | سه‌شنبه ۱ دی\n@iranintlTV",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:32:00",
-      "gregorian_utc": "2026-12-22T15:02:00+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4604307,
-      "media_size_human": "4.39 MB",
+      "tehran_time": "18:45:37",
+      "gregorian_utc": "2026-12-22T15:15:37+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 30219473,
+      "media_size_human": "28.82 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372626_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372626_video.mp4",
+      "media_local_path": "media/IranintlTV_372627_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372627_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.777879+00:00"
+      "archived_at": "2026-12-22T15:40:46.459486+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76945_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76945_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036678+00:00"
+      "archived_at": "2026-12-22T15:40:46.972335+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124319_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124319_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301447+00:00"
+      "archived_at": "2026-12-22T15:40:47.315994+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456435+00:00"
+      "archived_at": "2026-12-22T15:40:46.097656+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372625,
-      "message_link": "https://t.me/IranintlTV/372625",
-      "text": "🔻دیوان عالی اسپانیا حکم محکومیت لوئیس روبیالس، رییس پیشین فدراسیون فوتبال این کشور، به اتهام تعرض جنسی به جنی هرموسو، بازیکن تیم ملی فوتبال زنان اسپانیا، را تایید کرد.\n\n🔹به گزارش رویترز، دیوان عالی اسپانیا سه‌شنبه با رد اعتراض روبیالس، حکم محکومیت او به‌دلیل بوسیدن هرموسو بدون رضایتش پس از فینال جام جهانی فوتبال زنان در سال ۲۰۲۳ را تایید کرد.\n\n🔹روبیالس پیش‌تر به رای دادگاه عالی اسپانیا در سال ۲۰۲۵ که محکومیت او را تایید کرده بود، اعتراض کرده بود.\n\n🔹رییس پیشین فدراسیون فوتبال اسپانیا در دفاع از خود با استناد به رفتار هرموسو پس از این اتفاق گفته بود این بازیکن بوسه او را تعرض جنسی تلقی نکرده است، زیرا پس از آن به‌طور معمول در جشن نخستین قهرمانی اسپانیا در جام جهانی زنان شرکت کرد.\n\n🔹با این حال، دیوان عالی اسپانیا در رای نهایی خود تاکید کرد روبیالس در جریان مراسم اهدای مدال، بدون رضایت هرموسو لب‌های او را بوسیده است.\n\n🔹در بخشی از رای دیوان عالی اسپانیا آمده است: «هیچ زنی صرفا به این دلیل که دیگران سرخوش هستند و با او رفتاری دوستانه دارند، موظف نیست بوسیده شدن لب‌هایش بدون رضایت خود را تحمل کند.»\n\n[**جزییات بیشتر** ](https://www.iranintl.com/202612229519)\n\n@iranintltvsport",
+      "message_id": 372626,
+      "message_link": "https://t.me/IranintlTV/372626",
+      "text": "ویدیوی منتشرشده، بی‌تابی خانواده جاویدنام ادریس درویشوند را بر سر مزار او در شب یلدا نشان می‌دهد. این معترض ۳۴ ساله، ۱۸ دی‌ ۱۴۰۴ با سه گلوله جنگی مجروح شد و روز ۲۰ دی‌ ۱۴۰۴ درگذشت.",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:23:59",
-      "gregorian_utc": "2026-12-22T14:53:59+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 175265,
-      "media_size_human": "171.16 KB",
+      "tehran_time": "18:32:00",
+      "gregorian_utc": "2026-12-22T15:02:00+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4604307,
+      "media_size_human": "4.39 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372625_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372625_photo.jpg",
+      "media_local_path": "media/IranintlTV_372626_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372626_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778113+00:00"
+      "archived_at": "2026-12-22T15:40:46.459523+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76943_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76943_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036730+00:00"
+      "archived_at": "2026-12-22T15:40:46.972377+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301495+00:00"
+      "archived_at": "2026-12-22T15:40:47.316035+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456457+00:00"
+      "archived_at": "2026-12-22T15:40:46.097675+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372624,
-      "message_link": "https://t.me/IranintlTV/372624",
-      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، برای دیدار با دونالد ترامپ وارد آمریکا شد. برنامه هسته‌ای جمهوری اسلامی و گزینه‌های اقدام علیه آن، محور این دیدار در مارالاگو اعلام شده است.\n\nجزییات بیشتر با اشکان صفایی و مریم رحمتی، خبرنگاران ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 372625,
+      "message_link": "https://t.me/IranintlTV/372625",
+      "text": "🔻دیوان عالی اسپانیا حکم محکومیت لوئیس روبیالس، رییس پیشین فدراسیون فوتبال این کشور، به اتهام تعرض جنسی به جنی هرموسو، بازیکن تیم ملی فوتبال زنان اسپانیا، را تایید کرد.\n\n🔹به گزارش رویترز، دیوان عالی اسپانیا سه‌شنبه با رد اعتراض روبیالس، حکم محکومیت او به‌دلیل بوسیدن هرموسو بدون رضایتش پس از فینال جام جهانی فوتبال زنان در سال ۲۰۲۳ را تایید کرد.\n\n🔹روبیالس پیش‌تر به رای دادگاه عالی اسپانیا در سال ۲۰۲۵ که محکومیت او را تایید کرده بود، اعتراض کرده بود.\n\n🔹رییس پیشین فدراسیون فوتبال اسپانیا در دفاع از خود با استناد به رفتار هرموسو پس از این اتفاق گفته بود این بازیکن بوسه او را تعرض جنسی تلقی نکرده است، زیرا پس از آن به‌طور معمول در جشن نخستین قهرمانی اسپانیا در جام جهانی زنان شرکت کرد.\n\n🔹با این حال، دیوان عالی اسپانیا در رای نهایی خود تاکید کرد روبیالس در جریان مراسم اهدای مدال، بدون رضایت هرموسو لب‌های او را بوسیده است.\n\n🔹در بخشی از رای دیوان عالی اسپانیا آمده است: «هیچ زنی صرفا به این دلیل که دیگران سرخوش هستند و با او رفتاری دوستانه دارند، موظف نیست بوسیده شدن لب‌هایش بدون رضایت خود را تحمل کند.»\n\n[**جزییات بیشتر** ](https://www.iranintl.com/202612229519)\n\n@iranintltvsport",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:23:16",
-      "gregorian_utc": "2026-12-22T14:53:16+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4569437,
-      "media_size_human": "4.36 MB",
+      "tehran_time": "18:23:59",
+      "gregorian_utc": "2026-12-22T14:53:59+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 175265,
+      "media_size_human": "171.16 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372624_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372624_video.mp4",
+      "media_local_path": "media/IranintlTV_372625_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372625_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778185+00:00"
+      "archived_at": "2026-12-22T15:40:46.459730+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76942_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76942_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036786+00:00"
+      "archived_at": "2026-12-22T15:40:46.972423+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301546+00:00"
+      "archived_at": "2026-12-22T15:40:47.316085+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456483+00:00"
+      "archived_at": "2026-12-22T15:40:46.097699+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372623,
-      "message_link": "https://t.me/IranintlTV/372623",
-      "text": "اسکات بسنت، وزیر خزانه‌داری آمریکا، در واکنش به تعطیلی تازه‌ای که جمهوری اسلامی برای صرفه‌جویی در مصرف انرژی اعلام کرده است، گفت جمهوری اسلامی «می‌تواند جهان را تهدید کند، اما حتی نمی‌تواند چراغ‌های خانه را روشن نگه دارد».\n\nبسنت سه‌شنبه اول دی در شبکه اجتماعی ایکس نوشت جمهوری اسلامی به‌جای اینکه بپذیرد «گزینه‌ای برایش نمانده»، بار دیگر «تعطیلی برای صرفه‌جویی در سوخت» اعلام کرده است.\n\nاو افزود حکومتی که «این‌قدر شیفته به دست آوردن قدرت است»، از تولید برق ناتوان است. بسنت نوشت: «به‌زودی هر روز تعطیل خواهد بود.»\nhttps://iranintl.com/202612226004",
+      "message_id": 372624,
+      "message_link": "https://t.me/IranintlTV/372624",
+      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، برای دیدار با دونالد ترامپ وارد آمریکا شد. برنامه هسته‌ای جمهوری اسلامی و گزینه‌های اقدام علیه آن، محور این دیدار در مارالاگو اعلام شده است.\n\nجزییات بیشتر با اشکان صفایی و مریم رحمتی، خبرنگاران ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:22:33",
-      "gregorian_utc": "2026-12-22T14:52:33+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 164425,
-      "media_size_human": "160.57 KB",
+      "tehran_time": "18:23:16",
+      "gregorian_utc": "2026-12-22T14:53:16+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4569437,
+      "media_size_human": "4.36 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372623_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372623_photo.jpg",
+      "media_local_path": "media/IranintlTV_372624_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372624_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778282+00:00"
+      "archived_at": "2026-12-22T15:40:46.459803+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.036809+00:00"
+      "archived_at": "2026-12-22T15:40:46.972442+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301581+00:00"
+      "archived_at": "2026-12-22T15:40:47.316117+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456505+00:00"
+      "archived_at": "2026-12-22T15:40:46.097718+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372622,
-      "message_link": "https://t.me/IranintlTV/372622",
-      "text": "دادستانی پاریس در پی افشای اطلاعات شخصی ده‌ها هزار روزنامه‌نگار فرانسوی، تحقیقاتی را آغاز کرد.\n\nآژانس ملی امنیت سایبری ایتالیا نیز درباره افزایش تهدیدهای ناشی از به‌کارگیری نسل جدید هوش مصنوعی در حملات سایبری هشدار داد و اعلام کرد عامل‌های هوش مصنوعی قادرند با حداقل دخالت انسان، نقاط ضعف امنیتی را شناسایی و عملیات پیچیده نفوذ سایبری را اجرا کنند.\n\nگفت‌وگو با صدف باغبانی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 372623,
+      "message_link": "https://t.me/IranintlTV/372623",
+      "text": "اسکات بسنت، وزیر خزانه‌داری آمریکا، در واکنش به تعطیلی تازه‌ای که جمهوری اسلامی برای صرفه‌جویی در مصرف انرژی اعلام کرده است، گفت جمهوری اسلامی «می‌تواند جهان را تهدید کند، اما حتی نمی‌تواند چراغ‌های خانه را روشن نگه دارد».\n\nبسنت سه‌شنبه اول دی در شبکه اجتماعی ایکس نوشت جمهوری اسلامی به‌جای اینکه بپذیرد «گزینه‌ای برایش نمانده»، بار دیگر «تعطیلی برای صرفه‌جویی در سوخت» اعلام کرده است.\n\nاو افزود حکومتی که «این‌قدر شیفته به دست آوردن قدرت است»، از تولید برق ناتوان است. بسنت نوشت: «به‌زودی هر روز تعطیل خواهد بود.»\nhttps://iranintl.com/202612226004",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:11:03",
-      "gregorian_utc": "2026-12-22T14:41:03+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2970284,
-      "media_size_human": "2.83 MB",
+      "tehran_time": "18:22:33",
+      "gregorian_utc": "2026-12-22T14:52:33+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 164425,
+      "media_size_human": "160.57 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372622_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372622_video.mp4",
+      "media_local_path": "media/IranintlTV_372623_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372623_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778354+00:00"
+      "archived_at": "2026-12-22T15:40:46.459881+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76940_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76940_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036875+00:00"
+      "archived_at": "2026-12-22T15:40:46.972498+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301621+00:00"
+      "archived_at": "2026-12-22T15:40:47.316151+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456549+00:00"
+      "archived_at": "2026-12-22T15:40:46.097753+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372621,
-      "message_link": "https://t.me/IranintlTV/372621",
-      "text": "محمد موحد، نایب‌رییس کمیسیون اصل ۹۰ مجلس، سه‌شنبه اول دی به خبرگزاری خانه ملت گفت که ترور اخیر در صفادشت و حمله به یک خودرو در عراق، «می‌تواند بخشی از یک سناریوی هدفمند برای تحریک جمهوری اسلامی و کشاندن کشور به واکنش‌های ناخواسته باشد.»\n\nاین نماینده مجلس ادامه داد: «از سوی دیگر، احتمال تداوم اقدامات ایذایی و تدریجی با هدف ایجاد ناامنی، فرسایش امنیت روانی جامعه و سنجش میزان حساسیت و واکنش ایران نیز وجود دارد.»\n\nموحد اضافه کرد: «شناخت دقیق سناریوهای احتمالی، ارتباطات پنهان میان حوادث و بررسی منشا و اهداف احتمالی آن‌ها، از اهمیت ویژه‌ای برخوردار است.»\nhttps://iranintl.com/202612226666",
+      "message_id": 372622,
+      "message_link": "https://t.me/IranintlTV/372622",
+      "text": "دادستانی پاریس در پی افشای اطلاعات شخصی ده‌ها هزار روزنامه‌نگار فرانسوی، تحقیقاتی را آغاز کرد.\n\nآژانس ملی امنیت سایبری ایتالیا نیز درباره افزایش تهدیدهای ناشی از به‌کارگیری نسل جدید هوش مصنوعی در حملات سایبری هشدار داد و اعلام کرد عامل‌های هوش مصنوعی قادرند با حداقل دخالت انسان، نقاط ضعف امنیتی را شناسایی و عملیات پیچیده نفوذ سایبری را اجرا کنند.\n\nگفت‌وگو با صدف باغبانی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:05:58",
-      "gregorian_utc": "2026-12-22T14:35:58+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 152831,
-      "media_size_human": "149.25 KB",
+      "tehran_time": "18:11:03",
+      "gregorian_utc": "2026-12-22T14:41:03+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2970284,
+      "media_size_human": "2.83 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372621_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372621_photo.jpg",
+      "media_local_path": "media/IranintlTV_372622_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372622_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778439+00:00"
+      "archived_at": "2026-12-22T15:40:46.459943+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76939_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76939_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036904+00:00"
+      "archived_at": "2026-12-22T15:40:46.972521+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301657+00:00"
+      "archived_at": "2026-12-22T15:40:47.316183+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456572+00:00"
+      "archived_at": "2026-12-22T15:40:46.097774+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372620,
-      "message_link": "https://t.me/IranintlTV/372620",
-      "text": "همزمان با شب «یلدا»، در مرکز لندن، تصاویر جاویدنامان انقلاب ملی در برنامه‌ای با عنوان «نور پیروز است» از سوی گروه «صحنه آزادی» برگزار شد. در این برنامه عکس‌های حدود هزار جاویدنام به همراه شمع در مقابل دیدگان شهروندان بریتانیا قرار گرفت. ونوس شهپری، از برگزارکنندگان برنامه هدف آن را رساندن پیام جاویدنامان و انقلاب ملی به گوش جهان خواند.\n\n⚠️ پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 126.03 MB)",
+      "message_id": 372621,
+      "message_link": "https://t.me/IranintlTV/372621",
+      "text": "محمد موحد، نایب‌رییس کمیسیون اصل ۹۰ مجلس، سه‌شنبه اول دی به خبرگزاری خانه ملت گفت که ترور اخیر در صفادشت و حمله به یک خودرو در عراق، «می‌تواند بخشی از یک سناریوی هدفمند برای تحریک جمهوری اسلامی و کشاندن کشور به واکنش‌های ناخواسته باشد.»\n\nاین نماینده مجلس ادامه داد: «از سوی دیگر، احتمال تداوم اقدامات ایذایی و تدریجی با هدف ایجاد ناامنی، فرسایش امنیت روانی جامعه و سنجش میزان حساسیت و واکنش ایران نیز وجود دارد.»\n\nموحد اضافه کرد: «شناخت دقیق سناریوهای احتمالی، ارتباطات پنهان میان حوادث و بررسی منشا و اهداف احتمالی آن‌ها، از اهمیت ویژه‌ای برخوردار است.»\nhttps://iranintl.com/202612226666",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:03:43",
-      "gregorian_utc": "2026-12-22T14:33:43+00:00",
-      "media_type": "video",
-      "media_size_bytes": 132148581,
-      "media_size_human": "126.03 MB",
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 126.03 MB)",
-      "archived_at": "2026-12-22T15:30:51.778473+00:00"
+      "tehran_time": "18:05:58",
+      "gregorian_utc": "2026-12-22T14:35:58+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 152831,
+      "media_size_human": "149.25 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/IranintlTV_372621_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372621_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-22T15:40:46.460017+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76938_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76938_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036931+00:00"
+      "archived_at": "2026-12-22T15:40:46.972542+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301693+00:00"
+      "archived_at": "2026-12-22T15:40:47.316212+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456592+00:00"
+      "archived_at": "2026-12-22T15:40:46.097792+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372619,
-      "message_link": "https://t.me/IranintlTV/372619",
-      "text": "در آستانه سالگرد اعتراضات دی‌ماه ۱۴۰۴، حمیدرضا جلایی‌پور، فعال اصلاح‌طلب و استاد دانشگاه نزدیک به دولت پزشکیان، در مصاحبه‌ای از حکومت خواست از اعتراضات دی‌ماه درس بگیرد و برای سرکوب دور بعدی اعتراضات احتمالی آماده باشد.\n\nاین فعال اصلاح‌طلب همچنین از نیروی انتظامی برای ایجاد فضای امنیتی و برپایی ایست‌های بازرسی پس از اعتراضات و حملات نظامی تشکر کرد و گفت علی خامنه‌ای «یک‌تنه» سازوکار امنیتی جمهوری اسلامی را تقویت کرد.\n\nگفت‌وگو با محسن مهمینی، عضو تحریریه ایران‌اینترنشنال\n\n@iranintltv",
+      "message_id": 372620,
+      "message_link": "https://t.me/IranintlTV/372620",
+      "text": "همزمان با شب «یلدا»، در مرکز لندن، تصاویر جاویدنامان انقلاب ملی در برنامه‌ای با عنوان «نور پیروز است» از سوی گروه «صحنه آزادی» برگزار شد. در این برنامه عکس‌های حدود هزار جاویدنام به همراه شمع در مقابل دیدگان شهروندان بریتانیا قرار گرفت. ونوس شهپری، از برگزارکنندگان برنامه هدف آن را رساندن پیام جاویدنامان و انقلاب ملی به گوش جهان خواند.\n\n⚠️ پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 126.03 MB)",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "18:01:03",
-      "gregorian_utc": "2026-12-22T14:31:03+00:00",
+      "tehran_time": "18:03:43",
+      "gregorian_utc": "2026-12-22T14:33:43+00:00",
       "media_type": "video",
-      "media_size_bytes": 4958781,
-      "media_size_human": "4.73 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372619_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372619_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778548+00:00"
+      "media_size_bytes": 132148581,
+      "media_size_human": "126.03 MB",
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 126.03 MB)",
+      "archived_at": "2026-12-22T15:40:46.460046+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76937_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76937_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036956+00:00"
+      "archived_at": "2026-12-22T15:40:46.972562+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:52.301742+00:00"
+      "archived_at": "2026-12-22T15:40:47.316251+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456615+00:00"
+      "archived_at": "2026-12-22T15:40:46.097809+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372618,
-      "message_link": "https://t.me/IranintlTV/372618",
-      "text": "هزاران نفر برای تماشای طلوع خورشید در نخستین روز زمستان و گرامی‌داشت انقلاب زمستانی، در بنای باستانی استون‌هنج در انگلستان گرد هم آمدند.\n\n\n\nانقلاب زمستانی امسال حدود ساعت ۲۰:۵۰ دوشنبه به وقت گرینویچ در بریتانیا رخ داد. جشن استون‌هنج هم‌زمان با نخستین طلوع خورشید پس از این رویداد برگزار شد و شرکت‌کنندگان ساعت‌های سرد بامداد سه‌شنبه را در انتظار طلوع خورشید سپری کردند.\n\n\n\nانقلاب زمستانی نشان‌دهنده کوتاه‌ترین روز سال و آغاز زمستان نجومی در نیم‌کره شمالی است. این رویداد از دیرباز نماد پایان تاریکی، بازگشت تدریجی نور و آغاز دوباره بوده و در بسیاری از کشورهای اروپایی با آیین‌های کهن گرامی داشته می‌شود.\n\n\n\nبنای سنگی استون‌هنج با قدمتی حدود چهار هزار و ۵۰۰ سال، یکی از مشهورترین مکان‌های جهان برای گرامی‌داشت این رویداد نجومی است. باستان‌شناسان بر این باورند که سنگ‌های این بنا به‌گونه‌ای چیده شده‌اند که غروب خورشید در انقلاب زمستانی را در قاب خود جای دهند.\n\n\n\nاز انگلستان تا کشورهای اسکاندیناوی، سنت‌های گرامی‌داشت بازگشت نور همچنان زنده‌اند؛ از روشن کردن آتش و برگزاری رژه‌ها گرفته تا آیین شمع‌افروزی و جشن‌های سنتی.\n@ir",
+      "message_id": 372619,
+      "message_link": "https://t.me/IranintlTV/372619",
+      "text": "در آستانه سالگرد اعتراضات دی‌ماه ۱۴۰۴، حمیدرضا جلایی‌پور، فعال اصلاح‌طلب و استاد دانشگاه نزدیک به دولت پزشکیان، در مصاحبه‌ای از حکومت خواست از اعتراضات دی‌ماه درس بگیرد و برای سرکوب دور بعدی اعتراضات احتمالی آماده باشد.\n\nاین فعال اصلاح‌طلب همچنین از نیروی انتظامی برای ایجاد فضای امنیتی و برپایی ایست‌های بازرسی پس از اعتراضات و حملات نظامی تشکر کرد و گفت علی خامنه‌ای «یک‌تنه» سازوکار امنیتی جمهوری اسلامی را تقویت کرد.\n\nگفت‌وگو با محسن مهمینی، عضو تحریریه ایران‌اینترنشنال\n\n@iranintltv",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "17:47:50",
-      "gregorian_utc": "2026-12-22T14:17:50+00:00",
+      "tehran_time": "18:01:03",
+      "gregorian_utc": "2026-12-22T14:31:03+00:00",
       "media_type": "video",
-      "media_size_bytes": 904131,
-      "media_size_human": "882.94 KB",
+      "media_size_bytes": 4958781,
+      "media_size_human": "4.73 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372618_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372618_video.mp4",
+      "media_local_path": "media/IranintlTV_372619_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372619_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778580+00:00"
+      "archived_at": "2026-12-22T15:40:46.460110+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76936_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76936_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.036979+00:00"
+      "archived_at": "2026-12-22T15:40:46.972596+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": "media/Mellig_124311_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124311_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301795+00:00"
+      "archived_at": "2026-12-22T15:40:47.316291+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456634+00:00"
+      "archived_at": "2026-12-22T15:40:46.097826+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372617,
-      "message_link": "https://t.me/IranintlTV/372617",
-      "text": "بر اساس ویدیوی منتشرشده و گزارش‌های رسیده، ماموران جمهوری اسلامی خواهر جاویدنام محسن عابدی را در مراسم یلدا که بر مزار برادرش برگزار شده بود، بازداشت کردند.",
+      "message_id": 372618,
+      "message_link": "https://t.me/IranintlTV/372618",
+      "text": "هزاران نفر برای تماشای طلوع خورشید در نخستین روز زمستان و گرامی‌داشت انقلاب زمستانی، در بنای باستانی استون‌هنج در انگلستان گرد هم آمدند.\n\n\n\nانقلاب زمستانی امسال حدود ساعت ۲۰:۵۰ دوشنبه به وقت گرینویچ در بریتانیا رخ داد. جشن استون‌هنج هم‌زمان با نخستین طلوع خورشید پس از این رویداد برگزار شد و شرکت‌کنندگان ساعت‌های سرد بامداد سه‌شنبه را در انتظار طلوع خورشید سپری کردند.\n\n\n\nانقلاب زمستانی نشان‌دهنده کوتاه‌ترین روز سال و آغاز زمستان نجومی در نیم‌کره شمالی است. این رویداد از دیرباز نماد پایان تاریکی، بازگشت تدریجی نور و آغاز دوباره بوده و در بسیاری از کشورهای اروپایی با آیین‌های کهن گرامی داشته می‌شود.\n\n\n\nبنای سنگی استون‌هنج با قدمتی حدود چهار هزار و ۵۰۰ سال، یکی از مشهورترین مکان‌های جهان برای گرامی‌داشت این رویداد نجومی است. باستان‌شناسان بر این باورند که سنگ‌های این بنا به‌گونه‌ای چیده شده‌اند که غروب خورشید در انقلاب زمستانی را در قاب خود جای دهند.\n\n\n\nاز انگلستان تا کشورهای اسکاندیناوی، سنت‌های گرامی‌داشت بازگشت نور همچنان زنده‌اند؛ از روشن کردن آتش و برگزاری رژه‌ها گرفته تا آیین شمع‌افروزی و جشن‌های سنتی.\n@ir",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "17:30:21",
-      "gregorian_utc": "2026-12-22T14:00:21+00:00",
+      "tehran_time": "17:47:50",
+      "gregorian_utc": "2026-12-22T14:17:50+00:00",
       "media_type": "video",
-      "media_size_bytes": 5723592,
-      "media_size_human": "5.46 MB",
+      "media_size_bytes": 904131,
+      "media_size_human": "882.94 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372617_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372617_video.mp4",
+      "media_local_path": "media/IranintlTV_372618_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372618_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778608+00:00"
+      "archived_at": "2026-12-22T15:40:46.460136+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76935_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76935_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.037021+00:00"
+      "archived_at": "2026-12-22T15:40:46.972616+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": "media/Mellig_124310_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124310_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301841+00:00"
+      "archived_at": "2026-12-22T15:40:47.316328+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-22T15:30:51.456654+00:00"
+      "archived_at": "2026-12-22T15:40:46.097844+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372616,
-      "message_link": "https://t.me/IranintlTV/372616",
-      "text": "بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل و رهبر حزب لیکود، سه‌شنبه اول دی در مصاحبه با فاکس‌نیوز، گفت که امیدوار است ترامپ و آیزنکوت «حتی اگر با تاخیر» تصمیم بگیرند علیه جمهوری اسلامی از زور استفاده کنند. \n\nنتانیاهو ادامه داد: «به توافق با جمهوری اسلامی باور ندارم و تهران برای ساخت سلاح‌های کشتار جمعی وقت می‌خرد.» \n\nنتانیاهو همچنین گفت که ترامپ با محاصره دریایی «کار بزرگی» کرده، اما این اقدام «به‌تنهایی» جمهوری اسلامی را سرنگون نمی‌کند. \n\nاو اضافه کرد: «اقدام نظامی و کارهای دیگری که وارد جزییاتش نمی‌شوم، رژیم را سرنگون خواهد کرد و این تنها چیزی است که مانع استفاده آن‌ها از سلاح هسته‌ای می‌شود.»\nhttps://iranintl.com/202612228919",
+      "message_id": 372617,
+      "message_link": "https://t.me/IranintlTV/372617",
+      "text": "بر اساس ویدیوی منتشرشده و گزارش‌های رسیده، ماموران جمهوری اسلامی خواهر جاویدنام محسن عابدی را در مراسم یلدا که بر مزار برادرش برگزار شده بود، بازداشت کردند.",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "17:29:39",
-      "gregorian_utc": "2026-12-22T13:59:39+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 142042,
-      "media_size_human": "138.71 KB",
+      "tehran_time": "17:30:21",
+      "gregorian_utc": "2026-12-22T14:00:21+00:00",
+      "media_type": "video",
+      "media_size_bytes": 5723592,
+      "media_size_human": "5.46 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372616_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372616_photo.jpg",
+      "media_local_path": "media/IranintlTV_372617_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372617_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778694+00:00"
+      "archived_at": "2026-12-22T15:40:46.460159+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76934_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76934_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.037048+00:00"
+      "archived_at": "2026-12-22T15:40:46.972635+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": "media/Mellig_124309_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124309_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301880+00:00"
+      "archived_at": "2026-12-22T15:40:47.316358+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": "media/zedTV_16850_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16850_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.456718+00:00"
+      "archived_at": "2026-12-22T15:40:46.097904+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372615,
-      "message_link": "https://t.me/IranintlTV/372615",
-      "text": "ویدیوی منتشرشده، بی‌تابی جاویدنام علی گودرزی را بر مزار پسرش در شب یلدا نشان می‌دهد. این معترض ۴۰ ساله، ۱۸ دی‌ ۱۴۰۴ در منطقه صادقیه تهران کشته شد.",
+      "message_id": 372616,
+      "message_link": "https://t.me/IranintlTV/372616",
+      "text": "بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل و رهبر حزب لیکود، سه‌شنبه اول دی در مصاحبه با فاکس‌نیوز، گفت که امیدوار است ترامپ و آیزنکوت «حتی اگر با تاخیر» تصمیم بگیرند علیه جمهوری اسلامی از زور استفاده کنند. \n\nنتانیاهو ادامه داد: «به توافق با جمهوری اسلامی باور ندارم و تهران برای ساخت سلاح‌های کشتار جمعی وقت می‌خرد.» \n\nنتانیاهو همچنین گفت که ترامپ با محاصره دریایی «کار بزرگی» کرده، اما این اقدام «به‌تنهایی» جمهوری اسلامی را سرنگون نمی‌کند. \n\nاو اضافه کرد: «اقدام نظامی و کارهای دیگری که وارد جزییاتش نمی‌شوم، رژیم را سرنگون خواهد کرد و این تنها چیزی است که مانع استفاده آن‌ها از سلاح هسته‌ای می‌شود.»\nhttps://iranintl.com/202612228919",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "17:17:30",
-      "gregorian_utc": "2026-12-22T13:47:30+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2576521,
-      "media_size_human": "2.46 MB",
+      "tehran_time": "17:29:39",
+      "gregorian_utc": "2026-12-22T13:59:39+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 142042,
+      "media_size_human": "138.71 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372615_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372615_video.mp4",
+      "media_local_path": "media/IranintlTV_372616_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372616_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778725+00:00"
+      "archived_at": "2026-12-22T15:40:46.460238+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76933_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76933_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.037073+00:00"
+      "archived_at": "2026-12-22T15:40:46.972654+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": "media/Mellig_124308_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124308_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.301912+00:00"
+      "archived_at": "2026-12-22T15:40:47.316382+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": "media/zedTV_16849_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16849_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.456753+00:00"
+      "archived_at": "2026-12-22T15:40:46.097936+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372614,
-      "message_link": "https://t.me/IranintlTV/372614",
-      "text": "سرخط خبرهای سه‌شنبه ۱ دی\n@iranintltv",
+      "message_id": 372615,
+      "message_link": "https://t.me/IranintlTV/372615",
+      "text": "ویدیوی منتشرشده، بی‌تابی جاویدنام علی گودرزی را بر مزار پسرش در شب یلدا نشان می‌دهد. این معترض ۴۰ ساله، ۱۸ دی‌ ۱۴۰۴ در منطقه صادقیه تهران کشته شد.",
       "shamsi_date": "1405/10/01",
-      "tehran_time": "17:06:35",
-      "gregorian_utc": "2026-12-22T13:36:35+00:00",
+      "tehran_time": "17:17:30",
+      "gregorian_utc": "2026-12-22T13:47:30+00:00",
       "media_type": "video",
-      "media_size_bytes": 1187876,
-      "media_size_human": "1.13 MB",
+      "media_size_bytes": 2576521,
+      "media_size_human": "2.46 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372614_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372614_video.mp4",
+      "media_local_path": "media/IranintlTV_372615_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372615_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:51.778759+00:00"
+      "archived_at": "2026-12-22T15:40:46.460263+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76932_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76932_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.037096+00:00"
+      "archived_at": "2026-12-22T15:40:46.972672+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124307_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124307_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-22T15:30:52.302001+00:00"
+      "archived_at": "2026-12-22T15:40:47.316448+00:00"
     }
   ]
 }
