@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T15:35:04.804228+00:00",
-  "shamsi_generated": "1405/10/03 15:35:04 تهران",
+  "generated_at": "2026-12-24T15:44:48.763981+00:00",
+  "shamsi_generated": "1405/10/03 15:44:48 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210220+00:00"
+      "archived_at": "2026-12-24T15:40:40.030393+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372910,
-      "message_link": "https://t.me/IranintlTV/372910",
-      "text": "وزیر دفاع اسرائیل، از صدور دستور توقیف ۵۳ کیف پول رمزارزی به ارزش حدود شش میلیون دلار خبر داد که به گفته وزارت دفاع اسرائیل، به سپاه پاسداران و گروه‌های نیابتی آن تعلق دارند.\n\nجزییات بیشتر با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 372912,
+      "message_link": "https://t.me/IranintlTV/372912",
+      "text": "شبکه ۱۲ اسرائیل پنج‌شنبه سوم دی به نقل از سازمان امنیت داخلی این کشور، شین‌بت، گزارش داد جمهوری اسلامی می‌کوشد با سوءاستفاده از اعتراضات قانونی، شهروندان اسرائیلی را به اقدامات خشونت‌آمیز ترغیب کند.\n\nشین‌بت اعلام کرد این اقدامات شامل انتشار محتوای تحریک‌آمیز در اینترنت و تشدید اختلاف‌ها و دوقطبی‌های موجود در جامعه اسرائیل است.\n\nبه گفته این نهاد، عوامل جمهوری اسلامی ممکن است برای ترغیب شهروندان اسرائیلی به خشونت، مستقیما با آنان تماس بگیرند.\nhttps://iranintl.com/202612249218",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:41:00",
-      "gregorian_utc": "2026-12-24T15:11:00+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3341932,
-      "media_size_human": "3.19 MB",
+      "tehran_time": "19:03:01",
+      "gregorian_utc": "2026-12-24T15:33:01+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 365199,
+      "media_size_human": "356.64 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372910_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372910_video.mp4",
+      "media_local_path": "media/IranintlTV_372912_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372912_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603696+00:00"
+      "archived_at": "2026-12-24T15:40:40.432920+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76956_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76956_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.001907+00:00"
+      "archived_at": "2026-12-24T15:40:40.864127+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523347+00:00"
+      "archived_at": "2026-12-24T15:40:41.194148+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210254+00:00"
+      "archived_at": "2026-12-24T15:40:40.030432+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372909,
-      "message_link": "https://t.me/IranintlTV/372909",
-      "text": "مجمع عمومی سازمان ملل متحد، کاترین پولارد را به‌عنوان دبیرکل موقت این سازمان منصوب کرد. پولارد نخستین زنی است که در تاریخ ۸۱ ساله سازمان ملل رهبری این نهاد را بر عهده می‌گیرد.\n\nگزارش مریم رحمتی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 372911,
+      "message_link": "https://t.me/IranintlTV/372911",
+      "text": "آکسیوس در تحلیلی گزارش داد که نخستین نشانه‌های هوش ابرانسانی در هماهنگی ده‌ها هزار ربات برای ساخت نسل جدید هوش مصنوعی پدیدار شده است.\n\nگفت‌وگو با امیر صادق‌پور، خبرنگار فناوری و فعال اینترنت آزاد\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:39:23",
-      "gregorian_utc": "2026-12-24T15:09:23+00:00",
+      "tehran_time": "19:02:32",
+      "gregorian_utc": "2026-12-24T15:32:32+00:00",
       "media_type": "video",
-      "media_size_bytes": 3032512,
-      "media_size_human": "2.89 MB",
+      "media_size_bytes": 3332655,
+      "media_size_human": "3.18 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372909_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372909_video.mp4",
+      "media_local_path": "media/IranintlTV_372911_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372911_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603747+00:00"
+      "archived_at": "2026-12-24T15:40:40.432995+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76953_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76953_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.001941+00:00"
+      "archived_at": "2026-12-24T15:40:40.864164+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523375+00:00"
+      "archived_at": "2026-12-24T15:40:41.194179+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210275+00:00"
+      "archived_at": "2026-12-24T15:40:40.030461+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372908,
-      "message_link": "https://t.me/IranintlTV/372908",
-      "text": "عباس عراقچی، وزیر خارجه جمهوری اسلامی، پنج‌شنبه سوم دی در گفت‌وگو با یورونیوز در تاشکند گفت هیچ تحریم یا فشار اقتصادی نمی‌تواند جمهوری اسلامی را به تسلیم وادار کند و تهران راه مقابله با محاصره دریایی آمریکا را می‌داند.\n\nعراقچی گفت آمریکا از دستیابی به اهداف نظامی خود علیه جمهوری اسلامی ناامید شده و بار دیگر به افزایش تحریم‌ها و فشارهای اقتصادی روی آورده است.\n\nاو افزود: «این سیاست شکست‌خورده است. آن‌ها در ۴۷ سال گذشته این سیاست را آزموده‌اند و به نتیجه‌ای نرسیده‌اند؛ بنابراین شرایط کنونی نیز تفاوتی ندارد.»\n\nوزیر خارجه جمهوری اسلامی در پاسخ به پرسشی درباره محدودیت مسیرهای حمل‌ونقل و تجارت ایران در تنگه هرمز و شمال کشور گفت ایران مرزهای گسترده‌ای دارد و نمی‌توان آن را در محاصره نگه داشت.\n\nاو گفت: «ما می‌دانیم چگونه محاصره را شکست دهیم و نیازهایمان را تامین کنیم و همین کار را انجام می‌دهیم.»\n\nعراقچی این سخنان را در جریان سفر رسمی خود به ازبکستان و پس از دیدار با بختیار سعیدوف، وزیر خارجه این کشور، بیان کرد.\nhttps://iranintl.com/202612240701",
+      "message_id": 372910,
+      "message_link": "https://t.me/IranintlTV/372910",
+      "text": "وزیر دفاع اسرائیل، از صدور دستور توقیف ۵۳ کیف پول رمزارزی به ارزش حدود شش میلیون دلار خبر داد که به گفته وزارت دفاع اسرائیل، به سپاه پاسداران و گروه‌های نیابتی آن تعلق دارند.\n\nجزییات بیشتر با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:37:16",
-      "gregorian_utc": "2026-12-24T15:07:16+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 144358,
-      "media_size_human": "140.97 KB",
+      "tehran_time": "18:41:00",
+      "gregorian_utc": "2026-12-24T15:11:00+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3341932,
+      "media_size_human": "3.19 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372908_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372908_photo.jpg",
+      "media_local_path": "media/IranintlTV_372910_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372910_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603853+00:00"
+      "archived_at": "2026-12-24T15:40:40.433052+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76952_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76952_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.001963+00:00"
+      "archived_at": "2026-12-24T15:40:40.864189+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523405+00:00"
+      "archived_at": "2026-12-24T15:40:41.194214+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210309+00:00"
+      "archived_at": "2026-12-24T15:40:40.030487+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372907,
-      "message_link": "https://t.me/IranintlTV/372907",
-      "text": "یک گروه کر اوکراینی شامگاه چهارشنبه دوم دی‌ در ایستگاه‌های متروی کی‌یف سرودهای کریسمس خواندند. مسافران برای شنیدن این اجرا توقف کردند. این برنامه در حالی برگزار شد که قرار بود آتش‌بس موقت به مناسبت کریسمس از روز بعد آغاز شود و نگرانی‌ها پس از حملات روسیه به کی‌یف و دیگر شهرهای اوکراین همچنان ادامه داشت.\n@iranintltv",
+      "message_id": 372909,
+      "message_link": "https://t.me/IranintlTV/372909",
+      "text": "مجمع عمومی سازمان ملل متحد، کاترین پولارد را به‌عنوان دبیرکل موقت این سازمان منصوب کرد. پولارد نخستین زنی است که در تاریخ ۸۱ ساله سازمان ملل رهبری این نهاد را بر عهده می‌گیرد.\n\nگزارش مریم رحمتی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:25:40",
-      "gregorian_utc": "2026-12-24T14:55:40+00:00",
+      "tehran_time": "18:39:23",
+      "gregorian_utc": "2026-12-24T15:09:23+00:00",
       "media_type": "video",
-      "media_size_bytes": 625967,
-      "media_size_human": "611.30 KB",
+      "media_size_bytes": 3032512,
+      "media_size_human": "2.89 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372907_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372907_video.mp4",
+      "media_local_path": "media/IranintlTV_372909_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372909_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603897+00:00"
+      "archived_at": "2026-12-24T15:40:40.433101+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76951_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76951_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.002016+00:00"
+      "archived_at": "2026-12-24T15:40:40.864257+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": "media/Mellig_124373_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124373_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523453+00:00"
+      "archived_at": "2026-12-24T15:40:41.194261+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210328+00:00"
+      "archived_at": "2026-12-24T15:40:40.030508+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372906,
-      "message_link": "https://t.me/IranintlTV/372906",
-      "text": "نظر شما درباره حجاب اجباری چیست؟\nدر نظرسنجی پوشش، کار و وضع اقتصادی زنان شرکت کنید و نتیجه را همان لحظه ببینید.",
+      "message_id": 372908,
+      "message_link": "https://t.me/IranintlTV/372908",
+      "text": "عباس عراقچی، وزیر خارجه جمهوری اسلامی، پنج‌شنبه سوم دی در گفت‌وگو با یورونیوز در تاشکند گفت هیچ تحریم یا فشار اقتصادی نمی‌تواند جمهوری اسلامی را به تسلیم وادار کند و تهران راه مقابله با محاصره دریایی آمریکا را می‌داند.\n\nعراقچی گفت آمریکا از دستیابی به اهداف نظامی خود علیه جمهوری اسلامی ناامید شده و بار دیگر به افزایش تحریم‌ها و فشارهای اقتصادی روی آورده است.\n\nاو افزود: «این سیاست شکست‌خورده است. آن‌ها در ۴۷ سال گذشته این سیاست را آزموده‌اند و به نتیجه‌ای نرسیده‌اند؛ بنابراین شرایط کنونی نیز تفاوتی ندارد.»\n\nوزیر خارجه جمهوری اسلامی در پاسخ به پرسشی درباره محدودیت مسیرهای حمل‌ونقل و تجارت ایران در تنگه هرمز و شمال کشور گفت ایران مرزهای گسترده‌ای دارد و نمی‌توان آن را در محاصره نگه داشت.\n\nاو گفت: «ما می‌دانیم چگونه محاصره را شکست دهیم و نیازهایمان را تامین کنیم و همین کار را انجام می‌دهیم.»\n\nعراقچی این سخنان را در جریان سفر رسمی خود به ازبکستان و پس از دیدار با بختیار سعیدوف، وزیر خارجه این کشور، بیان کرد.\nhttps://iranintl.com/202612240701",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:15:14",
-      "gregorian_utc": "2026-12-24T14:45:14+00:00",
+      "tehran_time": "18:37:16",
+      "gregorian_utc": "2026-12-24T15:07:16+00:00",
       "media_type": "photo",
-      "media_size_bytes": 188592,
-      "media_size_human": "184.17 KB",
+      "media_size_bytes": 144358,
+      "media_size_human": "140.97 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372906_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372906_photo.jpg",
+      "media_local_path": "media/IranintlTV_372908_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372908_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603920+00:00"
+      "archived_at": "2026-12-24T15:40:40.433215+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76950_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76950_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025233+00:00"
+      "archived_at": "2026-12-24T15:40:40.875981+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": "media/Mellig_124372_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124372_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523486+00:00"
+      "archived_at": "2026-12-24T15:40:41.194315+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210348+00:00"
+      "archived_at": "2026-12-24T15:40:40.030544+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372905,
-      "message_link": "https://t.me/IranintlTV/372905",
-      "text": "محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی، پنج‌شنبه سوم دی گفت «قدرتمندترین کشورهای جهان» نمی‌توانند جمهوری اسلامی را از بین ببرند و تلاش‌ها برای تضعیف نظام ولایت فقیه نیز نتیجه‌ای نخواهد داشت.\n\nاو همچنین هشدار داد هرگونه حمله به امنیت و حاکمیت ملی ایران با پاسخی «قاطع، فوری و بدون محدودیت جغرافیایی» روبه‌رو خواهد شد و مهاجم را از اقدام خود پشیمان خواهد کرد.\n\nرضایی گفت «توطئه نظامی دشمن» شکست خورده است و محاصره اقتصادی نیز خنثی و شکسته خواهد شد.\nhttps://iranintl.com/202612247667",
+      "message_id": 372907,
+      "message_link": "https://t.me/IranintlTV/372907",
+      "text": "یک گروه کر اوکراینی شامگاه چهارشنبه دوم دی‌ در ایستگاه‌های متروی کی‌یف سرودهای کریسمس خواندند. مسافران برای شنیدن این اجرا توقف کردند. این برنامه در حالی برگزار شد که قرار بود آتش‌بس موقت به مناسبت کریسمس از روز بعد آغاز شود و نگرانی‌ها پس از حملات روسیه به کی‌یف و دیگر شهرهای اوکراین همچنان ادامه داشت.\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:13:41",
-      "gregorian_utc": "2026-12-24T14:43:41+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 170205,
-      "media_size_human": "166.22 KB",
+      "tehran_time": "18:25:40",
+      "gregorian_utc": "2026-12-24T14:55:40+00:00",
+      "media_type": "video",
+      "media_size_bytes": 625967,
+      "media_size_human": "611.30 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372905_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372905_photo.jpg",
+      "media_local_path": "media/IranintlTV_372907_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372907_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.603969+00:00"
+      "archived_at": "2026-12-24T15:40:40.433270+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76949_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76949_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025440+00:00"
+      "archived_at": "2026-12-24T15:40:40.876139+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523512+00:00"
+      "archived_at": "2026-12-24T15:40:41.194348+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210364+00:00"
+      "archived_at": "2026-12-24T15:40:40.030564+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372903,
-      "message_link": "https://t.me/IranintlTV/372903",
-      "text": "وزیر آموزش‌وپرورش از کاهش گلایه‌ها درباره سرعت پایین شبکه شاد خبر داد و بار دیگر وعده داده ۲۰۰ سرور جدید به این شبکه اضافه شود.\n\nاین در حالی است که با غیرحضوری شدن مکرر مدارس در ایران، بسیاری از خانواده‌ها و معلمان از مشکلات دسترسی به کلاس‌های مجازی و افت کیفیت آموزش می‌گویند.\n\nاما واقعا یادگیری دانش آموزان در کلاس‌های مجازی چقدر است؟\n\nمهدی بیگی، عضو تحریریه ایران‌اینترنشنال، در «پیوست» به این موضوع می پردازد\n@iranintltv",
+      "message_id": 372906,
+      "message_link": "https://t.me/IranintlTV/372906",
+      "text": "نظر شما درباره حجاب اجباری چیست؟\nدر نظرسنجی پوشش، کار و وضع اقتصادی زنان شرکت کنید و نتیجه را همان لحظه ببینید.",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "18:07:23",
-      "gregorian_utc": "2026-12-24T14:37:23+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4613551,
-      "media_size_human": "4.40 MB",
+      "tehran_time": "18:15:14",
+      "gregorian_utc": "2026-12-24T14:45:14+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 188592,
+      "media_size_human": "184.17 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372903_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372903_video.mp4",
+      "media_local_path": "media/IranintlTV_372906_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372906_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604014+00:00"
+      "archived_at": "2026-12-24T15:40:40.433298+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76946_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76946_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025488+00:00"
+      "archived_at": "2026-12-24T15:40:40.876195+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": "media/Mellig_124370_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124370_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523539+00:00"
+      "archived_at": "2026-12-24T15:40:41.194378+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": "media/zedTV_16877_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16877_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.210439+00:00"
+      "archived_at": "2026-12-24T15:40:40.030642+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372902,
-      "message_link": "https://t.me/IranintlTV/372902",
-      "text": "علی‌حسین قاضی‌زاده، عضو تحریریه ایران‌اینترنشنال، درباره اظهارات مقام‌های امنیتی جمهوری اسلامی در خصوص برخورد با معترضان گفت: «در تعریف جمهوری اسلامی، هر ایرانی که به این نظام معترض باشد، دشمن است. با چنین تعریفی، حکومت به همه مردم ایران به چشم جاسوس و دشمن نگاه می‌کند. هراس جمهوری اسلامی در شرایط کنونی به اندازه‌ای است که هیچ اعتراضی را برنمی‌تابد و می‌خواهد با برچسب دشمن و جاسوس، هر اعتراضی را سرکوب کند.»\n@iranintltv",
+      "message_id": 372905,
+      "message_link": "https://t.me/IranintlTV/372905",
+      "text": "محسن رضایی، دبیر شورای عالی امنیت ملی جمهوری اسلامی، پنج‌شنبه سوم دی گفت «قدرتمندترین کشورهای جهان» نمی‌توانند جمهوری اسلامی را از بین ببرند و تلاش‌ها برای تضعیف نظام ولایت فقیه نیز نتیجه‌ای نخواهد داشت.\n\nاو همچنین هشدار داد هرگونه حمله به امنیت و حاکمیت ملی ایران با پاسخی «قاطع، فوری و بدون محدودیت جغرافیایی» روبه‌رو خواهد شد و مهاجم را از اقدام خود پشیمان خواهد کرد.\n\nرضایی گفت «توطئه نظامی دشمن» شکست خورده است و محاصره اقتصادی نیز خنثی و شکسته خواهد شد.\nhttps://iranintl.com/202612247667",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:51:32",
-      "gregorian_utc": "2026-12-24T14:21:32+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3838455,
-      "media_size_human": "3.66 MB",
+      "tehran_time": "18:13:41",
+      "gregorian_utc": "2026-12-24T14:43:41+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 170205,
+      "media_size_human": "166.22 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372902_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372902_video.mp4",
+      "media_local_path": "media/IranintlTV_372905_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372905_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604060+00:00"
+      "archived_at": "2026-12-24T15:40:40.433359+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76945_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76945_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025522+00:00"
+      "archived_at": "2026-12-24T15:40:40.876237+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_124369_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124369_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523581+00:00"
+      "archived_at": "2026-12-24T15:40:41.194428+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210460+00:00"
+      "archived_at": "2026-12-24T15:40:40.030663+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372901,
-      "message_link": "https://t.me/IranintlTV/372901",
-      "text": "امانوئل مکرون، رییس‌جمهوری فرانسه، در گفت‌وگوی تلفنی با مسعود پزشکیان، رییس‌جمهوری اسلامی، اقدامات خصمانه تهران علیه پاریس را به‌شدت محکوم کرد و خواستار توقف فوری این اقدامات شد.\n\nمکرون پنج‌شنبه سوم دی در پیامی در شبکه اجتماعی ایکس نوشت این اقدامات، ابتدایی‌ترین اصول حاکم بر روابط میان کشورها را نقض می‌کند.\n\nرییس‌جمهوری فرانسه همچنین گفت کشورش از ادامه مذاکرات با میانجی‌گری کشورهای منطقه برای دستیابی به راه‌حلی پایدار برای بحران خاورمیانه حمایت می‌کند.\n\nاو افزود این راه‌حل باید به بازگشت کامل آزادی کشتیرانی در تنگه هرمز، ازسرگیری بازرسی‌های آژانس بین‌المللی انرژی اتمی برای اطمینان از دستیابی‌نیافتن ایران به سلاح هسته‌ای و ایجاد چارچوب امنیتی منطقه‌ای منجر شود.\n\nمکرون همچنین بر ضرورت حفظ ثبات و امنیت منطقه، به‌ویژه در لبنان، عراق و یمن، با رعایت حاکمیت ملی کشورها پافشاری کرد و گفت فرانسه آماده است در همکاری با شرکای خود برای دستیابی به این اهداف نقش داشته باشد.\nhttps://iranintl.com/202612246124",
+      "message_id": 372903,
+      "message_link": "https://t.me/IranintlTV/372903",
+      "text": "وزیر آموزش‌وپرورش از کاهش گلایه‌ها درباره سرعت پایین شبکه شاد خبر داد و بار دیگر وعده داده ۲۰۰ سرور جدید به این شبکه اضافه شود.\n\nاین در حالی است که با غیرحضوری شدن مکرر مدارس در ایران، بسیاری از خانواده‌ها و معلمان از مشکلات دسترسی به کلاس‌های مجازی و افت کیفیت آموزش می‌گویند.\n\nاما واقعا یادگیری دانش آموزان در کلاس‌های مجازی چقدر است؟\n\nمهدی بیگی، عضو تحریریه ایران‌اینترنشنال، در «پیوست» به این موضوع می پردازد\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:27:42",
-      "gregorian_utc": "2026-12-24T13:57:42+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 133642,
-      "media_size_human": "130.51 KB",
+      "tehran_time": "18:07:23",
+      "gregorian_utc": "2026-12-24T14:37:23+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4613551,
+      "media_size_human": "4.40 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372901_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372901_photo.jpg",
+      "media_local_path": "media/IranintlTV_372903_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372903_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604136+00:00"
+      "archived_at": "2026-12-24T15:40:40.433417+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76943_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76943_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025560+00:00"
+      "archived_at": "2026-12-24T15:40:40.876281+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523612+00:00"
+      "archived_at": "2026-12-24T15:40:41.194464+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": "media/zedTV_16875_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16875_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.210488+00:00"
+      "archived_at": "2026-12-24T15:40:40.030694+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372900,
-      "message_link": "https://t.me/IranintlTV/372900",
-      "text": "مهدی مصلحی، کارشناس بازار نفت، درباره ثابت ماندن قیمت نفت با وجود حملات جمهوری اسلامی به نفتکش‌ها در آب‌های عراق گفت مازاد تولید نفت در منطقه که امکان جبران کاهش عرضه را فراهم می‌کند و همچنین اظهارات اخیر دونالد ترامپ مبنی بر اینکه فعلا قصد حمله فوری به جمهوری اسلامی را ندارد، دو عامل اصلی ثبات قیمت نفت در بازارهای جهانی به شمار می‌روند.\n@iranintltv",
+      "message_id": 372902,
+      "message_link": "https://t.me/IranintlTV/372902",
+      "text": "علی‌حسین قاضی‌زاده، عضو تحریریه ایران‌اینترنشنال، درباره اظهارات مقام‌های امنیتی جمهوری اسلامی در خصوص برخورد با معترضان گفت: «در تعریف جمهوری اسلامی، هر ایرانی که به این نظام معترض باشد، دشمن است. با چنین تعریفی، حکومت به همه مردم ایران به چشم جاسوس و دشمن نگاه می‌کند. هراس جمهوری اسلامی در شرایط کنونی به اندازه‌ای است که هیچ اعتراضی را برنمی‌تابد و می‌خواهد با برچسب دشمن و جاسوس، هر اعتراضی را سرکوب کند.»\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:24:10",
-      "gregorian_utc": "2026-12-24T13:54:10+00:00",
+      "tehran_time": "17:51:32",
+      "gregorian_utc": "2026-12-24T14:21:32+00:00",
       "media_type": "video",
-      "media_size_bytes": 3219871,
-      "media_size_human": "3.07 MB",
+      "media_size_bytes": 3838455,
+      "media_size_human": "3.66 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372900_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372900_video.mp4",
+      "media_local_path": "media/IranintlTV_372902_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372902_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604176+00:00"
+      "archived_at": "2026-12-24T15:40:40.433474+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76942_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76942_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025600+00:00"
+      "archived_at": "2026-12-24T15:40:40.876329+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523639+00:00"
+      "archived_at": "2026-12-24T15:40:41.194497+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": "media/zedTV_16874_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16874_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.210511+00:00"
+      "archived_at": "2026-12-24T15:40:40.030723+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372899,
-      "message_link": "https://t.me/IranintlTV/372899",
-      "text": "محمدباقر قالیباف، رییس مجلس، گفت مجتبی خامنه‌ای، رهبر جمهوری اسلامی، با شجاعت و تسلط بر مسائل درباره زمان و شیوه جنگ یا مذاکره تصمیم می‌گیرد و هدایت امور نظامی، دیپلماتیک و اجرایی کشور را بر عهده دارد.\n\nبه گزارش خبرگزاری خانه ملت، قالیباف پنج‌شنبه سوم دی در جمع شماری از مدیران مجلس گفت تصمیم‌گیری درباره زمان و چگونگی جنگ و مذاکره، همراه کردن مردم با مسئولان اجرایی و ارائه راهکار به آن‌ها، از موضوعاتی است که مجتبی خامنه‌ای مدیریت می‌کند.\n\nاو گفت: «آیت‌الله مجتبی خامنه‌ای فردی هستند که هم نسبت به مسائل اشراف دارند، هم شجاعت کافی برای تصمیمات حساس را دارند.»\n\nرییس مجلس افزود موفقیت‌های جمهوری اسلامی در عرصه‌های نظامی، دیپلماتیک و اجرایی نتیجه تصمیم‌ها و مدیریت رهبر جمهوری اسلامی است.\n\nقالیباف همچنین گفت آمریکا در جنگ با جمهوری اسلامی شکست خورده و ناچار شده است «سند شکست» خود را در عرصه دیپلماسی امضا کند.\n\nاو در بخش دیگری از سخنانش گفت جمهوری اسلامی توانسته است مشکلاتی مانند کمبود کالاهای اساسی و دارو، کمبود بنزین، افزایش قیمت ارز و کمبود گاز را مدیریت کند و مانع تحقق اهداف مخالفانش شود.\nhttps://iranintl.com/202",
+      "message_id": 372901,
+      "message_link": "https://t.me/IranintlTV/372901",
+      "text": "امانوئل مکرون، رییس‌جمهوری فرانسه، در گفت‌وگوی تلفنی با مسعود پزشکیان، رییس‌جمهوری اسلامی، اقدامات خصمانه تهران علیه پاریس را به‌شدت محکوم کرد و خواستار توقف فوری این اقدامات شد.\n\nمکرون پنج‌شنبه سوم دی در پیامی در شبکه اجتماعی ایکس نوشت این اقدامات، ابتدایی‌ترین اصول حاکم بر روابط میان کشورها را نقض می‌کند.\n\nرییس‌جمهوری فرانسه همچنین گفت کشورش از ادامه مذاکرات با میانجی‌گری کشورهای منطقه برای دستیابی به راه‌حلی پایدار برای بحران خاورمیانه حمایت می‌کند.\n\nاو افزود این راه‌حل باید به بازگشت کامل آزادی کشتیرانی در تنگه هرمز، ازسرگیری بازرسی‌های آژانس بین‌المللی انرژی اتمی برای اطمینان از دستیابی‌نیافتن ایران به سلاح هسته‌ای و ایجاد چارچوب امنیتی منطقه‌ای منجر شود.\n\nمکرون همچنین بر ضرورت حفظ ثبات و امنیت منطقه، به‌ویژه در لبنان، عراق و یمن، با رعایت حاکمیت ملی کشورها پافشاری کرد و گفت فرانسه آماده است در همکاری با شرکای خود برای دستیابی به این اهداف نقش داشته باشد.\nhttps://iranintl.com/202612246124",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:08:42",
-      "gregorian_utc": "2026-12-24T13:38:42+00:00",
+      "tehran_time": "17:27:42",
+      "gregorian_utc": "2026-12-24T13:57:42+00:00",
       "media_type": "photo",
-      "media_size_bytes": 191586,
-      "media_size_human": "187.10 KB",
+      "media_size_bytes": 133642,
+      "media_size_human": "130.51 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372899_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372899_photo.jpg",
+      "media_local_path": "media/IranintlTV_372901_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372901_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604253+00:00"
+      "archived_at": "2026-12-24T15:40:40.433581+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.025615+00:00"
+      "archived_at": "2026-12-24T15:40:40.876348+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-24T15:30:50.523673+00:00"
+      "archived_at": "2026-12-24T15:40:41.194557+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": "media/zedTV_16873_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16873_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.210533+00:00"
+      "archived_at": "2026-12-24T15:40:40.030752+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372898,
-      "message_link": "https://t.me/IranintlTV/372898",
-      "text": "محمدباقر قالیباف، رییس مجلس، گفت مجتبی خامنه‌ای، رهبر جمهوری اسلامی، با شجاعت و تسلط بر مسائل درباره زمان و شیوه جنگ یا مذاکره تصمیم می‌گیرد و هدایت امور نظامی، دیپلماتیک و اجرایی کشور را بر عهده دارد.\n\nبه گزارش خبرگزاری خانه ملت، قالیباف پنج‌شنبه سوم دی در جمع شماری از مدیران مجلس گفت تصمیم‌گیری درباره زمان و چگونگی جنگ و مذاکره، همراه کردن مردم با مسئولان اجرایی و ارائه راهکار به آن‌ها، از موضوعاتی است که مجتبی خامنه‌ای مدیریت می‌کند.\n\nاو گفت: «آیت‌الله مجتبی خامنه‌ای فردی هستند که هم نسبت به مسائل اشراف دارند، هم شجاعت کافی برای تصمیمات حساس را دارند.»\n\nرییس مجلس افزود موفقیت‌های جمهوری اسلامی در عرصه‌های نظامی، دیپلماتیک و اجرایی نتیجه تصمیم‌ها و مدیریت رهبر جمهوری اسلامی است.\n\nقالیباف همچنین گفت آمریکا در جنگ با جمهوری اسلامی شکست خورده و ناچار شده است «سند شکست» خود را در عرصه دیپلماسی امضا کند.\n\nاو در بخش دیگری از سخنانش گفت جمهوری اسلامی توانسته است مشکلاتی مانند کمبود کالاهای اساسی و دارو، کمبود بنزین، افزایش قیمت ارز و کمبود گاز را مدیریت کند و مانع تحقق اهداف مخالفانش شود.\nhttps://iranintl.com/202",
+      "message_id": 372900,
+      "message_link": "https://t.me/IranintlTV/372900",
+      "text": "مهدی مصلحی، کارشناس بازار نفت، درباره ثابت ماندن قیمت نفت با وجود حملات جمهوری اسلامی به نفتکش‌ها در آب‌های عراق گفت مازاد تولید نفت در منطقه که امکان جبران کاهش عرضه را فراهم می‌کند و همچنین اظهارات اخیر دونالد ترامپ مبنی بر اینکه فعلا قصد حمله فوری به جمهوری اسلامی را ندارد، دو عامل اصلی ثبات قیمت نفت در بازارهای جهانی به شمار می‌روند.\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:08:40",
-      "gregorian_utc": "2026-12-24T13:38:40+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 191586,
-      "media_size_human": "187.10 KB",
+      "tehran_time": "17:24:10",
+      "gregorian_utc": "2026-12-24T13:54:10+00:00",
+      "media_type": "video",
+      "media_size_bytes": 3219871,
+      "media_size_human": "3.07 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372898_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372898_photo.jpg",
+      "media_local_path": "media/IranintlTV_372900_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372900_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604339+00:00"
+      "archived_at": "2026-12-24T15:40:40.433638+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76940_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76940_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025663+00:00"
+      "archived_at": "2026-12-24T15:40:40.876405+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": "media/Mellig_124365_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124365_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523715+00:00"
+      "archived_at": "2026-12-24T15:40:41.194619+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": "media/zedTV_16872_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16872_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.210553+00:00"
+      "archived_at": "2026-12-24T15:40:40.030777+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372897,
-      "message_link": "https://t.me/IranintlTV/372897",
-      "text": "سرخط خبرهای پنج‌شنبه ۳ دی\n@iranintltv",
+      "message_id": 372899,
+      "message_link": "https://t.me/IranintlTV/372899",
+      "text": "محمدباقر قالیباف، رییس مجلس، گفت مجتبی خامنه‌ای، رهبر جمهوری اسلامی، با شجاعت و تسلط بر مسائل درباره زمان و شیوه جنگ یا مذاکره تصمیم می‌گیرد و هدایت امور نظامی، دیپلماتیک و اجرایی کشور را بر عهده دارد.\n\nبه گزارش خبرگزاری خانه ملت، قالیباف پنج‌شنبه سوم دی در جمع شماری از مدیران مجلس گفت تصمیم‌گیری درباره زمان و چگونگی جنگ و مذاکره، همراه کردن مردم با مسئولان اجرایی و ارائه راهکار به آن‌ها، از موضوعاتی است که مجتبی خامنه‌ای مدیریت می‌کند.\n\nاو گفت: «آیت‌الله مجتبی خامنه‌ای فردی هستند که هم نسبت به مسائل اشراف دارند، هم شجاعت کافی برای تصمیمات حساس را دارند.»\n\nرییس مجلس افزود موفقیت‌های جمهوری اسلامی در عرصه‌های نظامی، دیپلماتیک و اجرایی نتیجه تصمیم‌ها و مدیریت رهبر جمهوری اسلامی است.\n\nقالیباف همچنین گفت آمریکا در جنگ با جمهوری اسلامی شکست خورده و ناچار شده است «سند شکست» خود را در عرصه دیپلماسی امضا کند.\n\nاو در بخش دیگری از سخنانش گفت جمهوری اسلامی توانسته است مشکلاتی مانند کمبود کالاهای اساسی و دارو، کمبود بنزین، افزایش قیمت ارز و کمبود گاز را مدیریت کند و مانع تحقق اهداف مخالفانش شود.\nhttps://iranintl.com/202",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "17:05:15",
-      "gregorian_utc": "2026-12-24T13:35:15+00:00",
-      "media_type": "video",
-      "media_size_bytes": 1052968,
-      "media_size_human": "1.00 MB",
+      "tehran_time": "17:08:42",
+      "gregorian_utc": "2026-12-24T13:38:42+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 191586,
+      "media_size_human": "187.10 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372897_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372897_video.mp4",
+      "media_local_path": "media/IranintlTV_372899_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372899_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604363+00:00"
+      "archived_at": "2026-12-24T15:40:40.433746+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76939_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76939_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025684+00:00"
+      "archived_at": "2026-12-24T15:40:40.876430+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:50.523740+00:00"
+      "archived_at": "2026-12-24T15:40:41.194652+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210567+00:00"
+      "archived_at": "2026-12-24T15:40:40.030794+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372896,
-      "message_link": "https://t.me/IranintlTV/372896",
-      "text": "محمدتقی نقدعلی، نماینده مردم خمینی‌شهر در مجلس شورای اسلامی، در ویدیویی منتشرشده در شبکه‌های اجتماعی سوار بر زیپ‌لاین دیده می‌شود.\n@iranintltv",
+      "message_id": 372898,
+      "message_link": "https://t.me/IranintlTV/372898",
+      "text": "محمدباقر قالیباف، رییس مجلس، گفت مجتبی خامنه‌ای، رهبر جمهوری اسلامی، با شجاعت و تسلط بر مسائل درباره زمان و شیوه جنگ یا مذاکره تصمیم می‌گیرد و هدایت امور نظامی، دیپلماتیک و اجرایی کشور را بر عهده دارد.\n\nبه گزارش خبرگزاری خانه ملت، قالیباف پنج‌شنبه سوم دی در جمع شماری از مدیران مجلس گفت تصمیم‌گیری درباره زمان و چگونگی جنگ و مذاکره، همراه کردن مردم با مسئولان اجرایی و ارائه راهکار به آن‌ها، از موضوعاتی است که مجتبی خامنه‌ای مدیریت می‌کند.\n\nاو گفت: «آیت‌الله مجتبی خامنه‌ای فردی هستند که هم نسبت به مسائل اشراف دارند، هم شجاعت کافی برای تصمیمات حساس را دارند.»\n\nرییس مجلس افزود موفقیت‌های جمهوری اسلامی در عرصه‌های نظامی، دیپلماتیک و اجرایی نتیجه تصمیم‌ها و مدیریت رهبر جمهوری اسلامی است.\n\nقالیباف همچنین گفت آمریکا در جنگ با جمهوری اسلامی شکست خورده و ناچار شده است «سند شکست» خود را در عرصه دیپلماسی امضا کند.\n\nاو در بخش دیگری از سخنانش گفت جمهوری اسلامی توانسته است مشکلاتی مانند کمبود کالاهای اساسی و دارو، کمبود بنزین، افزایش قیمت ارز و کمبود گاز را مدیریت کند و مانع تحقق اهداف مخالفانش شود.\nhttps://iranintl.com/202",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "16:56:33",
-      "gregorian_utc": "2026-12-24T13:26:33+00:00",
-      "media_type": "video",
-      "media_size_bytes": 140775,
-      "media_size_human": "137.48 KB",
+      "tehran_time": "17:08:40",
+      "gregorian_utc": "2026-12-24T13:38:40+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 191586,
+      "media_size_human": "187.10 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372896_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372896_video.mp4",
+      "media_local_path": "media/IranintlTV_372898_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372898_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604394+00:00"
+      "archived_at": "2026-12-24T15:40:40.433847+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76938_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76938_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025704+00:00"
+      "archived_at": "2026-12-24T15:40:40.876452+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": "media/Mellig_124363_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124363_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523781+00:00"
+      "archived_at": "2026-12-24T15:40:41.194709+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-24T15:30:49.210582+00:00"
+      "archived_at": "2026-12-24T15:40:40.030810+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 372895,
-      "message_link": "https://t.me/IranintlTV/372895",
-      "text": "همزمان با تشدید سرما، قطعی گاز و برق زندگی مردم را مختل کرده و درخواست مسئولان برای صرفه‌جویی، موجی از انتقادها را در شبکه‌های اجتماعی به دنبال داشته است.\n\nآیه دریس، عضو تحریریه ایران‌اینترنشنال، از واکنش کاربران به این موضوع می‌گوید\n@iranintltv",
+      "message_id": 372897,
+      "message_link": "https://t.me/IranintlTV/372897",
+      "text": "سرخط خبرهای پنج‌شنبه ۳ دی\n@iranintltv",
       "shamsi_date": "1405/10/03",
-      "tehran_time": "16:43:51",
-      "gregorian_utc": "2026-12-24T13:13:51+00:00",
+      "tehran_time": "17:05:15",
+      "gregorian_utc": "2026-12-24T13:35:15+00:00",
       "media_type": "video",
-      "media_size_bytes": 2688050,
-      "media_size_human": "2.56 MB",
+      "media_size_bytes": 1052968,
+      "media_size_human": "1.00 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_372895_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372895_video.mp4",
+      "media_local_path": "media/IranintlTV_372897_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_372897_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:49.604428+00:00"
+      "archived_at": "2026-12-24T15:40:40.433880+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76937_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76937_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.025724+00:00"
+      "archived_at": "2026-12-24T15:40:40.876473+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124362_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124362_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-24T15:30:50.523811+00:00"
+      "archived_at": "2026-12-24T15:40:41.194749+00:00"
     }
   ]
 }
