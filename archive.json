@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:22:33.094851+00:00",
-  "shamsi_generated": "1405/10/06 15:22:33 تهران",
+  "generated_at": "2026-12-27T15:32:18.726143+00:00",
+  "shamsi_generated": "1405/10/06 15:32:18 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909122+00:00"
+      "archived_at": "2026-12-27T15:30:48.195165+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373300,
-      "message_link": "https://t.me/IranintlTV/373300",
-      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، با اشاره به انجام عملیات‌های مهم برای حذف اهدافی در جبهه‌های جنوبی و شمالی، از نهادهای امنیتی، ارتش اسرائیل و شین‌بت برای موفقیت این عملیات‌ها و رفع تهدیدهای فوری و بسیار جدی علیه اسرائیل قدردانی کرد.\n\nاو گفت: «معیار ما حرف و شعار نیست، بلکه عملکرد و اقدام است. ما در مقابل دشمنانمان قدرتمند و مصمم هستیم. تاکنون به همین شکل عمل کرده‌ایم و در آینده هم همین‌طور عمل می‌کنیم.»\n@iranintltv",
+      "message_id": 373304,
+      "message_link": "https://t.me/IranintlTV/373304",
+      "text": "بر اساس اطلاعات رسیده به ایران اینترنشنال، هم‌زمان با نزدیک شدن به سالگرد انقلاب ملی ایرانیان، نصب چهار دوربین امنیتی جدید در فاصله بیمارستان طالقانی تا کلانتری چالوس آغاز شده است. به گفته یک منبع مطلع، این دوربین‌ها در ارتفاع پایین نصب می‌شوند.\nاین اقدام در شرایطی صورت می‌گیرد که نهادهای امنیتی فشار بر خانواده‌های جاویدنامان انقلاب ملی در چالوس را افزایش داده و از آن‌ها خواسته‌اند مراسم نخستین سالگرد کشته‌شدن فرزندانشان را یک هفته زودتر و به‌جای مزار آن‌ها، در تالارها یا مساجد برگزار کنند.\nاز جمله، نصب دوربین در اطراف منزل خانواده آرنیکا دباغ در گلستان و جمع‌آوری بنرهای یادبود او که پیش‌تر گزارش شده بود. \nهمچنین نیروهای حکومتی اخیراً مانع برگزاری مراسم زادروز جاویدنام رضا شهریور در نورآباد ممسنی شدند. \nدر روزهای اخیر چند تن از اعضای خانواده‌های دادخواه، از جمله خواهر و برادر علی قربانی و خواهر معین تقی‌پور، بازداشت شده‌اند.\nhttps://iranintl.com/202612270101",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:49:34",
-      "gregorian_utc": "2026-12-27T15:19:34+00:00",
-      "media_type": "video",
-      "media_size_bytes": 387424,
-      "media_size_human": "378.34 KB",
+      "tehran_time": "18:56:03",
+      "gregorian_utc": "2026-12-27T15:26:03+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 151168,
+      "media_size_human": "147.62 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373300_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373300_video.mp4",
+      "media_local_path": "media/IranintlTV_373304_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373304_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260237+00:00"
+      "archived_at": "2026-12-27T15:30:48.554795+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76984_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76984_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648210+00:00"
+      "archived_at": "2026-12-27T15:30:48.965656+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989707+00:00"
+      "archived_at": "2026-12-27T15:30:49.394912+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909150+00:00"
+      "archived_at": "2026-12-27T15:30:48.195215+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373299,
-      "message_link": "https://t.me/IranintlTV/373299",
-      "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد معترضان تصاویر محمدرضاشاه و پهلوی و شهبانو فرح پهلوی را روی دیوار یکی از معابر عمومی کرج نصب کرده‌اند.",
+      "message_id": 373303,
+      "message_link": "https://t.me/IranintlTV/373303",
+      "text": "🔻رسانه اسپانیایی اوکی‌دیاریو گزارش داد کیلیان امباپه، مهاجم رئال مادرید، و استر اکسپوسیتو، بازیگر اسپانیایی، برای گذراندن روزهای پایانی سال ۲۰۲۶ به مالدیو سفر کرده‌اند.\n\n🔹بر اساس این گزارش، امباپه و اکسپوسیتو شب کریسمس را در کنار خانواده‌هایشان سپری کردند و روز کریسمس راهی مالدیو شدند. سفر آنها با احتساب توقف در خاورمیانه حدود ۱۳ تا ۱۵ ساعت طول کشید.\n\n🔹اوکی‌دیاریو نوشت تصاویری از ورود این دو نفر به فرودگاه بین‌المللی ولانا در جزیره هولهوله، نزدیک ماله، منتشر شده است. آنها سپس با قایق تندرو راهی محل اقامت خود شدند.\n\n🔹هنوز محل دقیق و مدت اقامت آنها مشخص نیست، اما هزینه پنج شب اقامت برای دو نفر در ویلاهای ساحلی مجموعه مورد اشاره حدود هشت هزار یورو و در ویلاهای روی آب بیش از ۱۰ هزار یورو است. هزینه هر شب نیز، بدون احتساب غذا، نوشیدنی، حمل‌ونقل و خدمات اختصاصی، بین ۱۵۰۰ تا ۲۳۰۰ یورو برآورد می‌شود.\n\n🔹امباپه در آخرین دیدار رئال مادرید در سال ۲۰۲۶، دو گل در پیروزی سه بر صفر مقابل دپورتیوو لاکرونیا به ثمر رساند. جود بلینگام دیگر گل این تیم را زد.\n\n@iranintltvsport",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:30:42",
-      "gregorian_utc": "2026-12-27T15:00:42+00:00",
-      "media_type": "video",
-      "media_size_bytes": 1627230,
-      "media_size_human": "1.55 MB",
+      "tehran_time": "18:53:46",
+      "gregorian_utc": "2026-12-27T15:23:46+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 157684,
+      "media_size_human": "153.99 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373299_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373299_video.mp4",
+      "media_local_path": "media/IranintlTV_373303_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373303_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260266+00:00"
+      "archived_at": "2026-12-27T15:30:48.565611+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76983_sticker.webp",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76983_sticker.webp",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648259+00:00"
+      "archived_at": "2026-12-27T15:30:48.965716+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989728+00:00"
+      "archived_at": "2026-12-27T15:30:49.394957+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909168+00:00"
+      "archived_at": "2026-12-27T15:30:48.195249+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373298,
-      "message_link": "https://t.me/IranintlTV/373298",
-      "text": "منشه امیر، کارشناس امور خاورمیانه، با اشاره به کشته شدن فرماندهان ارشد حزب‌الله در حملات اسرائیل گفت با تغییر دولت در اسرائیل، سیاست این کشور در قبال دشمنانش تغییر نکرده و دولت گادی آیزنکوت با قاطعیت عمل می‌کند.\n\nاو با اشاره به تضعیف توان نظامی حزب‌الله و قطع مسیرهای تامین مالی و تسلیحاتی این گروه گفت اقدامات اسرائیل می‌تواند زمینه خلع سلاح حزب‌الله، تبدیل آن به یک حزب سیاسی و برقراری صلح میان لبنان و اسرائیل را فراهم کند.\n@iranintltv",
+      "message_id": 373302,
+      "message_link": "https://t.me/IranintlTV/373302",
+      "text": "",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:24:40",
-      "gregorian_utc": "2026-12-27T14:54:40+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4452558,
-      "media_size_human": "4.25 MB",
+      "tehran_time": "18:53:27",
+      "gregorian_utc": "2026-12-27T15:23:27+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 262988,
+      "media_size_human": "256.82 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373298_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373298_video.mp4",
+      "media_local_path": "media/IranintlTV_373302_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373302_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260324+00:00"
+      "archived_at": "2026-12-27T15:30:48.565703+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-27T15:20:37.648298+00:00"
+      "archived_at": "2026-12-27T15:30:48.965782+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124477_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124477_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.989775+00:00"
+      "archived_at": "2026-12-27T15:30:49.395054+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909187+00:00"
+      "archived_at": "2026-12-27T15:30:48.195285+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373297,
-      "message_link": "https://t.me/IranintlTV/373297",
-      "text": "یک‌شنبه ششم دی، بولدوزرها برای پاکسازی و بازگشایی مسیر منتهی به فرودگاه بیروت وارد عمل شدند. هواداران حزب‌الله شنبه پنجم دی، مسیرهای منتهی به فرودگاه را با کامیون‌های حامل خاک و آوار مسدود کرده بودند. در پی این اقدام، مسافرانی که قصد ورود به فرودگاه یا خروج از آن را داشتند، مجبور شدند بخشی از مسیر را پیاده طی کنند. پس از پایان این انسداد، عملیات پاکسازی و بازگشایی مسیرها آغاز شد.\n@iranintltv",
+      "message_id": 373301,
+      "message_link": "https://t.me/IranintlTV/373301",
+      "text": "🔻جواد کاظمیان، بازیکن پیشین پرسپولیس و تیم ملی فوتبال ایران، بر سر مزار جاویدنام معین بصیری حضور پیدا کرد. \n\n🔹جاویدنام معین بصیری دانشجوی رشته روانشناسی در دانشگاه قلعه‌حسن‌خان بود و همزمان یک آرایشگاه را نیز اداره می‌کرد. او هوادار سرسخت رئال مادرید و پرسپولیس بود و در بخش معرفی حساب کاربری خود در اینستاگرام، عبارت مادریدیستا و ارتش سرخ را نوشته بود.\n\n🔹جاویدنام معین بصیری متولد ۵ دی ۱۳۸۳ بود و شامگاه پنجشنبه ۱۸ دی ۱۴۰۴، در اعتراضات شهریار، با شلیک گلوله جان باخت. نشان پرسپولیس و رئال مادرید بر سنگ مزار او حک شده است.\n\n🔹کاظمیان پیشتر در واکنش به کشته شدن جاویدنام معین بصیری، هوادار پرسپولیس و رئال مادرید، در جریان انقلاب ملی ایرانیان، در صفحه اینستاگرام خود نوشت: «دیگر بعد از شما نه فوتبال، نه رئال مادرید، نه پرسپولیس، هیچ‌چیز اولویت ما نیست.»\n\n@iranintltvsport",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:22:10",
-      "gregorian_utc": "2026-12-27T14:52:10+00:00",
-      "media_type": "video",
-      "media_size_bytes": 699848,
-      "media_size_human": "683.45 KB",
+      "tehran_time": "18:53:27",
+      "gregorian_utc": "2026-12-27T15:23:27+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 222007,
+      "media_size_human": "216.80 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373297_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373297_video.mp4",
+      "media_local_path": "media/IranintlTV_373301_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373301_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260373+00:00"
+      "archived_at": "2026-12-27T15:30:48.565918+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76981_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76981_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648417+00:00"
+      "archived_at": "2026-12-27T15:30:48.966045+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": "media/Mellig_124476_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124476_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.989810+00:00"
+      "archived_at": "2026-12-27T15:30:49.395130+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909204+00:00"
+      "archived_at": "2026-12-27T15:30:48.195318+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373296,
-      "message_link": "https://t.me/IranintlTV/373296",
-      "text": "مرکز مشترک اطلاعات دریایی یک‌شنبه ششم دی اعلام کرد سطح تهدید در تنگه هرمز به‌دلیل ادامه حملات جمهوری اسلامی همچنان «شدید» است و در شرایط کنونی، احتمال اقدامات خصمانه عمدی بسیار بالا ارزیابی می‌شود.\n\nبر اساس این گزارش، از دهم آذر تاکنون ۱۶ کشتی در تنگه هرمز هدف قرار گرفته‌اند. این مرکز هشدار داد احتمال حملات بیشتر به نفت‌کش‌ها، به‌ویژه کشتی‌های در حال خروج، بسیار بالا است و شناورهای آسیب‌دیده، لنگرانداخته یا کم‌سرعت بیشتر در معرض خطر قرار دارند.\n\nاین گزارش افزود فعالیت‌های سپاه پاسداران، از جمله نزدیک شدن قایق‌های کوچک، پرواز پهپادها، رصد کشتی‌های تجاری و تماس‌های رادیویی، ادامه یافته است. اظهارات جمهوری اسلامی درباره برخورد نفت‌کش‌ها با مین از سوی هیچ مرجع رسمی یا ملی تایید نشده است. فرماندهی مرکزی آمریکا نیز اعلام کرد مسیرهای اصلی کشتیرانی بین‌المللی مین‌روبی شده‌اند و امن هستند.\n\nاین مرکز همچنین سطح تهدید در خلیج عدن و جنوب دریای سرخ و باب‌المندب را «قابل توجه» دانست. در این گزارش آمده است باب‌المندب برای کشتیرانی تجاری باز است، اما شناورها باید احتیاط کنند.\nhttps://iranintl.com/202612273814",
+      "message_id": 373300,
+      "message_link": "https://t.me/IranintlTV/373300",
+      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، با اشاره به انجام عملیات‌های مهم برای حذف اهدافی در جبهه‌های جنوبی و شمالی، از نهادهای امنیتی، ارتش اسرائیل و شین‌بت برای موفقیت این عملیات‌ها و رفع تهدیدهای فوری و بسیار جدی علیه اسرائیل قدردانی کرد.\n\nاو گفت: «معیار ما حرف و شعار نیست، بلکه عملکرد و اقدام است. ما در مقابل دشمنانمان قدرتمند و مصمم هستیم. تاکنون به همین شکل عمل کرده‌ایم و در آینده هم همین‌طور عمل می‌کنیم.»\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:02:53",
-      "gregorian_utc": "2026-12-27T14:32:53+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 143462,
-      "media_size_human": "140.10 KB",
+      "tehran_time": "18:49:34",
+      "gregorian_utc": "2026-12-27T15:19:34+00:00",
+      "media_type": "video",
+      "media_size_bytes": 387424,
+      "media_size_human": "378.34 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373296_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373296_photo.jpg",
+      "media_local_path": "media/IranintlTV_373300_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373300_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260459+00:00"
+      "archived_at": "2026-12-27T15:30:48.566033+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76980_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76980_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648456+00:00"
+      "archived_at": "2026-12-27T15:30:48.966132+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989841+00:00"
+      "archived_at": "2026-12-27T15:30:49.395194+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909222+00:00"
+      "archived_at": "2026-12-27T15:30:48.195354+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373295,
-      "message_link": "https://t.me/IranintlTV/373295",
-      "text": "نیروی هوایی اوکراین اعلام کرد از حدود ۲۳۰ پهپاد روسیه، بیش از ۱۹۰ فروند را رهگیری و خنثی کرده است. حملات روسیه به زیرساخت‌های انرژی، آب و حمل‌ونقل نیز حدود سه هزار ساختمان مسکونی در کی‌یف را بدون گرمایش گذاشته است.\n\nگزارش علی حسن‌پور، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373299,
+      "message_link": "https://t.me/IranintlTV/373299",
+      "text": "ویدیوی رسیده به ایران‌اینترنشنال نشان می‌دهد معترضان تصاویر محمدرضاشاه و پهلوی و شهبانو فرح پهلوی را روی دیوار یکی از معابر عمومی کرج نصب کرده‌اند.",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "18:01:57",
-      "gregorian_utc": "2026-12-27T14:31:57+00:00",
+      "tehran_time": "18:30:42",
+      "gregorian_utc": "2026-12-27T15:00:42+00:00",
       "media_type": "video",
-      "media_size_bytes": 2660773,
-      "media_size_human": "2.54 MB",
+      "media_size_bytes": 1627230,
+      "media_size_human": "1.55 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373295_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373295_video.mp4",
+      "media_local_path": "media/IranintlTV_373299_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373299_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260494+00:00"
+      "archived_at": "2026-12-27T15:30:48.566170+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76979_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76979_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648553+00:00"
+      "archived_at": "2026-12-27T15:30:48.966331+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": "media/Mellig_124474_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124474_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.989860+00:00"
+      "archived_at": "2026-12-27T15:30:49.395238+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909236+00:00"
+      "archived_at": "2026-12-27T15:30:48.195382+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373294,
-      "message_link": "https://t.me/IranintlTV/373294",
-      "text": "العربیه یک‌شنبه ششم دی به نقل از منابع خود گزارش داد هیات عراقی در دیداری پرتنش با مقام‌های جمهوری اسلامی در تهران تاکید کرد درباره حاکمیت عراق مصالحه نخواهد کرد و دولت این کشور روند انحصار سلاح در دست دولت را ادامه خواهد داد.\n\nبه گزارش العربیه، هیات عراقی همچنین تاکید کرد اجازه نخواهد داد از خاک عراق برای انجام حملات استفاده شود.\nhttps://iranintl.com/202612270388",
+      "message_id": 373298,
+      "message_link": "https://t.me/IranintlTV/373298",
+      "text": "منشه امیر، کارشناس امور خاورمیانه، با اشاره به کشته شدن فرماندهان ارشد حزب‌الله در حملات اسرائیل گفت با تغییر دولت در اسرائیل، سیاست این کشور در قبال دشمنانش تغییر نکرده و دولت گادی آیزنکوت با قاطعیت عمل می‌کند.\n\nاو با اشاره به تضعیف توان نظامی حزب‌الله و قطع مسیرهای تامین مالی و تسلیحاتی این گروه گفت اقدامات اسرائیل می‌تواند زمینه خلع سلاح حزب‌الله، تبدیل آن به یک حزب سیاسی و برقراری صلح میان لبنان و اسرائیل را فراهم کند.\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "17:53:33",
-      "gregorian_utc": "2026-12-27T14:23:33+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 264340,
-      "media_size_human": "258.14 KB",
+      "tehran_time": "18:24:40",
+      "gregorian_utc": "2026-12-27T14:54:40+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4452558,
+      "media_size_human": "4.25 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373294_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373294_photo.jpg",
+      "media_local_path": "media/IranintlTV_373298_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373298_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260533+00:00"
+      "archived_at": "2026-12-27T15:30:48.566267+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": "media/satlastnews_76978_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76978_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648590+00:00"
+      "archived_at": "2026-12-27T15:30:48.966409+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989888+00:00"
+      "archived_at": "2026-12-27T15:30:49.395295+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": "media/zedTV_16931_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16931_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:36.909298+00:00"
+      "archived_at": "2026-12-27T15:30:48.195474+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373293,
-      "message_link": "https://t.me/IranintlTV/373293",
-      "text": "ترکی المالکی، سخنگوی نیروهای ائتلاف به رهبری عربستان سعودی، یک‌شنبه ششم دی اعلام کرد حوثی‌های مورد حمایت جمهوری اسلامی به یکی از ترانسفورماتورهای یک ایستگاه انتقال برق در جده حمله کردند.\n\nالمالکی حوثی‌ها را «تروریستی» خواند و تاکید کرد ائتلاف به حملات سازمان‌یافته آنان علیه غیرنظامیان و تاسیسات غیرنظامی قاطعانه پاسخ خواهد داد. \nhttps://iranintl.com/202612275470",
+      "message_id": 373297,
+      "message_link": "https://t.me/IranintlTV/373297",
+      "text": "یک‌شنبه ششم دی، بولدوزرها برای پاکسازی و بازگشایی مسیر منتهی به فرودگاه بیروت وارد عمل شدند. هواداران حزب‌الله شنبه پنجم دی، مسیرهای منتهی به فرودگاه را با کامیون‌های حامل خاک و آوار مسدود کرده بودند. در پی این اقدام، مسافرانی که قصد ورود به فرودگاه یا خروج از آن را داشتند، مجبور شدند بخشی از مسیر را پیاده طی کنند. پس از پایان این انسداد، عملیات پاکسازی و بازگشایی مسیرها آغاز شد.\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "17:43:50",
-      "gregorian_utc": "2026-12-27T14:13:50+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 192806,
-      "media_size_human": "188.29 KB",
+      "tehran_time": "18:22:10",
+      "gregorian_utc": "2026-12-27T14:52:10+00:00",
+      "media_type": "video",
+      "media_size_bytes": 699848,
+      "media_size_human": "683.45 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373293_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373293_photo.jpg",
+      "media_local_path": "media/IranintlTV_373297_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373297_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260571+00:00"
+      "archived_at": "2026-12-27T15:30:48.566354+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "نوع رسانه پشتیبانی نمی‌شود (نظرسنجی، موقعیت مکانی، مخاطب و...).",
-      "archived_at": "2026-12-27T15:20:37.648604+00:00"
+      "archived_at": "2026-12-27T15:30:48.966440+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989901+00:00"
+      "archived_at": "2026-12-27T15:30:49.395324+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909315+00:00"
+      "archived_at": "2026-12-27T15:30:48.195512+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373292,
-      "message_link": "https://t.me/IranintlTV/373292",
-      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید یک ورق قرص زینک را به قیمت نیم میلیون تومان خریده است: «ورق دارو پلمب است ولی یک قرص درون آن کم گذاشته‌اند.»",
+      "message_id": 373296,
+      "message_link": "https://t.me/IranintlTV/373296",
+      "text": "مرکز مشترک اطلاعات دریایی یک‌شنبه ششم دی اعلام کرد سطح تهدید در تنگه هرمز به‌دلیل ادامه حملات جمهوری اسلامی همچنان «شدید» است و در شرایط کنونی، احتمال اقدامات خصمانه عمدی بسیار بالا ارزیابی می‌شود.\n\nبر اساس این گزارش، از دهم آذر تاکنون ۱۶ کشتی در تنگه هرمز هدف قرار گرفته‌اند. این مرکز هشدار داد احتمال حملات بیشتر به نفت‌کش‌ها، به‌ویژه کشتی‌های در حال خروج، بسیار بالا است و شناورهای آسیب‌دیده، لنگرانداخته یا کم‌سرعت بیشتر در معرض خطر قرار دارند.\n\nاین گزارش افزود فعالیت‌های سپاه پاسداران، از جمله نزدیک شدن قایق‌های کوچک، پرواز پهپادها، رصد کشتی‌های تجاری و تماس‌های رادیویی، ادامه یافته است. اظهارات جمهوری اسلامی درباره برخورد نفت‌کش‌ها با مین از سوی هیچ مرجع رسمی یا ملی تایید نشده است. فرماندهی مرکزی آمریکا نیز اعلام کرد مسیرهای اصلی کشتیرانی بین‌المللی مین‌روبی شده‌اند و امن هستند.\n\nاین مرکز همچنین سطح تهدید در خلیج عدن و جنوب دریای سرخ و باب‌المندب را «قابل توجه» دانست. در این گزارش آمده است باب‌المندب برای کشتیرانی تجاری باز است، اما شناورها باید احتیاط کنند.\nhttps://iranintl.com/202612273814",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "17:30:18",
-      "gregorian_utc": "2026-12-27T14:00:18+00:00",
-      "media_type": "video",
-      "media_size_bytes": 3293176,
-      "media_size_human": "3.14 MB",
+      "tehran_time": "18:02:53",
+      "gregorian_utc": "2026-12-27T14:32:53+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 143462,
+      "media_size_human": "140.10 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373292_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373292_video.mp4",
+      "media_local_path": "media/IranintlTV_373296_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373296_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260589+00:00"
+      "archived_at": "2026-12-27T15:30:48.566509+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76974_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76974_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648653+00:00"
+      "archived_at": "2026-12-27T15:30:48.966537+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.989923+00:00"
+      "archived_at": "2026-12-27T15:30:49.395369+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909329+00:00"
+      "archived_at": "2026-12-27T15:30:48.195541+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373291,
-      "message_link": "https://t.me/IranintlTV/373291",
-      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، با تمجید از عملیات اخیر ارتش این کشور علیه فرماندهان ارشد حزب‌الله و حماس، بر تداوم این عملیات در آینده نزدیک تاکید کرد.\n\nگفت‌وگو با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373295,
+      "message_link": "https://t.me/IranintlTV/373295",
+      "text": "نیروی هوایی اوکراین اعلام کرد از حدود ۲۳۰ پهپاد روسیه، بیش از ۱۹۰ فروند را رهگیری و خنثی کرده است. حملات روسیه به زیرساخت‌های انرژی، آب و حمل‌ونقل نیز حدود سه هزار ساختمان مسکونی در کی‌یف را بدون گرمایش گذاشته است.\n\nگزارش علی حسن‌پور، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "17:29:34",
-      "gregorian_utc": "2026-12-27T13:59:34+00:00",
+      "tehran_time": "18:01:57",
+      "gregorian_utc": "2026-12-27T14:31:57+00:00",
       "media_type": "video",
-      "media_size_bytes": 3188360,
-      "media_size_human": "3.04 MB",
+      "media_size_bytes": 2660773,
+      "media_size_human": "2.54 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373291_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373291_video.mp4",
+      "media_local_path": "media/IranintlTV_373295_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373295_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260620+00:00"
+      "archived_at": "2026-12-27T15:30:48.566583+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76973_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76973_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648685+00:00"
+      "archived_at": "2026-12-27T15:30:48.966605+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": "media/Mellig_124470_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124470_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.989952+00:00"
+      "archived_at": "2026-12-27T15:30:49.395427+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909345+00:00"
+      "archived_at": "2026-12-27T15:30:48.195566+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373290,
-      "message_link": "https://t.me/IranintlTV/373290",
-      "text": "سرخط خبرهای یکشنبه ۶ دی\n@iranintltv",
+      "message_id": 373294,
+      "message_link": "https://t.me/IranintlTV/373294",
+      "text": "العربیه یک‌شنبه ششم دی به نقل از منابع خود گزارش داد هیات عراقی در دیداری پرتنش با مقام‌های جمهوری اسلامی در تهران تاکید کرد درباره حاکمیت عراق مصالحه نخواهد کرد و دولت این کشور روند انحصار سلاح در دست دولت را ادامه خواهد داد.\n\nبه گزارش العربیه، هیات عراقی همچنین تاکید کرد اجازه نخواهد داد از خاک عراق برای انجام حملات استفاده شود.\nhttps://iranintl.com/202612270388",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "17:04:57",
-      "gregorian_utc": "2026-12-27T13:34:57+00:00",
-      "media_type": "video",
-      "media_size_bytes": 1043373,
-      "media_size_human": "1018.92 KB",
+      "tehran_time": "17:53:33",
+      "gregorian_utc": "2026-12-27T14:23:33+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 264340,
+      "media_size_human": "258.14 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373290_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373290_video.mp4",
+      "media_local_path": "media/IranintlTV_373294_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373294_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260642+00:00"
+      "archived_at": "2026-12-27T15:30:48.566666+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76970_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76970_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648709+00:00"
+      "archived_at": "2026-12-27T15:30:48.966655+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": "media/Mellig_124469_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124469_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.989994+00:00"
+      "archived_at": "2026-12-27T15:30:49.395496+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:36.909358+00:00"
+      "archived_at": "2026-12-27T15:30:48.195595+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373289,
-      "message_link": "https://t.me/IranintlTV/373289",
-      "text": "اعلام بازگشت شیخ حسینه، نخست‌وزیر پیشین بنگلادش، از هند، موج تازه‌ای از تنش‌های سیاسی و ناآرامی را در این کشور به دنبال داشته است. درگیری هواداران او با نیروهای امنیتی دست‌کم یک کشته بر جا گذاشته و رفت‌وآمد در شماری از مناطق مختل شده است.\n\nگزارش آرزو احمدی، ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373293,
+      "message_link": "https://t.me/IranintlTV/373293",
+      "text": "ترکی المالکی، سخنگوی نیروهای ائتلاف به رهبری عربستان سعودی، یک‌شنبه ششم دی اعلام کرد حوثی‌های مورد حمایت جمهوری اسلامی به یکی از ترانسفورماتورهای یک ایستگاه انتقال برق در جده حمله کردند.\n\nالمالکی حوثی‌ها را «تروریستی» خواند و تاکید کرد ائتلاف به حملات سازمان‌یافته آنان علیه غیرنظامیان و تاسیسات غیرنظامی قاطعانه پاسخ خواهد داد. \nhttps://iranintl.com/202612275470",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "16:47:59",
-      "gregorian_utc": "2026-12-27T13:17:59+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2324221,
-      "media_size_human": "2.22 MB",
+      "tehran_time": "17:43:50",
+      "gregorian_utc": "2026-12-27T14:13:50+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 192806,
+      "media_size_human": "188.29 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373289_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373289_video.mp4",
+      "media_local_path": "media/IranintlTV_373293_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373293_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260675+00:00"
+      "archived_at": "2026-12-27T15:30:48.566749+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76968_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76968_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648758+00:00"
+      "archived_at": "2026-12-27T15:30:48.966759+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": "media/Mellig_124468_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124468_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.990024+00:00"
+      "archived_at": "2026-12-27T15:30:49.395558+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": "media/zedTV_16926_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16926_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:36.909380+00:00"
+      "archived_at": "2026-12-27T15:30:48.195643+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373288,
-      "message_link": "https://t.me/IranintlTV/373288",
-      "text": "روح‌الله رحیم‌پور، روزنامه‌نگار و تحلیلگر سیاسی، با اشاره به اظهارات محمد اسلامی، رییس سازمان انرژی اتمی جمهوری اسلامی، گفت جمهوری اسلامی همچنان سیاست ابهام هسته‌ای را با هدف تقویت بازدارندگی و نشان دادن عقب‌نشینی نکردن از مواضع خود در برابر فشارهای اقتصادی و سیاسی دنبال می‌کند.\n@iranintltv",
+      "message_id": 373292,
+      "message_link": "https://t.me/IranintlTV/373292",
+      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید یک ورق قرص زینک را به قیمت نیم میلیون تومان خریده است: «ورق دارو پلمب است ولی یک قرص درون آن کم گذاشته‌اند.»",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "16:45:22",
-      "gregorian_utc": "2026-12-27T13:15:22+00:00",
+      "tehran_time": "17:30:18",
+      "gregorian_utc": "2026-12-27T14:00:18+00:00",
       "media_type": "video",
-      "media_size_bytes": 3316468,
-      "media_size_human": "3.16 MB",
+      "media_size_bytes": 3293176,
+      "media_size_human": "3.14 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373288_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373288_video.mp4",
+      "media_local_path": "media/IranintlTV_373292_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373292_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260707+00:00"
+      "archived_at": "2026-12-27T15:30:48.566785+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76967_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76967_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648782+00:00"
+      "archived_at": "2026-12-27T15:30:48.966818+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-27T15:20:37.990038+00:00"
+      "archived_at": "2026-12-27T15:30:49.395588+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": "media/zedTV_16925_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16925_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:36.909401+00:00"
+      "archived_at": "2026-12-27T15:30:48.195684+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373287,
-      "message_link": "https://t.me/IranintlTV/373287",
-      "text": "ترکیه ۱۸ اثر تاریخی متعلق به دوره‌های سلجوقی و ایلخانی را طی مراسمی در آنکارا به سفارت ایران تحویل داد. این آثار پس از شناسایی منشا ایرانی‌شان، از سوی یک مجموعه‌دار خصوصی به مقام‌های ترکیه واگذار شده بودند.\n\nجزییات بیشتر با محسن ظهوری، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373291,
+      "message_link": "https://t.me/IranintlTV/373291",
+      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، با تمجید از عملیات اخیر ارتش این کشور علیه فرماندهان ارشد حزب‌الله و حماس، بر تداوم این عملیات در آینده نزدیک تاکید کرد.\n\nگفت‌وگو با اشکان صفایی، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "16:44:08",
-      "gregorian_utc": "2026-12-27T13:14:08+00:00",
+      "tehran_time": "17:29:34",
+      "gregorian_utc": "2026-12-27T13:59:34+00:00",
       "media_type": "video",
-      "media_size_bytes": 1819182,
-      "media_size_human": "1.73 MB",
+      "media_size_bytes": 3188360,
+      "media_size_human": "3.04 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373287_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373287_video.mp4",
+      "media_local_path": "media/IranintlTV_373291_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373291_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260737+00:00"
+      "archived_at": "2026-12-27T15:30:48.566844+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76960_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76960_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648797+00:00"
+      "archived_at": "2026-12-27T15:30:48.966870+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": "media/Mellig_124466_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124466_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.990055+00:00"
+      "archived_at": "2026-12-27T15:30:49.395627+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": "media/zedTV_16924_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16924_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:36.909419+00:00"
+      "archived_at": "2026-12-27T15:30:48.195725+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373286,
-      "message_link": "https://t.me/IranintlTV/373286",
-      "text": "هم‌زمان با ادامه بحران انرژی، دانش‌آموزانی از شهرهای مختلف ایران از بازگشایی مدارس بدون وسایل گرمایشی و برگزاری کلاس‌ها در فضای سرد خبر دادند.\n\nبرخی دانش‌آموزان می‌گویند مسئولان از آن‌ها خواسته‌اند با کاپشن و پتو به مدرسه بروند و با وجود قطع برق و نبود گرمایش، اجازه خروج از مدرسه را نداشته‌اند.\n\nجزییات بیشتر با بهاران آزادی، عضو تحریریه ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373290,
+      "message_link": "https://t.me/IranintlTV/373290",
+      "text": "سرخط خبرهای یکشنبه ۶ دی\n@iranintltv",
       "shamsi_date": "1405/10/06",
-      "tehran_time": "16:38:43",
-      "gregorian_utc": "2026-12-27T13:08:43+00:00",
+      "tehran_time": "17:04:57",
+      "gregorian_utc": "2026-12-27T13:34:57+00:00",
       "media_type": "video",
-      "media_size_bytes": 3397518,
-      "media_size_human": "3.24 MB",
+      "media_size_bytes": 1043373,
+      "media_size_human": "1018.92 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373286_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373286_video.mp4",
+      "media_local_path": "media/IranintlTV_373290_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373290_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.260773+00:00"
+      "archived_at": "2026-12-27T15:30:48.566923+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76959_document.bin",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76959_document.bin",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.648848+00:00"
+      "archived_at": "2026-12-27T15:30:48.966975+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124465_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124465_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-27T15:20:37.990078+00:00"
+      "archived_at": "2026-12-27T15:30:49.395674+00:00"
     }
   ]
 }
