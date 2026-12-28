@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:43:34.466270+00:00",
-  "shamsi_generated": "1405/10/07 10:43:34 تهران",
+  "generated_at": "2026-12-28T10:53:06.552585+00:00",
+  "shamsi_generated": "1405/10/07 10:53:06 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,25 +37,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344556+00:00"
+      "archived_at": "2026-12-28T10:50:37.338588+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373414,
-      "message_link": "https://t.me/IranintlTV/373414",
-      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید در آستانه نخستین سالگرد کشتار دی‌ماه، ماموران در آرامگاه اسلامشهر و کنار قطعه‌هایی که جاویدنامان انقلاب ملی در آن دفن شده‌اند، دوربین مداربسته کار گذاشته‌اند.",
+      "message_id": 373415,
+      "message_link": "https://t.me/IranintlTV/373415",
+      "text": "عباس عراقچی، وزیر خارجه جمهوری اسلامی، دوشنبه ۷ دی در شبکه اجتماعی ایکس حمله آمریکا به کوبا را «غیرقانونی و ناموجه» خواند. او نوشت این حمله «نمود دیگری» از سخنی است که پیت هگست، وزیر جنگ آمریکا، «آشکارا» گفته بود: «برای مردانی که شمشیر به دست دارند، قانون نقل نکنید.»\n\nعراقچی افزود: «جهان تنها یک نتیجه می‌تواند بگیرد: آمریکا تهدیدی جدی و فوری برای صلح و امنیت بین‌المللی است.»  \nhttps://iranintl.com/202612284094",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "14:02:35",
-      "gregorian_utc": "2026-12-28T10:32:35+00:00",
-      "media_type": "video",
-      "media_size_bytes": 8320132,
-      "media_size_human": "7.93 MB",
+      "tehran_time": "14:13:22",
+      "gregorian_utc": "2026-12-28T10:43:22+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 154438,
+      "media_size_human": "150.82 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373414_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373414_video.mp4",
+      "media_local_path": "media/IranintlTV_373415_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373415_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732115+00:00"
+      "archived_at": "2026-12-28T10:50:37.633188+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": "media/satlastnews_76986_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76986_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180186+00:00"
+      "archived_at": "2026-12-28T10:50:38.026256+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": "media/Mellig_124532_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124532_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.579817+00:00"
+      "archived_at": "2026-12-28T10:50:38.337705+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,25 +109,25 @@
       "media_local_path": "media/zedTV_16946_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16946_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.344644+00:00"
+      "archived_at": "2026-12-28T10:50:37.338665+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373413,
-      "message_link": "https://t.me/IranintlTV/373413",
-      "text": "وزارت خارجه جمهوری اسلامی دوشنبه هفتم دی در بیانیه‌ای حمله نظامی آمریکا به کوبا را «به شدیدترین وجه» محکوم کرد و آن را نقض منشور ملل متحد، قواعد حقوق بین‌الملل و اصل منع تهدید یا توسل به زور خواند.\n\nبر اساس این بیانیه، استفاده از نیروی نظامی علیه یک کشور مستقل، با هر عنوان و بهانه‌ای، صلح و امنیت بین‌المللی و نظم حقوقی مبتنی بر منشور ملل متحد را تضعیف می‌کند. وزارت خارجه از سازمان ملل متحد، شورای امنیت و جامعه جهانی خواست با واکنشی فوری و قاطع، برای توقف اقدامات آمریکا و پاسخگو کردن دولت این کشور اقدام کنند.\n\nوزارت خارجه جمهوری اسلامی هشدار داد سکوت در برابر نقض حقوق بین‌الملل از سوی آمریکا به عادی‌سازی قانون‌شکنی و زورمداری منجر خواهد شد. این وزارتخانه ضمن اعلام همبستگی با دولت و مردم کوبا، بر حق این کشور برای دفاع از حاکمیت، استقلال سیاسی و تمامیت ارضی خود تاکید کرد و مسئولیت پیامدهای حمله را بر عهده دولت آمریکا دانست.\nhttps://iranintl.com/202612288090",
+      "message_id": 373414,
+      "message_link": "https://t.me/IranintlTV/373414",
+      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، می‌گوید در آستانه نخستین سالگرد کشتار دی‌ماه، ماموران در آرامگاه اسلامشهر و کنار قطعه‌هایی که جاویدنامان انقلاب ملی در آن دفن شده‌اند، دوربین مداربسته کار گذاشته‌اند.",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "14:01:21",
-      "gregorian_utc": "2026-12-28T10:31:21+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 175924,
-      "media_size_human": "171.80 KB",
+      "tehran_time": "14:02:35",
+      "gregorian_utc": "2026-12-28T10:32:35+00:00",
+      "media_type": "video",
+      "media_size_bytes": 8320132,
+      "media_size_human": "7.93 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373413_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373413_photo.jpg",
+      "media_local_path": "media/IranintlTV_373414_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373414_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732307+00:00"
+      "archived_at": "2026-12-28T10:50:37.633237+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": "media/satlastnews_76985_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76985_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180330+00:00"
+      "archived_at": "2026-12-28T10:50:38.026373+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:43.579879+00:00"
+      "archived_at": "2026-12-28T10:50:38.337752+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,25 +181,25 @@
       "media_local_path": "media/zedTV_16945_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16945_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.344718+00:00"
+      "archived_at": "2026-12-28T10:50:37.338704+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373412,
-      "message_link": "https://t.me/IranintlTV/373412",
-      "text": "یک مقام فلسطینی به بی‌بی‌سی ترک گفت ترکیه در پی دریافت اطلاعاتی درباره احتمال هدف قرار گرفتن رهبران حماس از سوی اسرائیل، خلیل الحیه، رهبر حماس، را به مکانی حفاظت‌شده منتقل و ارتباطات الکترونیکی او را محدود کرده است.\nجزییات بیشتر در گفت‌وگو با نرگس هورخش، خبرنگار ایران‌اینترنشنال\n@iranintltv",
+      "message_id": 373413,
+      "message_link": "https://t.me/IranintlTV/373413",
+      "text": "وزارت خارجه جمهوری اسلامی دوشنبه هفتم دی در بیانیه‌ای حمله نظامی آمریکا به کوبا را «به شدیدترین وجه» محکوم کرد و آن را نقض منشور ملل متحد، قواعد حقوق بین‌الملل و اصل منع تهدید یا توسل به زور خواند.\n\nبر اساس این بیانیه، استفاده از نیروی نظامی علیه یک کشور مستقل، با هر عنوان و بهانه‌ای، صلح و امنیت بین‌المللی و نظم حقوقی مبتنی بر منشور ملل متحد را تضعیف می‌کند. وزارت خارجه از سازمان ملل متحد، شورای امنیت و جامعه جهانی خواست با واکنشی فوری و قاطع، برای توقف اقدامات آمریکا و پاسخگو کردن دولت این کشور اقدام کنند.\n\nوزارت خارجه جمهوری اسلامی هشدار داد سکوت در برابر نقض حقوق بین‌الملل از سوی آمریکا به عادی‌سازی قانون‌شکنی و زورمداری منجر خواهد شد. این وزارتخانه ضمن اعلام همبستگی با دولت و مردم کوبا، بر حق این کشور برای دفاع از حاکمیت، استقلال سیاسی و تمامیت ارضی خود تاکید کرد و مسئولیت پیامدهای حمله را بر عهده دولت آمریکا دانست.\nhttps://iranintl.com/202612288090",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:46:43",
-      "gregorian_utc": "2026-12-28T10:16:43+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2034134,
-      "media_size_human": "1.94 MB",
+      "tehran_time": "14:01:21",
+      "gregorian_utc": "2026-12-28T10:31:21+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 175924,
+      "media_size_human": "171.80 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373412_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373412_video.mp4",
+      "media_local_path": "media/IranintlTV_373413_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373413_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732392+00:00"
+      "archived_at": "2026-12-28T10:50:37.633350+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": "media/satlastnews_76981_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76981_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180566+00:00"
+      "archived_at": "2026-12-28T10:50:38.026559+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": "media/Mellig_124530_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124530_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.579929+00:00"
+      "archived_at": "2026-12-28T10:50:38.337788+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,25 +253,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344758+00:00"
+      "archived_at": "2026-12-28T10:50:37.338730+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373411,
-      "message_link": "https://t.me/IranintlTV/373411",
-      "text": "سرخط خبرهای دوشنبه ۷ دی\n@iranintltv",
+      "message_id": 373412,
+      "message_link": "https://t.me/IranintlTV/373412",
+      "text": "یک مقام فلسطینی به بی‌بی‌سی ترک گفت ترکیه در پی دریافت اطلاعاتی درباره احتمال هدف قرار گرفتن رهبران حماس از سوی اسرائیل، خلیل الحیه، رهبر حماس، را به مکانی حفاظت‌شده منتقل و ارتباطات الکترونیکی او را محدود کرده است.\nجزییات بیشتر در گفت‌وگو با نرگس هورخش، خبرنگار ایران‌اینترنشنال\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:35:08",
-      "gregorian_utc": "2026-12-28T10:05:08+00:00",
+      "tehran_time": "13:46:43",
+      "gregorian_utc": "2026-12-28T10:16:43+00:00",
       "media_type": "video",
-      "media_size_bytes": 1035169,
-      "media_size_human": "1010.91 KB",
+      "media_size_bytes": 2034134,
+      "media_size_human": "1.94 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373411_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373411_video.mp4",
+      "media_local_path": "media/IranintlTV_373412_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373412_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732447+00:00"
+      "archived_at": "2026-12-28T10:50:37.633405+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": "media/satlastnews_76980_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76980_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180652+00:00"
+      "archived_at": "2026-12-28T10:50:38.026618+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:43.579959+00:00"
+      "archived_at": "2026-12-28T10:50:38.337807+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,25 +325,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344794+00:00"
+      "archived_at": "2026-12-28T10:50:37.338753+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373410,
-      "message_link": "https://t.me/IranintlTV/373410",
-      "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، به وال‌استریت ژورنال گفت انتظار حملات بیشتری به کوبا را ندارد، اما اگر هاوانا اقدام تلافی‌جویانه‌ای انجام دهد، ممکن است این وضعیت تغییر کند. \n\nاو تاکید کرد آمریکا به دنبال حملات بیشتر نیست، اما «قدرت آتش عظیمی» در اختیار دارد و برای پاسخ آماده است.\n\nترامپ گفت مقام‌های آمریکایی پیش از حمله، رهبران کوبا را در جریان قرار دادند و گفتند قصد دارند تمام ذخایر تسلیحاتی این کشور را نابود کنند.\n\nاو افزود: رهبران کوبا می‌دانستند اگر رفتار خود را اصلاح نکنند، آمریکا حمله خواهد کرد و افزود: «آنها در آنجا سلاح‌های بسیار قدرتمندی داشتند و ما همه آنها را نابود کردیم.»",
+      "message_id": 373411,
+      "message_link": "https://t.me/IranintlTV/373411",
+      "text": "سرخط خبرهای دوشنبه ۷ دی\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:21:42",
-      "gregorian_utc": "2026-12-28T09:51:42+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 185606,
-      "media_size_human": "181.26 KB",
+      "tehran_time": "13:35:08",
+      "gregorian_utc": "2026-12-28T10:05:08+00:00",
+      "media_type": "video",
+      "media_size_bytes": 1035169,
+      "media_size_human": "1010.91 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373410_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373410_photo.jpg",
+      "media_local_path": "media/IranintlTV_373411_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373411_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732492+00:00"
+      "archived_at": "2026-12-28T10:50:37.633437+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": "media/satlastnews_76979_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76979_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180868+00:00"
+      "archived_at": "2026-12-28T10:50:38.026762+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": "media/Mellig_124528_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124528_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.579998+00:00"
+      "archived_at": "2026-12-28T10:50:38.337831+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,25 +397,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344828+00:00"
+      "archived_at": "2026-12-28T10:50:37.338776+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373409,
-      "message_link": "https://t.me/IranintlTV/373409",
-      "text": "شاهزاده رضا پهلوی در پیامی به مناسبت سالگرد اعتراضات دی‌ماه، برنامه‌های پیشنهادی برای گرامی‌داشت یاد کشته‌شدگان و ادامه اعتراضات در داخل و خارج از ایران را اعلام کرد. او روزهای ۱۸ و ۱۹ دی را روزهای اعتصاب و عدم همکاری در ایران خواند و از ایرانیان خارج از کشور خواست در روزهای ۸ و ۹ ژانویه در تجمع‌ها و برنامه‌های یادبود شرکت کنند. شاهزاده رضا پهلوی همچنین بر ادامه مبارزه برای سرنگونی جمهوری اسلامی و آزادی ایران تاکید کرد.\n@iranintltv",
+      "message_id": 373410,
+      "message_link": "https://t.me/IranintlTV/373410",
+      "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، به وال‌استریت ژورنال گفت انتظار حملات بیشتری به کوبا را ندارد، اما اگر هاوانا اقدام تلافی‌جویانه‌ای انجام دهد، ممکن است این وضعیت تغییر کند. \n\nاو تاکید کرد آمریکا به دنبال حملات بیشتر نیست، اما «قدرت آتش عظیمی» در اختیار دارد و برای پاسخ آماده است.\n\nترامپ گفت مقام‌های آمریکایی پیش از حمله، رهبران کوبا را در جریان قرار دادند و گفتند قصد دارند تمام ذخایر تسلیحاتی این کشور را نابود کنند.\n\nاو افزود: رهبران کوبا می‌دانستند اگر رفتار خود را اصلاح نکنند، آمریکا حمله خواهد کرد و افزود: «آنها در آنجا سلاح‌های بسیار قدرتمندی داشتند و ما همه آنها را نابود کردیم.»",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:14:16",
-      "gregorian_utc": "2026-12-28T09:44:16+00:00",
-      "media_type": "video",
-      "media_size_bytes": 4917809,
-      "media_size_human": "4.69 MB",
+      "tehran_time": "13:21:42",
+      "gregorian_utc": "2026-12-28T09:51:42+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 185606,
+      "media_size_human": "181.26 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373409_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373409_video.mp4",
+      "media_local_path": "media/IranintlTV_373410_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373410_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732582+00:00"
+      "archived_at": "2026-12-28T10:50:37.633467+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": "media/satlastnews_76978_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76978_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.180946+00:00"
+      "archived_at": "2026-12-28T10:50:38.026813+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": "media/Mellig_124527_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124527_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580033+00:00"
+      "archived_at": "2026-12-28T10:50:38.337853+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,25 +469,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344858+00:00"
+      "archived_at": "2026-12-28T10:50:37.338795+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373408,
-      "message_link": "https://t.me/IranintlTV/373408",
-      "text": "اسماعیل بقائی، سخنگوی وزارت خارجه جمهوری اسلامی، دوشنبه هفتم دی گفت پیام جی‌دی ونس و اسکات بسنت برای مذاکره مستقیم، ۱۴ آذر ارسال شد و نامه نبود. او افزود آمریکا در این پیام شرط گذاشته بود که در مراحل ابتدایی درباره تحریم‌ها مذاکره نشود و تهران نیز بی‌درنگ طرح خود را ارائه کرد، اما واشینگتن به‌جای پاسخ، «صورت مسئله را عوض کرد».\n\nبقائی گفت مشکل جمهوری اسلامی و آمریکا مستقیم یا غیرمستقیم بودن مذاکرات نیست و تهران پیش‌تر از طریق مذاکرات غیرمستقیم به تفاهم اسلام‌آباد رسیده بود. او افزود رفع تحریم‌ها، پایان محاصره دریایی و پایان جنگ در منطقه پیش‌شرط نیست، بلکه «مطالبه‌ای منطقی» است.\n\nسخنگوی وزارت خارجه جمهوری اسلامی انتشار پیام آمریکا را بخشی از «جنگ شناختی» خواند و رفتار واشینگتن را «غیرحرفه‌ای» دانست. او گفت حمله نظامی آمریکا و اسرائیل متوقف نشده و تنها شیوه آن تغییر کرده است. بقائی محاصره دریایی را بخشی از حمله نظامی خواند و تاکید کرد جمهوری اسلامی هیچ حمله‌ای را بدون پاسخ نخواهد گذاشت و هرگونه «عملیات هدفمند» با پاسخی چندبرابری روبه‌رو خواهد شد.\nhttps://iranintl.com/202612280097",
+      "message_id": 373409,
+      "message_link": "https://t.me/IranintlTV/373409",
+      "text": "شاهزاده رضا پهلوی در پیامی به مناسبت سالگرد اعتراضات دی‌ماه، برنامه‌های پیشنهادی برای گرامی‌داشت یاد کشته‌شدگان و ادامه اعتراضات در داخل و خارج از ایران را اعلام کرد. او روزهای ۱۸ و ۱۹ دی را روزهای اعتصاب و عدم همکاری در ایران خواند و از ایرانیان خارج از کشور خواست در روزهای ۸ و ۹ ژانویه در تجمع‌ها و برنامه‌های یادبود شرکت کنند. شاهزاده رضا پهلوی همچنین بر ادامه مبارزه برای سرنگونی جمهوری اسلامی و آزادی ایران تاکید کرد.\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:10:15",
-      "gregorian_utc": "2026-12-28T09:40:15+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 145587,
-      "media_size_human": "142.17 KB",
+      "tehran_time": "13:14:16",
+      "gregorian_utc": "2026-12-28T09:44:16+00:00",
+      "media_type": "video",
+      "media_size_bytes": 4917809,
+      "media_size_human": "4.69 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373408_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373408_photo.jpg",
+      "media_local_path": "media/IranintlTV_373409_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373409_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732749+00:00"
+      "archived_at": "2026-12-28T10:50:37.633533+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "نوع رسانه پشتیبانی نمی‌شود (نظرسنجی، موقعیت مکانی، مخاطب و...).",
-      "archived_at": "2026-12-28T10:40:43.180977+00:00"
+      "archived_at": "2026-12-28T10:50:38.026832+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:43.580084+00:00"
+      "archived_at": "2026-12-28T10:50:38.337885+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,25 +541,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344903+00:00"
+      "archived_at": "2026-12-28T10:50:37.338827+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373407,
-      "message_link": "https://t.me/IranintlTV/373407",
-      "text": "",
+      "message_id": 373408,
+      "message_link": "https://t.me/IranintlTV/373408",
+      "text": "اسماعیل بقائی، سخنگوی وزارت خارجه جمهوری اسلامی، دوشنبه هفتم دی گفت پیام جی‌دی ونس و اسکات بسنت برای مذاکره مستقیم، ۱۴ آذر ارسال شد و نامه نبود. او افزود آمریکا در این پیام شرط گذاشته بود که در مراحل ابتدایی درباره تحریم‌ها مذاکره نشود و تهران نیز بی‌درنگ طرح خود را ارائه کرد، اما واشینگتن به‌جای پاسخ، «صورت مسئله را عوض کرد».\n\nبقائی گفت مشکل جمهوری اسلامی و آمریکا مستقیم یا غیرمستقیم بودن مذاکرات نیست و تهران پیش‌تر از طریق مذاکرات غیرمستقیم به تفاهم اسلام‌آباد رسیده بود. او افزود رفع تحریم‌ها، پایان محاصره دریایی و پایان جنگ در منطقه پیش‌شرط نیست، بلکه «مطالبه‌ای منطقی» است.\n\nسخنگوی وزارت خارجه جمهوری اسلامی انتشار پیام آمریکا را بخشی از «جنگ شناختی» خواند و رفتار واشینگتن را «غیرحرفه‌ای» دانست. او گفت حمله نظامی آمریکا و اسرائیل متوقف نشده و تنها شیوه آن تغییر کرده است. بقائی محاصره دریایی را بخشی از حمله نظامی خواند و تاکید کرد جمهوری اسلامی هیچ حمله‌ای را بدون پاسخ نخواهد گذاشت و هرگونه «عملیات هدفمند» با پاسخی چندبرابری روبه‌رو خواهد شد.\nhttps://iranintl.com/202612280097",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:01:07",
-      "gregorian_utc": "2026-12-28T09:31:07+00:00",
+      "tehran_time": "13:10:15",
+      "gregorian_utc": "2026-12-28T09:40:15+00:00",
       "media_type": "photo",
-      "media_size_bytes": 143040,
-      "media_size_human": "139.69 KB",
+      "media_size_bytes": 145587,
+      "media_size_human": "142.17 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373407_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373407_photo.jpg",
+      "media_local_path": "media/IranintlTV_373408_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373408_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732798+00:00"
+      "archived_at": "2026-12-28T10:50:37.633640+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": "media/satlastnews_76974_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76974_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181089+00:00"
+      "archived_at": "2026-12-28T10:50:38.026902+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_124525_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124525_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580170+00:00"
+      "archived_at": "2026-12-28T10:50:38.337943+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,25 +613,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344933+00:00"
+      "archived_at": "2026-12-28T10:50:37.338847+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373406,
-      "message_link": "https://t.me/IranintlTV/373406",
+      "message_id": 373407,
+      "message_link": "https://t.me/IranintlTV/373407",
       "text": "",
       "shamsi_date": "1405/10/07",
       "tehran_time": "13:01:07",
       "gregorian_utc": "2026-12-28T09:31:07+00:00",
       "media_type": "photo",
-      "media_size_bytes": 171126,
-      "media_size_human": "167.12 KB",
+      "media_size_bytes": 143040,
+      "media_size_human": "139.69 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373406_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373406_photo.jpg",
+      "media_local_path": "media/IranintlTV_373407_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373407_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.732837+00:00"
+      "archived_at": "2026-12-28T10:50:37.633664+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": "media/satlastnews_76973_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76973_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181158+00:00"
+      "archived_at": "2026-12-28T10:50:38.026961+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": "media/Mellig_124524_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124524_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580226+00:00"
+      "archived_at": "2026-12-28T10:50:38.337992+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,25 +685,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344961+00:00"
+      "archived_at": "2026-12-28T10:50:37.338864+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373405,
-      "message_link": "https://t.me/IranintlTV/373405",
-      "text": "🔻سعید فائقی، معاون پیشین سازمان تربیت بدنی جمهوری اسلامی، گفت نهادهای امنیتی در سال ۱۳۷۴ با سرمربیگری ناصر حجازی در تیم ملی فوتبال ایران موافقت نکردند. او افزود مدیران ورزش در دهه ۷۰ حتی به‌دلیل شادی مردم پس از پیروزی‌های ورزشی بازخواست می‌شدند.\n\n🔹فائقی در گفت‌وگو با خبرورزشی درباره فضای حاکم بر ورزش ایران در دهه ۷۰ گفت: «شرایط در دهه ۷۰ کاملا متفاوت با اکنون بود و ساختار ورزش واقعا مظلوم واقع می‌شد. مثلا پیروزی‌هایی به دست می‌آمد و مردم در خیابان شادی می‌کردند، اما پس از آن ما باید می‌رفتیم و جواب پس می‌دادیم که چرا مردم شاد هستند.»\n\n🔹او درباره دیدار ایران و آمریکا در جام جهانی ۱۹۹۸ فرانسه افزود: «آن‌قدر درباره این موارد گزارش دادیم تا زمینه را برای مسابقه ایران و آمریکا فراهم کنیم. بسیار پیگیری کردیم تا دوستان قانع شدند در پارک‌ها تلویزیون بگذارند و بازی را پخش کنند. البته هیچ‌گاه در جلسات مشترک به ما نگفتند کاری کنید تیم ملی بازی‌هایش را نبرد یا ببازد.»\n\n🔹معاون پیشین سازمان تربیت بدنی جمهوری اسلامی درباره انتخاب سرمربی تیم ملی در سال ۱۳۷۴ گفت: «داستان ناصر حجازی اما چیز دیگری بود. او در آن مقطع، یعنی سال ۱۳۷۴، از نظر نیروهای امنیتی که ما به آنها عوامل حراست می‌گفتیم، برای هدایت تیم ملی و استقلال تایید صلاحیت نشده بود. مطمئن باشید اگر آن تاییدیه صادر می‌شد، حجازی در زمستان ۱۳۷۴ سرمربی تیم ملی فوتبال ایران می‌شد.»\n\n🔹جزییات بیشتر را در [**سایت**](https://www.iranintl.com/202612280475) بخوانید\n\n@iranintltvsport",
+      "message_id": 373406,
+      "message_link": "https://t.me/IranintlTV/373406",
+      "text": "",
       "shamsi_date": "1405/10/07",
       "tehran_time": "13:01:07",
       "gregorian_utc": "2026-12-28T09:31:07+00:00",
       "media_type": "photo",
-      "media_size_bytes": 166632,
-      "media_size_human": "162.73 KB",
+      "media_size_bytes": 171126,
+      "media_size_human": "167.12 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373405_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373405_photo.jpg",
+      "media_local_path": "media/IranintlTV_373406_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373406_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750282+00:00"
+      "archived_at": "2026-12-28T10:50:37.633686+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": "media/satlastnews_76970_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76970_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181213+00:00"
+      "archived_at": "2026-12-28T10:50:38.026999+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 132.41 MB)",
-      "archived_at": "2026-12-28T10:40:43.580637+00:00"
+      "archived_at": "2026-12-28T10:50:38.338325+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,25 +757,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.344987+00:00"
+      "archived_at": "2026-12-28T10:50:37.338880+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373404,
-      "message_link": "https://t.me/IranintlTV/373404",
-      "text": "🔻فدراسیون فوتبال استرالیا اعلام کرد تونی پاپوویچ برای پذیرش یک پیشنهاد در فوتبال باشگاهی، از سرمربیگری تیم ملی این کشور کناره‌گیری کرده است. تعویق جام ملت‌های آسیا نیز در تصمیم او نقش داشت.\n\n🔹پاپوویچ در بیانیه خداحافظی خود گفت: «هدایت تیم ملی استرالیا بزرگ‌ترین افتخار دوران مربیگری من بود. این مسئولیت برای من و خانواده‌ام امتیازی بزرگ به شمار می‌رفت و هیچ‌گاه آن را عادی تلقی نکردم.»\n\n🔹او گفت: «تصمیم به جدایی بسیار دشوار بود و مدت‌ها درباره آن فکر کردم. در این مقطع باید در خاورمیانه برای نخستین مسابقه خود در جام ملت‌های آسیا آماده می‌شدیم و تمام تمرکزمان بر قهرمانی در این رقابت‌ها بود.»\n\n🔹پاپوویچ در شهریور ۱۴۰۳ هدایت تیم ملی استرالیا را بر عهده گرفت و این تیم را به مرحله یک‌شانزدهم نهایی جام جهانی ۲۰۲۶ رساند.\n\n🔹او در پایان گفت: «از زمان آغاز کارم، تصمیم‌هایی در راستای منافع کوتاه‌مدت و بلندمدت تیم ملی و فوتبال استرالیا گرفتم. با افتخار به پیشرفت‌های داخل و خارج از زمین این سمت را ترک می‌کنم و معتقدم استرالیا اکنون در جایگاه بهتری قرار دارد.»\n\n@iranintltvsport",
+      "message_id": 373405,
+      "message_link": "https://t.me/IranintlTV/373405",
+      "text": "🔻سعید فائقی، معاون پیشین سازمان تربیت بدنی جمهوری اسلامی، گفت نهادهای امنیتی در سال ۱۳۷۴ با سرمربیگری ناصر حجازی در تیم ملی فوتبال ایران موافقت نکردند. او افزود مدیران ورزش در دهه ۷۰ حتی به‌دلیل شادی مردم پس از پیروزی‌های ورزشی بازخواست می‌شدند.\n\n🔹فائقی در گفت‌وگو با خبرورزشی درباره فضای حاکم بر ورزش ایران در دهه ۷۰ گفت: «شرایط در دهه ۷۰ کاملا متفاوت با اکنون بود و ساختار ورزش واقعا مظلوم واقع می‌شد. مثلا پیروزی‌هایی به دست می‌آمد و مردم در خیابان شادی می‌کردند، اما پس از آن ما باید می‌رفتیم و جواب پس می‌دادیم که چرا مردم شاد هستند.»\n\n🔹او درباره دیدار ایران و آمریکا در جام جهانی ۱۹۹۸ فرانسه افزود: «آن‌قدر درباره این موارد گزارش دادیم تا زمینه را برای مسابقه ایران و آمریکا فراهم کنیم. بسیار پیگیری کردیم تا دوستان قانع شدند در پارک‌ها تلویزیون بگذارند و بازی را پخش کنند. البته هیچ‌گاه در جلسات مشترک به ما نگفتند کاری کنید تیم ملی بازی‌هایش را نبرد یا ببازد.»\n\n🔹معاون پیشین سازمان تربیت بدنی جمهوری اسلامی درباره انتخاب سرمربی تیم ملی در سال ۱۳۷۴ گفت: «داستان ناصر حجازی اما چیز دیگری بود. او در آن مقطع، یعنی سال ۱۳۷۴، از نظر نیروهای امنیتی که ما به آنها عوامل حراست می‌گفتیم، برای هدایت تیم ملی و استقلال تایید صلاحیت نشده بود. مطمئن باشید اگر آن تاییدیه صادر می‌شد، حجازی در زمستان ۱۳۷۴ سرمربی تیم ملی فوتبال ایران می‌شد.»\n\n🔹جزییات بیشتر را در [**سایت**](https://www.iranintl.com/202612280475) بخوانید\n\n@iranintltvsport",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "13:01:06",
-      "gregorian_utc": "2026-12-28T09:31:06+00:00",
+      "tehran_time": "13:01:07",
+      "gregorian_utc": "2026-12-28T09:31:07+00:00",
       "media_type": "photo",
-      "media_size_bytes": 163919,
-      "media_size_human": "160.08 KB",
+      "media_size_bytes": 166632,
+      "media_size_human": "162.73 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373404_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373404_photo.jpg",
+      "media_local_path": "media/IranintlTV_373405_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373405_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750451+00:00"
+      "archived_at": "2026-12-28T10:50:37.715693+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": "media/satlastnews_76968_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76968_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181315+00:00"
+      "archived_at": "2026-12-28T10:50:38.027074+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": "media/Mellig_124522_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124522_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580698+00:00"
+      "archived_at": "2026-12-28T10:50:38.338352+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,25 +829,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.345018+00:00"
+      "archived_at": "2026-12-28T10:50:37.338896+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373403,
-      "message_link": "https://t.me/IranintlTV/373403",
-      "text": "رضا طالبی، روزنامه‌نگار، با اشاره به حمله آمریکا به تاسیسات نظامی کوبا به دستور دونالد ترامپ گفت هنوز مشخص نیست هدف واشینگتن وادار کردن هاوانا به امتیازدهی از موضع ضعف است یا اهداف سیاسی دیگری را دنبال می‌کند.\n\nاو با اشاره به احتمال تداوم فشارهای اقتصادی و سیاسی آمریکا علیه کوبا گفت در شرایط فعلی احتمال تشدید تنش‌های نظامی اندک است و بعید به نظر می‌رسد روسیه و چین در این رویارویی مداخله کنند.\n@iranintltv",
+      "message_id": 373404,
+      "message_link": "https://t.me/IranintlTV/373404",
+      "text": "🔻فدراسیون فوتبال استرالیا اعلام کرد تونی پاپوویچ برای پذیرش یک پیشنهاد در فوتبال باشگاهی، از سرمربیگری تیم ملی این کشور کناره‌گیری کرده است. تعویق جام ملت‌های آسیا نیز در تصمیم او نقش داشت.\n\n🔹پاپوویچ در بیانیه خداحافظی خود گفت: «هدایت تیم ملی استرالیا بزرگ‌ترین افتخار دوران مربیگری من بود. این مسئولیت برای من و خانواده‌ام امتیازی بزرگ به شمار می‌رفت و هیچ‌گاه آن را عادی تلقی نکردم.»\n\n🔹او گفت: «تصمیم به جدایی بسیار دشوار بود و مدت‌ها درباره آن فکر کردم. در این مقطع باید در خاورمیانه برای نخستین مسابقه خود در جام ملت‌های آسیا آماده می‌شدیم و تمام تمرکزمان بر قهرمانی در این رقابت‌ها بود.»\n\n🔹پاپوویچ در شهریور ۱۴۰۳ هدایت تیم ملی استرالیا را بر عهده گرفت و این تیم را به مرحله یک‌شانزدهم نهایی جام جهانی ۲۰۲۶ رساند.\n\n🔹او در پایان گفت: «از زمان آغاز کارم، تصمیم‌هایی در راستای منافع کوتاه‌مدت و بلندمدت تیم ملی و فوتبال استرالیا گرفتم. با افتخار به پیشرفت‌های داخل و خارج از زمین این سمت را ترک می‌کنم و معتقدم استرالیا اکنون در جایگاه بهتری قرار دارد.»\n\n@iranintltvsport",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "12:52:50",
-      "gregorian_utc": "2026-12-28T09:22:50+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2835148,
-      "media_size_human": "2.70 MB",
+      "tehran_time": "13:01:06",
+      "gregorian_utc": "2026-12-28T09:31:06+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 163919,
+      "media_size_human": "160.08 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373403_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373403_video.mp4",
+      "media_local_path": "media/IranintlTV_373404_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373404_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750544+00:00"
+      "archived_at": "2026-12-28T10:50:37.715889+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": "media/satlastnews_76967_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76967_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181367+00:00"
+      "archived_at": "2026-12-28T10:50:38.027105+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": "media/Mellig_124521_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124521_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580738+00:00"
+      "archived_at": "2026-12-28T10:50:38.338373+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,25 +901,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.345045+00:00"
+      "archived_at": "2026-12-28T10:50:37.338914+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373402,
-      "message_link": "https://t.me/IranintlTV/373402",
-      "text": "شماری از مخاطبان ایران‌اینترنشنال از تشدید آلودگی هوا در شهرهای مختلف و بروز سرفه، تهوع و مشکلات تنفسی خبر داده‌اند.\nلیلا سعادتی، عضو تحریریه ایران‌اینترنشنال، وضعیت آلودگی هوا و فعالیت مدارس در مناطق درگیر را بررسی می‌کند.\n@iranintltv",
+      "message_id": 373403,
+      "message_link": "https://t.me/IranintlTV/373403",
+      "text": "رضا طالبی، روزنامه‌نگار، با اشاره به حمله آمریکا به تاسیسات نظامی کوبا به دستور دونالد ترامپ گفت هنوز مشخص نیست هدف واشینگتن وادار کردن هاوانا به امتیازدهی از موضع ضعف است یا اهداف سیاسی دیگری را دنبال می‌کند.\n\nاو با اشاره به احتمال تداوم فشارهای اقتصادی و سیاسی آمریکا علیه کوبا گفت در شرایط فعلی احتمال تشدید تنش‌های نظامی اندک است و بعید به نظر می‌رسد روسیه و چین در این رویارویی مداخله کنند.\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "12:49:37",
-      "gregorian_utc": "2026-12-28T09:19:37+00:00",
+      "tehran_time": "12:52:50",
+      "gregorian_utc": "2026-12-28T09:22:50+00:00",
       "media_type": "video",
-      "media_size_bytes": 3050834,
-      "media_size_human": "2.91 MB",
+      "media_size_bytes": 2835148,
+      "media_size_human": "2.70 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373402_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373402_video.mp4",
+      "media_local_path": "media/IranintlTV_373403_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373403_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750613+00:00"
+      "archived_at": "2026-12-28T10:50:37.715998+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": "media/satlastnews_76960_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76960_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181404+00:00"
+      "archived_at": "2026-12-28T10:50:38.027126+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": "media/Mellig_124520_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124520_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580800+00:00"
+      "archived_at": "2026-12-28T10:50:38.338410+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,25 +973,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.345073+00:00"
+      "archived_at": "2026-12-28T10:50:37.338933+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373401,
-      "message_link": "https://t.me/IranintlTV/373401",
-      "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، دوشنبه هفتم دی گفت: «ارتش حمله‌ای دقیق به یک تاسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی در بندر هاوانا، پایتخت کوبا، انجام داده است.» ترامپ افزود: «این تاسیسات برای ساخت پهپادهای تهاجمی مورد استفاده قرار می‌گرفتند.» او در پیامی در شبکه اجتماعی تروث سوشال، این عملیات را «کاملاً موفقیت‌آمیز» توصیف کرد و گفت: «برنامه تولید پهپادها و موشک‌های تهاجمی کوبا هدف قرار گرفته است.»\n@iranintltv",
+      "message_id": 373402,
+      "message_link": "https://t.me/IranintlTV/373402",
+      "text": "شماری از مخاطبان ایران‌اینترنشنال از تشدید آلودگی هوا در شهرهای مختلف و بروز سرفه، تهوع و مشکلات تنفسی خبر داده‌اند.\nلیلا سعادتی، عضو تحریریه ایران‌اینترنشنال، وضعیت آلودگی هوا و فعالیت مدارس در مناطق درگیر را بررسی می‌کند.\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "12:44:23",
-      "gregorian_utc": "2026-12-28T09:14:23+00:00",
+      "tehran_time": "12:49:37",
+      "gregorian_utc": "2026-12-28T09:19:37+00:00",
       "media_type": "video",
-      "media_size_bytes": 783786,
-      "media_size_human": "765.42 KB",
+      "media_size_bytes": 3050834,
+      "media_size_human": "2.91 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373401_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373401_video.mp4",
+      "media_local_path": "media/IranintlTV_373402_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373402_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750720+00:00"
+      "archived_at": "2026-12-28T10:50:37.716055+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": "media/satlastnews_76959_document.bin",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76959_document.bin",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181502+00:00"
+      "archived_at": "2026-12-28T10:50:38.027200+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": "media/Mellig_124519_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124519_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580854+00:00"
+      "archived_at": "2026-12-28T10:50:38.338438+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,25 +1045,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-28T10:40:42.345097+00:00"
+      "archived_at": "2026-12-28T10:50:37.338965+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 373400,
-      "message_link": "https://t.me/IranintlTV/373400",
-      "text": "شاهزاده رضا پهلوی دوشنبه هفتم دی در پیامی به مناسبت نخستین سالگرد آغاز «انقلاب شیر و خورشید»، روزهای ۱۸ و ۱۹ دی را «روزهای اعتصاب و عدم همکاری» اعلام کرد. او تاکید کرد این اعتصاب «به معنای سکوت و خانه‌نشینی نیست» و از مردم خواست در هر دو روز ساعت ۲۰ با شعار دادن، اعتراض‌های خلاقانه و روشن کردن شمع، یاد معترضان کشته‌شده را گرامی بدارند.\n\nشاهزاده رضا پهلوی همچنین خواست مردم با گلباران محل کشته شدن معترضان و نصب تصاویر آنان، یادشان را زنده نگه دارند و در همه برنامه‌ها حفظ جان و امنیت خود را در اولویت قرار دهند.\n\nاو ۱۸ و ۱۹ دی، برابر با هشتم و نهم ژانویه، را در خارج از کشور «دو روز اقدام جهانی» خواند و خواستار تشکیل زنجیره‌های انسانی با شمع و تصاویر کشته‌شدگان در روز نخست و برگزاری راهپیمایی‌ها و گردهمایی‌های هماهنگ در روز دوم شد.\n\nشاهزاده رضا پهلوی جمهوری اسلامی را مسئول سرکوب و کشتار معترضان دانست و با اشاره به کشته شدن علی خامنه‌ای، علی لاریجانی و فرماندهان سپاه نوشت مردم اکنون «به پیروزی بر این حکومت و رهبر غایبش بسیار نزدیک‌ترند».\nhttps://iranintl.com/202612280813",
+      "message_id": 373401,
+      "message_link": "https://t.me/IranintlTV/373401",
+      "text": "دونالد ترامپ، رییس‌جمهوری آمریکا، دوشنبه هفتم دی گفت: «ارتش حمله‌ای دقیق به یک تاسیسات نظامی و کارخانه کشتی‌سازی نیروی دریایی در بندر هاوانا، پایتخت کوبا، انجام داده است.» ترامپ افزود: «این تاسیسات برای ساخت پهپادهای تهاجمی مورد استفاده قرار می‌گرفتند.» او در پیامی در شبکه اجتماعی تروث سوشال، این عملیات را «کاملاً موفقیت‌آمیز» توصیف کرد و گفت: «برنامه تولید پهپادها و موشک‌های تهاجمی کوبا هدف قرار گرفته است.»\n@iranintltv",
       "shamsi_date": "1405/10/07",
-      "tehran_time": "12:41:17",
-      "gregorian_utc": "2026-12-28T09:11:17+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 134105,
-      "media_size_human": "130.96 KB",
+      "tehran_time": "12:44:23",
+      "gregorian_utc": "2026-12-28T09:14:23+00:00",
+      "media_type": "video",
+      "media_size_bytes": 783786,
+      "media_size_human": "765.42 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_373400_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373400_photo.jpg",
+      "media_local_path": "media/IranintlTV_373401_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373401_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:42.750955+00:00"
+      "archived_at": "2026-12-28T10:50:37.716248+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": "media/satlastnews_76958_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76958_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.181691+00:00"
+      "archived_at": "2026-12-28T10:50:38.027329+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124518_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124518_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-28T10:40:43.580893+00:00"
+      "archived_at": "2026-12-28T10:50:38.338464+00:00"
     }
   ]
 }
