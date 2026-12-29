@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:12:57.004196+00:00",
-  "shamsi_generated": "1405/10/08 22:12:57 تهران",
+  "generated_at": "2026-12-29T22:23:22.140048+00:00",
+  "shamsi_generated": "1405/10/08 22:23:22 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -24,12 +24,12 @@
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16966,
-      "message_link": "https://t.me/zedTV/16966",
-      "text": "طنین شعارهای «مرگ بر دیکتاتور» و «پهلوی برمی‌گردد» در فضای سیاسی؛\nتأکید بر مرگ دیکتاتور و حتمی بودن بازگشت پادشاهی پهلوی به ایران.",
+      "message_id": 16968,
+      "message_link": "https://t.me/zedTV/16968",
+      "text": "کانال ۱۴ اسرائیل: حمله آمریکا به تأسیسات جمهوری اسلامی در کوبا.\nانهدام سامانه تروریستی رژیم برای سوءقصد به جان دونالد ترامپ.\nافشای ابعاد جدید توطئه‌های برون‌مرزی تهران توسط منابع امنیتی.",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "00:44:06",
-      "gregorian_utc": "2026-12-29T21:14:06+00:00",
+      "tehran_time": "01:44:58",
+      "gregorian_utc": "2026-12-29T22:14:58+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -37,7 +37,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958083+00:00"
+      "archived_at": "2026-12-29T22:20:43.347363+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -55,7 +55,7 @@
       "media_local_path": "media/IranintlTV_373659_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373659_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.205918+00:00"
+      "archived_at": "2026-12-29T22:20:43.655789+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,35 +73,35 @@
       "media_local_path": "media/satlastnews_76993_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76993_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.521908+00:00"
+      "archived_at": "2026-12-29T22:20:44.002868+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124601,
-      "message_link": "https://t.me/Mellig/124601",
-      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:🔤🔤🔤\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب 🖥🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi/streams",
-      "shamsi_date": "1405/10/08",
-      "tehran_time": "22:37:34",
-      "gregorian_utc": "2026-12-29T19:07:34+00:00",
-      "media_type": "webpage",
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-29T22:10:43.762161+00:00"
+      "message_id": 124602,
+      "message_link": "https://t.me/Mellig/124602",
+      "text": "انفجار در افسریه تهران و قطع برق در پیروزی",
+      "shamsi_date": "1405/10/09",
+      "tehran_time": "01:45:22",
+      "gregorian_utc": "2026-12-29T22:15:22+00:00",
+      "media_type": "video",
+      "media_size_bytes": 7974424,
+      "media_size_human": "7.61 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124602_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124602_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:44.315873+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16965,
-      "message_link": "https://t.me/zedTV/16965",
-      "text": "نشست اضطراری مشاور امنیت ملی اسرائیل و معاون اول ترامپ.\nرایزنی‌های فشرده درباره آغاز جنگ با جمهوری اسلامی.\nهماهنگی‌های راهبردی برای عملیات نظامی علیه رژیم در جریان است.",
+      "message_id": 16967,
+      "message_link": "https://t.me/zedTV/16967",
+      "text": "رویترز: افزایش ارسال سلاح و بودجه توسط جمهوری اسلامی برای کتائب حزب‌الله عراق.\nتداوم غارت دارایی‌های مردم ایران برای حمایت از گروه‌های شبه‌نظامی.\nگسترش دامنه مداخلات مالی و نظامی رژیم در منطقه.",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "00:30:09",
-      "gregorian_utc": "2026-12-29T21:00:09+00:00",
+      "tehran_time": "01:44:32",
+      "gregorian_utc": "2026-12-29T22:14:32+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -109,7 +109,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958138+00:00"
+      "archived_at": "2026-12-29T22:20:43.347408+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,7 +127,7 @@
       "media_local_path": "media/IranintlTV_373658_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373658_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.206006+00:00"
+      "archived_at": "2026-12-29T22:20:43.655854+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,35 +145,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.521949+00:00"
+      "archived_at": "2026-12-29T22:20:44.002903+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124600,
-      "message_link": "https://t.me/Mellig/124600",
-      "text": "🔴 #خبر_فوری\nعملیات موساد در قلب جنوب بیروت،\nانفجار این هفته در ضاحیه بیروت،\nناشی از دستکاری در تسلیحاتِ یک مرکز ساخت پهپاد متعلق به حزب‌الله بوده است که منجر به کشته شدن 4 عضو حزب‌الله نیز شد و یک مرکز تولید پهپاد بزرگ زیر زمینی حزب‌الله را کاملا منهدم کرد",
+      "message_id": 124601,
+      "message_link": "https://t.me/Mellig/124601",
+      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:🔤🔤🔤\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب 🖥🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi/streams",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "21:34:29",
-      "gregorian_utc": "2026-12-29T18:04:29+00:00",
-      "media_type": null,
+      "tehran_time": "22:37:34",
+      "gregorian_utc": "2026-12-29T19:07:34+00:00",
+      "media_type": "webpage",
       "media_size_bytes": 0,
       "media_size_human": null,
       "media_downloaded": false,
       "media_local_path": null,
       "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.762237+00:00"
+      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
+      "archived_at": "2026-12-29T22:20:44.316020+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16964,
-      "message_link": "https://t.me/zedTV/16964",
-      "text": "گسترش کارزار «سه‌شنبه‌های نه به اعدام» به ۶۸ زندان در سراسر کشور.\nهشدار نسبت به وخامت وضعیت جسمانی مهرداد بختیاری و آرمان مردانی در زندان‌های کرج و کامیاران.\nتداوم ایستادگی و اعتراض زندانیان علیه احکام اعدام رژیم.",
-      "shamsi_date": "1405/10/08",
-      "tehran_time": "22:34:43",
-      "gregorian_utc": "2026-12-29T19:04:43+00:00",
+      "message_id": 16966,
+      "message_link": "https://t.me/zedTV/16966",
+      "text": "طنین شعارهای «مرگ بر دیکتاتور» و «پهلوی برمی‌گردد» در فضای سیاسی؛\nتأکید بر مرگ دیکتاتور و حتمی بودن بازگشت پادشاهی پهلوی به ایران.",
+      "shamsi_date": "1405/10/09",
+      "tehran_time": "00:44:06",
+      "gregorian_utc": "2026-12-29T21:14:06+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -181,7 +181,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958174+00:00"
+      "archived_at": "2026-12-29T22:20:43.347436+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,7 +199,7 @@
       "media_local_path": "media/IranintlTV_373657_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373657_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.206053+00:00"
+      "archived_at": "2026-12-29T22:20:43.655888+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,35 +217,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.522203+00:00"
+      "archived_at": "2026-12-29T22:20:44.003140+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124599,
-      "message_link": "https://t.me/Mellig/124599",
-      "text": "اعلام برائت سعید قاسمی نژاد از مساله روبان و همایش میلان.....چند روز دیگه کلا میگه من اصلا شاهزاده رضا پهلوی رو هم نمیشناسم....\n\nما پیرزاده و گلستان ها دیدیم عزیزان ...وقتی میگفتیم کسی گوش نمیکرد",
+      "message_id": 124600,
+      "message_link": "https://t.me/Mellig/124600",
+      "text": "🔴 #خبر_فوری\nعملیات موساد در قلب جنوب بیروت،\nانفجار این هفته در ضاحیه بیروت،\nناشی از دستکاری در تسلیحاتِ یک مرکز ساخت پهپاد متعلق به حزب‌الله بوده است که منجر به کشته شدن 4 عضو حزب‌الله نیز شد و یک مرکز تولید پهپاد بزرگ زیر زمینی حزب‌الله را کاملا منهدم کرد",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "20:11:47",
-      "gregorian_utc": "2026-12-29T16:41:47+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 89448,
-      "media_size_human": "87.35 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124599_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124599_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762295+00:00"
-    },
-    {
-      "channel_name": "ZED TV - ضد تی وی",
-      "channel_username": "zedTV",
-      "message_id": 16963,
-      "message_link": "https://t.me/zedTV/16963",
-      "text": "غیرحضوری شدن مدارس ابتدایی تهران در پی تشدید بحران آلودگی هوا.\nانتقاد از رویکرد گزینشی در تعطیلی‌ها و نادیده گرفتن سلامت دانش‌آموزان سایر مقاطع.\nتداوم ناتوانی در مدیریت بحران زیست‌محیطی و تأمین امنیت سلامت شهروندان.",
-      "shamsi_date": "1405/10/08",
-      "tehran_time": "21:57:20",
-      "gregorian_utc": "2026-12-29T18:27:20+00:00",
+      "tehran_time": "21:34:29",
+      "gregorian_utc": "2026-12-29T18:04:29+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -253,7 +235,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958209+00:00"
+      "archived_at": "2026-12-29T22:20:44.316084+00:00"
+    },
+    {
+      "channel_name": "ZED TV - ضد تی وی",
+      "channel_username": "zedTV",
+      "message_id": 16965,
+      "message_link": "https://t.me/zedTV/16965",
+      "text": "نشست اضطراری مشاور امنیت ملی اسرائیل و معاون اول ترامپ.\nرایزنی‌های فشرده درباره آغاز جنگ با جمهوری اسلامی.\nهماهنگی‌های راهبردی برای عملیات نظامی علیه رژیم در جریان است.",
+      "shamsi_date": "1405/10/09",
+      "tehran_time": "00:30:09",
+      "gregorian_utc": "2026-12-29T21:00:09+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:43.347471+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,7 +271,7 @@
       "media_local_path": "media/IranintlTV_373656_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373656_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.206135+00:00"
+      "archived_at": "2026-12-29T22:20:43.655950+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,35 +289,35 @@
       "media_local_path": "media/satlastnews_76990_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76990_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522281+00:00"
+      "archived_at": "2026-12-29T22:20:44.003205+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124598,
-      "message_link": "https://t.me/Mellig/124598",
-      "text": "🔴 #خبر_فوری\nنماینده آمریکا در سازمان ملل:\nکوبا با حمایت ایران سلاح‌های تهاجمی انباشته است.",
+      "message_id": 124599,
+      "message_link": "https://t.me/Mellig/124599",
+      "text": "اعلام برائت سعید قاسمی نژاد از مساله روبان و همایش میلان.....چند روز دیگه کلا میگه من اصلا شاهزاده رضا پهلوی رو هم نمیشناسم....\n\nما پیرزاده و گلستان ها دیدیم عزیزان ...وقتی میگفتیم کسی گوش نمیکرد",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "20:07:05",
-      "gregorian_utc": "2026-12-29T16:37:05+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.762344+00:00"
+      "tehran_time": "20:11:47",
+      "gregorian_utc": "2026-12-29T16:41:47+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 89448,
+      "media_size_human": "87.35 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124599_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124599_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:44.316127+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16962,
-      "message_link": "https://t.me/zedTV/16962",
-      "text": "فساد سیستماتیک در دانشگاه علوم پزشکی گیلان؛ افشای باج‌گیری مدیریتی و دریافت رشوه‌هایی از برنج و ماهی تا مودم.\nسوءاستفاده از نفوذ امنیتی برای سرکوب شخصی و بحران عمدی که دانشجویان را به مرز خودکشی کشانده است.\nرانت‌خواری آموزشی برای فرزندان خواص و ثبت‌نام دستی هزاران دانشجو در سایه فروپاشی اداری.",
+      "message_id": 16964,
+      "message_link": "https://t.me/zedTV/16964",
+      "text": "گسترش کارزار «سه‌شنبه‌های نه به اعدام» به ۶۸ زندان در سراسر کشور.\nهشدار نسبت به وخامت وضعیت جسمانی مهرداد بختیاری و آرمان مردانی در زندان‌های کرج و کامیاران.\nتداوم ایستادگی و اعتراض زندانیان علیه احکام اعدام رژیم.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "21:42:37",
-      "gregorian_utc": "2026-12-29T18:12:37+00:00",
+      "tehran_time": "22:34:43",
+      "gregorian_utc": "2026-12-29T19:04:43+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -325,7 +325,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958241+00:00"
+      "archived_at": "2026-12-29T22:20:43.347496+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,7 +343,7 @@
       "media_local_path": "media/IranintlTV_373655_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373655_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.206182+00:00"
+      "archived_at": "2026-12-29T22:20:43.655987+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,35 +361,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.522508+00:00"
+      "archived_at": "2026-12-29T22:20:44.003394+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124597,
-      "message_link": "https://t.me/Mellig/124597",
-      "text": "«جاوید شاه »تا همین سال پیش شعار اتحاد ملت ایران بود ولی بعد از آن تبدیل به آب توبه شد که هر کسی خواست خودش را درون هواداران پادشاهی جا بدهد از آن استفاده کرد. \nدر سال گذشته شاهد انبوهی بلاگر و  چهره‌های بدنامی بودیم که با این شعار به میان هواداران پادشاهی آمدند  بزرگترین ضربه‌ها را زدند و اتفاقاً نور چشمی هم شدند. آنها در بالای مجلس نشانده شدند از آنها مصاحبه‌ها شد و در آخر با یکی دو جفتک به پادشاهی ایران، زمین مبارزات را بوسیدند و رفتند. باشد که عبرت بگیریم و بگیرند.\n\nhttps://x.com/mobarez_nastooh/status/2137917294747558377",
+      "message_id": 124598,
+      "message_link": "https://t.me/Mellig/124598",
+      "text": "🔴 #خبر_فوری\nنماینده آمریکا در سازمان ملل:\nکوبا با حمایت ایران سلاح‌های تهاجمی انباشته است.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "19:06:14",
-      "gregorian_utc": "2026-12-29T15:36:14+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 117540,
-      "media_size_human": "114.79 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124597_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124597_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762437+00:00"
-    },
-    {
-      "channel_name": "ZED TV - ضد تی وی",
-      "channel_username": "zedTV",
-      "message_id": 16961,
-      "message_link": "https://t.me/zedTV/16961",
-      "text": "سازمان بازرسی کل کشور مدعی رسیدگی به گرانی پیاز و گوجه‌فرنگی شد.\nادعای مقامات در حل بحران قیمت کالاهای اساسی.\nواکنش‌های طعنه‌آمیز به عملکرد رژیم در مدیریت بازار.",
-      "shamsi_date": "1405/10/08",
-      "tehran_time": "21:41:30",
-      "gregorian_utc": "2026-12-29T18:11:30+00:00",
+      "tehran_time": "20:07:05",
+      "gregorian_utc": "2026-12-29T16:37:05+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -397,7 +379,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958273+00:00"
+      "archived_at": "2026-12-29T22:20:44.316165+00:00"
+    },
+    {
+      "channel_name": "ZED TV - ضد تی وی",
+      "channel_username": "zedTV",
+      "message_id": 16963,
+      "message_link": "https://t.me/zedTV/16963",
+      "text": "غیرحضوری شدن مدارس ابتدایی تهران در پی تشدید بحران آلودگی هوا.\nانتقاد از رویکرد گزینشی در تعطیلی‌ها و نادیده گرفتن سلامت دانش‌آموزان سایر مقاطع.\nتداوم ناتوانی در مدیریت بحران زیست‌محیطی و تأمین امنیت سلامت شهروندان.",
+      "shamsi_date": "1405/10/08",
+      "tehran_time": "21:57:20",
+      "gregorian_utc": "2026-12-29T18:27:20+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:43.347524+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_373654_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373654_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.266585+00:00"
+      "archived_at": "2026-12-29T22:20:43.668399+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,35 +433,35 @@
       "media_local_path": "media/satlastnews_76988_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76988_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522554+00:00"
+      "archived_at": "2026-12-29T22:20:44.003430+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124596,
-      "message_link": "https://t.me/Mellig/124596",
-      "text": "🔴 #خبر_فوری\nطبق گزارش ها نتانیاهو در اقدامی بی سابقه از ترک اقامتگاه نخست وزیری در اورشلیم، خودداری میکند",
+      "message_id": 124597,
+      "message_link": "https://t.me/Mellig/124597",
+      "text": "«جاوید شاه »تا همین سال پیش شعار اتحاد ملت ایران بود ولی بعد از آن تبدیل به آب توبه شد که هر کسی خواست خودش را درون هواداران پادشاهی جا بدهد از آن استفاده کرد. \nدر سال گذشته شاهد انبوهی بلاگر و  چهره‌های بدنامی بودیم که با این شعار به میان هواداران پادشاهی آمدند  بزرگترین ضربه‌ها را زدند و اتفاقاً نور چشمی هم شدند. آنها در بالای مجلس نشانده شدند از آنها مصاحبه‌ها شد و در آخر با یکی دو جفتک به پادشاهی ایران، زمین مبارزات را بوسیدند و رفتند. باشد که عبرت بگیریم و بگیرند.\n\nhttps://x.com/mobarez_nastooh/status/2137917294747558377",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "18:35:46",
-      "gregorian_utc": "2026-12-29T15:05:46+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.762486+00:00"
+      "tehran_time": "19:06:14",
+      "gregorian_utc": "2026-12-29T15:36:14+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 117540,
+      "media_size_human": "114.79 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124597_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124597_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:44.316246+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16960,
-      "message_link": "https://t.me/zedTV/16960",
-      "text": "انتشار اثر جدید حامد فرد با عنوان «۱۸-۱۹» در ستایش جان‌باختگان راه آزادی.\nاین ترانه یادبود قهرمانان خیزش‌های مردمی و آرزوهای ناتمام آنان است.\nگرامیداشت خاطره شهیدان میهن در سالگرد اعتراضات سراسری.",
+      "message_id": 16962,
+      "message_link": "https://t.me/zedTV/16962",
+      "text": "فساد سیستماتیک در دانشگاه علوم پزشکی گیلان؛ افشای باج‌گیری مدیریتی و دریافت رشوه‌هایی از برنج و ماهی تا مودم.\nسوءاستفاده از نفوذ امنیتی برای سرکوب شخصی و بحران عمدی که دانشجویان را به مرز خودکشی کشانده است.\nرانت‌خواری آموزشی برای فرزندان خواص و ثبت‌نام دستی هزاران دانشجو در سایه فروپاشی اداری.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "21:26:14",
-      "gregorian_utc": "2026-12-29T17:56:14+00:00",
+      "tehran_time": "21:42:37",
+      "gregorian_utc": "2026-12-29T18:12:37+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -469,7 +469,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958300+00:00"
+      "archived_at": "2026-12-29T22:20:43.347544+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_373653_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373653_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.266683+00:00"
+      "archived_at": "2026-12-29T22:20:43.668537+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,17 +505,17 @@
       "media_local_path": "media/satlastnews_76987_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76987_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522615+00:00"
+      "archived_at": "2026-12-29T22:20:44.003479+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124595,
-      "message_link": "https://t.me/Mellig/124595",
-      "text": "🔴 ناصر همتی رئیس بانک مرکزی:\n\nمردم بیایید هر چی دلار دارید رو بزارید تو بانک بعد من قول میدم اصل پول و سودش رو دلاری پس بگیرید(سالی ۵ درصد به صورت دلاری).\nباز نقشه کشیدن واسه پول ملت😄\n\n@Mellig",
+      "message_id": 124596,
+      "message_link": "https://t.me/Mellig/124596",
+      "text": "🔴 #خبر_فوری\nطبق گزارش ها نتانیاهو در اقدامی بی سابقه از ترک اقامتگاه نخست وزیری در اورشلیم، خودداری میکند",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "18:02:10",
-      "gregorian_utc": "2026-12-29T14:32:10+00:00",
+      "tehran_time": "18:35:46",
+      "gregorian_utc": "2026-12-29T15:05:46+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -523,17 +523,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.762546+00:00"
+      "archived_at": "2026-12-29T22:20:44.316283+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16959,
-      "message_link": "https://t.me/zedTV/16959",
-      "text": "🔹 افزایش چشمگیر مخالفان مذاکره با آمریکا در هسته اصلی قدرت جمهوری اسلامی.\n🔹 تشدید اختلافات درونی و تعمیق شکاف در بدنه حاکمیت.\n🔹 تداوم بحران تصمیم‌گیری در لایه‌های بالای نظام.",
+      "message_id": 16961,
+      "message_link": "https://t.me/zedTV/16961",
+      "text": "سازمان بازرسی کل کشور مدعی رسیدگی به گرانی پیاز و گوجه‌فرنگی شد.\nادعای مقامات در حل بحران قیمت کالاهای اساسی.\nواکنش‌های طعنه‌آمیز به عملکرد رژیم در مدیریت بازار.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "21:26:08",
-      "gregorian_utc": "2026-12-29T17:56:08+00:00",
+      "tehran_time": "21:41:30",
+      "gregorian_utc": "2026-12-29T18:11:30+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958343+00:00"
+      "archived_at": "2026-12-29T22:20:43.347607+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_373652_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373652_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.266795+00:00"
+      "archived_at": "2026-12-29T22:20:43.668668+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,35 +577,17 @@
       "media_local_path": "media/satlastnews_76986_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76986_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522654+00:00"
+      "archived_at": "2026-12-29T22:20:44.003508+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124594,
-      "message_link": "https://t.me/Mellig/124594",
-      "text": "این کوبا همچین علیه اسلام نیست. در تحقیقی که دیشب در برنامه زنده  انجام دادیم متوجه شدیم کوبا از سال 2003 دکل های پارازیت جمهوری اسلامی رو داخلش گذاشته بوده و بر روی شبکه های ماهواره ای پارازیت مینداخته. همکار و همیار جمهوری اسلامی در خفه کردن صدای منتقدین به جمهوری اسلامی\n\nhttps://x.com/mobarez_nastooh/status/2137895763204325671?2A=Y5oynecdacITHxsUeFs&s=19",
+      "message_id": 124595,
+      "message_link": "https://t.me/Mellig/124595",
+      "text": "🔴 ناصر همتی رئیس بانک مرکزی:\n\nمردم بیایید هر چی دلار دارید رو بزارید تو بانک بعد من قول میدم اصل پول و سودش رو دلاری پس بگیرید(سالی ۵ درصد به صورت دلاری).\nباز نقشه کشیدن واسه پول ملت😄\n\n@Mellig",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "17:56:06",
-      "gregorian_utc": "2026-12-29T14:26:06+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 113410,
-      "media_size_human": "110.75 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124594_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124594_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762625+00:00"
-    },
-    {
-      "channel_name": "ZED TV - ضد تی وی",
-      "channel_username": "zedTV",
-      "message_id": 16958,
-      "message_link": "https://t.me/zedTV/16958",
-      "text": "شکست سفر عامری به تهران همزمان با تشکیل شبکه‌های مخفی رژیم در عراق؛\nتلاش نافرجام جمهوری اسلامی برای تثبیت نفوذ از طریق گروه‌های زیرزمینی؛\nگسترش فعالیت‌های پنهان تهران در خاک عراق برای جبران ناکامی‌های دیپلماتیک.",
-      "shamsi_date": "1405/10/08",
-      "tehran_time": "19:14:44",
-      "gregorian_utc": "2026-12-29T15:44:44+00:00",
+      "tehran_time": "18:02:10",
+      "gregorian_utc": "2026-12-29T14:32:10+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -613,7 +595,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958372+00:00"
+      "archived_at": "2026-12-29T22:20:44.316328+00:00"
+    },
+    {
+      "channel_name": "ZED TV - ضد تی وی",
+      "channel_username": "zedTV",
+      "message_id": 16960,
+      "message_link": "https://t.me/zedTV/16960",
+      "text": "انتشار اثر جدید حامد فرد با عنوان «۱۸-۱۹» در ستایش جان‌باختگان راه آزادی.\nاین ترانه یادبود قهرمانان خیزش‌های مردمی و آرزوهای ناتمام آنان است.\nگرامیداشت خاطره شهیدان میهن در سالگرد اعتراضات سراسری.",
+      "shamsi_date": "1405/10/08",
+      "tehran_time": "21:26:14",
+      "gregorian_utc": "2026-12-29T17:56:14+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:43.347654+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_373651_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373651_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.266902+00:00"
+      "archived_at": "2026-12-29T22:20:43.668763+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,35 +649,35 @@
       "media_local_path": "media/satlastnews_76985_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76985_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522767+00:00"
+      "archived_at": "2026-12-29T22:20:44.003619+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124593,
-      "message_link": "https://t.me/Mellig/124593",
-      "text": "🔴 #خبر_فوری\nوزیر جنگ آمریکا مدعی شد:\nاگر مذاکره به توافق نرسد،\nاقدام نظامی می‌کنیم؛\nایران و کوبا این پیام را جدی بگیرند.",
+      "message_id": 124594,
+      "message_link": "https://t.me/Mellig/124594",
+      "text": "این کوبا همچین علیه اسلام نیست. در تحقیقی که دیشب در برنامه زنده  انجام دادیم متوجه شدیم کوبا از سال 2003 دکل های پارازیت جمهوری اسلامی رو داخلش گذاشته بوده و بر روی شبکه های ماهواره ای پارازیت مینداخته. همکار و همیار جمهوری اسلامی در خفه کردن صدای منتقدین به جمهوری اسلامی\n\nhttps://x.com/mobarez_nastooh/status/2137895763204325671?2A=Y5oynecdacITHxsUeFs&s=19",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "16:08:13",
-      "gregorian_utc": "2026-12-29T12:38:13+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:43.762675+00:00"
+      "tehran_time": "17:56:06",
+      "gregorian_utc": "2026-12-29T14:26:06+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 113410,
+      "media_size_human": "110.75 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124594_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124594_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:44.316393+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16957,
-      "message_link": "https://t.me/zedTV/16957",
-      "text": "اختصاص بودجه ۲۵ برابری برای توسعه اینترنت داخلی نسبت به شبکه جهانی.\nسهم ناچیز ۸۱ میلیارد تومانی اینترنت بین‌الملل در برابر بودجه ۲ هزار میلیاردی شبکه ملی.\nگام بلند رژیم برای تشدید انسداد دیجیتال و قطع ارتباط شهروندان با جهان.",
+      "message_id": 16959,
+      "message_link": "https://t.me/zedTV/16959",
+      "text": "🔹 افزایش چشمگیر مخالفان مذاکره با آمریکا در هسته اصلی قدرت جمهوری اسلامی.\n🔹 تشدید اختلافات درونی و تعمیق شکاف در بدنه حاکمیت.\n🔹 تداوم بحران تصمیم‌گیری در لایه‌های بالای نظام.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "16:52:48",
-      "gregorian_utc": "2026-12-29T13:22:48+00:00",
+      "tehran_time": "21:26:08",
+      "gregorian_utc": "2026-12-29T17:56:08+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958399+00:00"
+      "archived_at": "2026-12-29T22:20:43.347675+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_373650_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373650_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.266974+00:00"
+      "archived_at": "2026-12-29T22:20:43.668823+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,43 +721,43 @@
       "media_local_path": "media/satlastnews_76981_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76981_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.522970+00:00"
+      "archived_at": "2026-12-29T22:20:44.003790+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124592,
-      "message_link": "https://t.me/Mellig/124592",
-      "text": "",
+      "message_id": 124593,
+      "message_link": "https://t.me/Mellig/124593",
+      "text": "🔴 #خبر_فوری\nوزیر جنگ آمریکا مدعی شد:\nاگر مذاکره به توافق نرسد،\nاقدام نظامی می‌کنیم؛\nایران و کوبا این پیام را جدی بگیرند.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "13:20:17",
-      "gregorian_utc": "2026-12-29T09:50:17+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 106371,
-      "media_size_human": "103.88 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124592_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124592_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762715+00:00"
+      "tehran_time": "16:08:13",
+      "gregorian_utc": "2026-12-29T12:38:13+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:44.316431+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16956,
-      "message_link": "https://t.me/zedTV/16956",
-      "text": "♦️ مایک والتز: عزم رئیس‌جمهور برای پایان دادن به بحران ۵۰ ساله ایران در همین دوره ♦️ واشینگتن: برخلاف دولت‌های قبل، حل پرونده ایران به آینده موکول نخواهد شد ♦️ تاکید بر پایان قطعی بحران‌های طولانی‌مدت در اولویت دولت آمریکا",
+      "message_id": 16958,
+      "message_link": "https://t.me/zedTV/16958",
+      "text": "شکست سفر عامری به تهران همزمان با تشکیل شبکه‌های مخفی رژیم در عراق؛\nتلاش نافرجام جمهوری اسلامی برای تثبیت نفوذ از طریق گروه‌های زیرزمینی؛\nگسترش فعالیت‌های پنهان تهران در خاک عراق برای جبران ناکامی‌های دیپلماتیک.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "16:02:18",
-      "gregorian_utc": "2026-12-29T12:32:18+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 23666,
-      "media_size_human": "23.11 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_16956_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16956_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:42.958468+00:00"
+      "tehran_time": "19:14:44",
+      "gregorian_utc": "2026-12-29T15:44:44+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:43.347694+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_373649_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373649_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.267088+00:00"
+      "archived_at": "2026-12-29T22:20:43.668883+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,43 +793,43 @@
       "media_local_path": "media/satlastnews_76980_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76980_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.523066+00:00"
+      "archived_at": "2026-12-29T22:20:44.003853+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124591,
-      "message_link": "https://t.me/Mellig/124591",
-      "text": "🔴 صداوسیما شروع کرده اسم و تصاویر جاویدنامان دی ماه رو به اسم شهدای کودتای آمریکایی-صهیونی منتشر کردن!!!\n\n😞اوج حروم زادگی جمهوری اسلامی را تماشا کنید\n\n@Mellig",
+      "message_id": 124592,
+      "message_link": "https://t.me/Mellig/124592",
+      "text": "",
       "shamsi_date": "1405/10/08",
       "tehran_time": "13:20:17",
       "gregorian_utc": "2026-12-29T09:50:17+00:00",
       "media_type": "photo",
-      "media_size_bytes": 92632,
-      "media_size_human": "90.46 KB",
+      "media_size_bytes": 106371,
+      "media_size_human": "103.88 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124591_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124591_photo.jpg",
+      "media_local_path": "media/Mellig_124592_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124592_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762780+00:00"
+      "archived_at": "2026-12-29T22:20:44.316462+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16955,
-      "message_link": "https://t.me/zedTV/16955",
-      "text": "پارلمان کره جنوبی مأموریت یگان دریایی «چونهه» در نزدیکی تنگه هرمز را تمدید کرد.\nگسترش محدوده عملیاتی نیروهای سئول به سمت آب‌های راهبردی جنوب عمان.\nافزایش فشارهای بین‌المللی برای مشارکت در اقدامات نظامی علیه رژیم جمهوری اسلامی.",
+      "message_id": 16957,
+      "message_link": "https://t.me/zedTV/16957",
+      "text": "اختصاص بودجه ۲۵ برابری برای توسعه اینترنت داخلی نسبت به شبکه جهانی.\nسهم ناچیز ۸۱ میلیارد تومانی اینترنت بین‌الملل در برابر بودجه ۲ هزار میلیاردی شبکه ملی.\nگام بلند رژیم برای تشدید انسداد دیجیتال و قطع ارتباط شهروندان با جهان.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "16:01:26",
-      "gregorian_utc": "2026-12-29T12:31:26+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 51353,
-      "media_size_human": "50.15 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_16955_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16955_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:42.958524+00:00"
+      "tehran_time": "16:52:48",
+      "gregorian_utc": "2026-12-29T13:22:48+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-29T22:20:43.347716+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_373648_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373648_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.267131+00:00"
+      "archived_at": "2026-12-29T22:20:43.668916+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,43 +865,43 @@
       "media_local_path": "media/satlastnews_76979_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76979_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.523263+00:00"
+      "archived_at": "2026-12-29T22:20:44.004015+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124590,
-      "message_link": "https://t.me/Mellig/124590",
-      "text": "خاطره دکتر سکویی از آخوند قاطر سوار \n\nMellig.net",
+      "message_id": 124591,
+      "message_link": "https://t.me/Mellig/124591",
+      "text": "🔴 صداوسیما شروع کرده اسم و تصاویر جاویدنامان دی ماه رو به اسم شهدای کودتای آمریکایی-صهیونی منتشر کردن!!!\n\n😞اوج حروم زادگی جمهوری اسلامی را تماشا کنید\n\n@Mellig",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "12:04:01",
-      "gregorian_utc": "2026-12-29T08:34:01+00:00",
-      "media_type": "video",
-      "media_size_bytes": 11931840,
-      "media_size_human": "11.38 MB",
+      "tehran_time": "13:20:17",
+      "gregorian_utc": "2026-12-29T09:50:17+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 92632,
+      "media_size_human": "90.46 KB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124590_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124590_video.mp4",
+      "media_local_path": "media/Mellig_124591_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124591_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762831+00:00"
+      "archived_at": "2026-12-29T22:20:44.316517+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16954,
-      "message_link": "https://t.me/zedTV/16954",
-      "text": "نیویورک تایمز: جذب صدها متخصص تسلیحات شیمیایی و نیروهای امنیتی سابق سوریه توسط حزب‌الله.\nدستیابی به سلاح‌های سنگین و ایجاد مسیرهای جدید قاچاق پول و تجهیزات توسط تهران از طریق عراق.\nتلاش جمهوری اسلامی برای بازسازی شبکه‌های تدارکاتی در پی محدودیت‌های اعمال شده توسط دولت جدید سوریه.",
+      "message_id": 16956,
+      "message_link": "https://t.me/zedTV/16956",
+      "text": "♦️ مایک والتز: عزم رئیس‌جمهور برای پایان دادن به بحران ۵۰ ساله ایران در همین دوره ♦️ واشینگتن: برخلاف دولت‌های قبل، حل پرونده ایران به آینده موکول نخواهد شد ♦️ تاکید بر پایان قطعی بحران‌های طولانی‌مدت در اولویت دولت آمریکا",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "16:00:36",
-      "gregorian_utc": "2026-12-29T12:30:36+00:00",
+      "tehran_time": "16:02:18",
+      "gregorian_utc": "2026-12-29T12:32:18+00:00",
       "media_type": "photo",
-      "media_size_bytes": 51877,
-      "media_size_human": "50.66 KB",
+      "media_size_bytes": 23666,
+      "media_size_human": "23.11 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_16954_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16954_photo.jpg",
+      "media_local_path": "media/zedTV_16956_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16956_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:42.958567+00:00"
+      "archived_at": "2026-12-29T22:20:43.347786+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_373647_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373647_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.267193+00:00"
+      "archived_at": "2026-12-29T22:20:43.668962+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,43 +937,43 @@
       "media_local_path": "media/satlastnews_76978_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76978_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.523337+00:00"
+      "archived_at": "2026-12-29T22:20:44.004075+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124589,
-      "message_link": "https://t.me/Mellig/124589",
-      "text": "دختر فیدل کاسترو از حمله آمریکا برای آزادی کوبا حمایت می‌کند \n\nولی . . . ولی عرعری میگه نه 😁\n\nMellig.net",
+      "message_id": 124590,
+      "message_link": "https://t.me/Mellig/124590",
+      "text": "خاطره دکتر سکویی از آخوند قاطر سوار \n\nMellig.net",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "11:41:43",
-      "gregorian_utc": "2026-12-29T08:11:43+00:00",
+      "tehran_time": "12:04:01",
+      "gregorian_utc": "2026-12-29T08:34:01+00:00",
       "media_type": "video",
-      "media_size_bytes": 3377682,
-      "media_size_human": "3.22 MB",
+      "media_size_bytes": 11931840,
+      "media_size_human": "11.38 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124589_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124589_video.mp4",
+      "media_local_path": "media/Mellig_124590_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124590_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762895+00:00"
+      "archived_at": "2026-12-29T22:20:44.316554+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16953,
-      "message_link": "https://t.me/zedTV/16953",
-      "text": "♦️ گزارش براندون وایکرت از احتمال تغییر مجدد موضع ترامپ علیه رژیم ایران.\n♦️ احتمال بمباران قریب‌الوقوع تاسیسات هسته‌ای در منطقه «کوه کلنگ».\n♦️ بازگشت تمرکز نظامی واشینگتن به انهدام زیرساخت‌های اتمی جمهوری اسلامی.",
+      "message_id": 16955,
+      "message_link": "https://t.me/zedTV/16955",
+      "text": "پارلمان کره جنوبی مأموریت یگان دریایی «چونهه» در نزدیکی تنگه هرمز را تمدید کرد.\nگسترش محدوده عملیاتی نیروهای سئول به سمت آب‌های راهبردی جنوب عمان.\nافزایش فشارهای بین‌المللی برای مشارکت در اقدامات نظامی علیه رژیم جمهوری اسلامی.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "12:49:58",
-      "gregorian_utc": "2026-12-29T09:19:58+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958593+00:00"
+      "tehran_time": "16:01:26",
+      "gregorian_utc": "2026-12-29T12:31:26+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 51353,
+      "media_size_human": "50.15 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16955_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16955_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:43.347821+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_373646_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373646_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.267322+00:00"
+      "archived_at": "2026-12-29T22:20:43.669106+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,43 +1009,43 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "نوع رسانه پشتیبانی نمی‌شود (نظرسنجی، موقعیت مکانی، مخاطب و...).",
-      "archived_at": "2026-12-29T22:10:43.523366+00:00"
+      "archived_at": "2026-12-29T22:20:44.004099+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124588,
-      "message_link": "https://t.me/Mellig/124588",
-      "text": "۱۵ نوامبر ۱۹۹۹ پرزیدنت ترامپ در نشست ملی کوبایی های ساکن آمریکا گفت\n\nپیشنهادهای زیادی داشتم تا به کوبا بروم و در انجا سرمایه گذاری کنم ولی من همه آنها را رد کرد چون سرمایه گذاری در کوبا یعنی فرستادن سرمایه به دستان دیکتاتور آدمکشی به اسم فیدل کاسترو و تا این رژیم جنایتکار سر کار باشد سرمایه گذاری هم در کار نیست",
+      "message_id": 124589,
+      "message_link": "https://t.me/Mellig/124589",
+      "text": "دختر فیدل کاسترو از حمله آمریکا برای آزادی کوبا حمایت می‌کند \n\nولی . . . ولی عرعری میگه نه 😁\n\nMellig.net",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "11:19:22",
-      "gregorian_utc": "2026-12-29T07:49:22+00:00",
+      "tehran_time": "11:41:43",
+      "gregorian_utc": "2026-12-29T08:11:43+00:00",
       "media_type": "video",
-      "media_size_bytes": 4627099,
-      "media_size_human": "4.41 MB",
+      "media_size_bytes": 3377682,
+      "media_size_human": "3.22 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124588_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124588_video.mp4",
+      "media_local_path": "media/Mellig_124589_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124589_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.762932+00:00"
+      "archived_at": "2026-12-29T22:20:44.316625+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 16952,
-      "message_link": "https://t.me/zedTV/16952",
-      "text": "ویلیام اوانینا: روسیه و چین سامانه‌های پدافندی و پهپادی به کوبا ارسال کردند.\nاستقرار تجهیزات شنود پیشرفته پکن در ۱۴۵ کیلومتری فلوریدا برای جاسوسی از آمریکا.\nافشای ابعاد جدید فعالیت‌های نظامی و اطلاعاتی متحدان رژیم ایران در نزدیکی مرزها.",
+      "message_id": 16954,
+      "message_link": "https://t.me/zedTV/16954",
+      "text": "نیویورک تایمز: جذب صدها متخصص تسلیحات شیمیایی و نیروهای امنیتی سابق سوریه توسط حزب‌الله.\nدستیابی به سلاح‌های سنگین و ایجاد مسیرهای جدید قاچاق پول و تجهیزات توسط تهران از طریق عراق.\nتلاش جمهوری اسلامی برای بازسازی شبکه‌های تدارکاتی در پی محدودیت‌های اعمال شده توسط دولت جدید سوریه.",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "04:53:41",
-      "gregorian_utc": "2026-12-29T01:23:41+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-29T22:10:42.958617+00:00"
+      "tehran_time": "16:00:36",
+      "gregorian_utc": "2026-12-29T12:30:36+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 51877,
+      "media_size_human": "50.66 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_16954_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16954_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-29T22:20:43.347854+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_373645_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373645_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.267442+00:00"
+      "archived_at": "2026-12-29T22:20:43.669217+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,25 +1081,25 @@
       "media_local_path": "media/satlastnews_76974_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76974_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.523462+00:00"
+      "archived_at": "2026-12-29T22:20:44.004178+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124587,
-      "message_link": "https://t.me/Mellig/124587",
-      "text": "‏اولش فکر کردم مسخره بازیه بعد نگو این عرعری ها دارند استراتژی تنگه ننه شون و به کوبایی ها هم پیشنهاد میدن 🤣🤣🤣\n\nMellig.net",
+      "message_id": 124588,
+      "message_link": "https://t.me/Mellig/124588",
+      "text": "۱۵ نوامبر ۱۹۹۹ پرزیدنت ترامپ در نشست ملی کوبایی های ساکن آمریکا گفت\n\nپیشنهادهای زیادی داشتم تا به کوبا بروم و در انجا سرمایه گذاری کنم ولی من همه آنها را رد کرد چون سرمایه گذاری در کوبا یعنی فرستادن سرمایه به دستان دیکتاتور آدمکشی به اسم فیدل کاسترو و تا این رژیم جنایتکار سر کار باشد سرمایه گذاری هم در کار نیست",
       "shamsi_date": "1405/10/08",
-      "tehran_time": "11:09:24",
-      "gregorian_utc": "2026-12-29T07:39:24+00:00",
+      "tehran_time": "11:19:22",
+      "gregorian_utc": "2026-12-29T07:49:22+00:00",
       "media_type": "video",
-      "media_size_bytes": 8346010,
-      "media_size_human": "7.96 MB",
+      "media_size_bytes": 4627099,
+      "media_size_human": "4.41 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124587_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124587_video.mp4",
+      "media_local_path": "media/Mellig_124588_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124588_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-29T22:10:43.763006+00:00"
+      "archived_at": "2026-12-29T22:20:44.316657+00:00"
     }
   ]
 }
