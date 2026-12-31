@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:55:13.180451+00:00",
-  "shamsi_generated": "1405/10/09 23:55:13 تهران",
+  "generated_at": "2026-12-31T00:03:23.529866+00:00",
+  "shamsi_generated": "1405/10/10 00:03:23 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,7 +37,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445124+00:00"
+      "archived_at": "2026-12-30T23:58:12.535824+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -55,7 +55,7 @@
       "media_local_path": "media/IranintlTV_373827_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373827_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.736314+00:00"
+      "archived_at": "2026-12-30T23:58:12.907694+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,25 +73,25 @@
       "media_local_path": "media/satlastnews_77000_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_77000_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.061938+00:00"
+      "archived_at": "2026-12-30T23:58:13.304120+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124641,
-      "message_link": "https://t.me/Mellig/124641",
-      "text": "آقامهدی امشب پلیس راه شیراز مرودشت ۳ تا تیربار گذاشته بودن خط وردی به شیراز بازرسی میکردن",
+      "message_id": 124642,
+      "message_link": "https://t.me/Mellig/124642",
+      "text": "در حالی که نتانیاهو در حال برنامه‌ریزی برای حمله به رژیم جمهوری اسلامی بود، جی‌دی ونس در نامه‌ای محرمانه از رژیم درخواست مذاکره کرد. چه آدم بازنده‌ای!\nMellig.net",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "03:14:38",
-      "gregorian_utc": "2026-12-30T23:44:38+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.363718+00:00"
+      "tehran_time": "03:22:05",
+      "gregorian_utc": "2026-12-30T23:52:05+00:00",
+      "media_type": "video",
+      "media_size_bytes": 8576506,
+      "media_size_human": "8.18 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124642_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124642_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.691979+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,7 +109,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445158+00:00"
+      "archived_at": "2026-12-30T23:58:12.535872+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,7 +127,7 @@
       "media_local_path": "media/IranintlTV_373826_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373826_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.736389+00:00"
+      "archived_at": "2026-12-30T23:58:12.907795+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,25 +145,25 @@
       "media_local_path": "media/satlastnews_76999_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76999_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062025+00:00"
+      "archived_at": "2026-12-30T23:58:13.304268+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124640,
-      "message_link": "https://t.me/Mellig/124640",
-      "text": "علی قلهکی: چنانچه جنگ شود، ایران قصد دارد بصورت پلکانی از امارات تا قبرس را زیر آتش ببرد",
+      "message_id": 124641,
+      "message_link": "https://t.me/Mellig/124641",
+      "text": "آقامهدی امشب پلیس راه شیراز مرودشت ۳ تا تیربار گذاشته بودن خط وردی به شیراز بازرسی میکردن",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "03:07:45",
-      "gregorian_utc": "2026-12-30T23:37:45+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 116985,
-      "media_size_human": "114.24 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124640_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124640_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.363769+00:00"
+      "tehran_time": "03:14:38",
+      "gregorian_utc": "2026-12-30T23:44:38+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692016+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,7 +181,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445177+00:00"
+      "archived_at": "2026-12-30T23:58:12.535907+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,7 +199,7 @@
       "media_local_path": "media/IranintlTV_373825_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373825_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.736431+00:00"
+      "archived_at": "2026-12-30T23:58:12.907875+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,25 +217,25 @@
       "media_local_path": "media/satlastnews_76998_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76998_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062087+00:00"
+      "archived_at": "2026-12-30T23:58:13.304385+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124639,
-      "message_link": "https://t.me/Mellig/124639",
-      "text": "🔴 #خبر_فوری\nشوک خبری در خاورمیانه،\nهم اکنون طبق گزارش های تایید نشده،\nبرخی از خبرنگاران از ساعاتی پیش به استودیوهای خبری و تلویزیونی در داخل اسرائیل احضار شدند،\nو یک عملیات تهاجمی توسط ایالات متحده و اسرائیل در 24 ساعت آینده علیه ایران برنامه‌ریزی شده است.",
+      "message_id": 124640,
+      "message_link": "https://t.me/Mellig/124640",
+      "text": "علی قلهکی: چنانچه جنگ شود، ایران قصد دارد بصورت پلکانی از امارات تا قبرس را زیر آتش ببرد",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "03:02:02",
-      "gregorian_utc": "2026-12-30T23:32:02+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.363827+00:00"
+      "tehran_time": "03:07:45",
+      "gregorian_utc": "2026-12-30T23:37:45+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 116985,
+      "media_size_human": "114.24 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124640_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124640_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.692062+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,7 +253,7 @@
       "media_local_path": "media/zedTV_16993_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16993_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.445239+00:00"
+      "archived_at": "2026-12-30T23:58:12.535986+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,7 +271,7 @@
       "media_local_path": "media/IranintlTV_373824_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373824_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.736473+00:00"
+      "archived_at": "2026-12-30T23:58:12.907957+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,25 +289,25 @@
       "media_local_path": "media/satlastnews_76993_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76993_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062133+00:00"
+      "archived_at": "2026-12-30T23:58:13.304473+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124638,
-      "message_link": "https://t.me/Mellig/124638",
-      "text": "عرزشی ها از ترس دی ماه که دوباره ملت نریزن بیرون هرشب بیرون هستند بعد رجز هم میخوانند\n\nملت ایران با شما جانی ها قابل مقایسه نیستن خواهشن خود را ایرانی ندانید شما جیره خور و حرامی هستید\n\n\n@mellig",
+      "message_id": 124639,
+      "message_link": "https://t.me/Mellig/124639",
+      "text": "🔴 #خبر_فوری\nشوک خبری در خاورمیانه،\nهم اکنون طبق گزارش های تایید نشده،\nبرخی از خبرنگاران از ساعاتی پیش به استودیوهای خبری و تلویزیونی در داخل اسرائیل احضار شدند،\nو یک عملیات تهاجمی توسط ایالات متحده و اسرائیل در 24 ساعت آینده علیه ایران برنامه‌ریزی شده است.",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "03:00:24",
-      "gregorian_utc": "2026-12-30T23:30:24+00:00",
-      "media_type": "video",
-      "media_size_bytes": 13436072,
-      "media_size_human": "12.81 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124638_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124638_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.363865+00:00"
+      "tehran_time": "03:02:02",
+      "gregorian_utc": "2026-12-30T23:32:02+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692135+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,7 +325,7 @@
       "media_local_path": "media/zedTV_16992_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16992_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.445266+00:00"
+      "archived_at": "2026-12-30T23:58:12.536039+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,7 +343,7 @@
       "media_local_path": "media/IranintlTV_373823_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373823_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.736509+00:00"
+      "archived_at": "2026-12-30T23:58:12.908035+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,25 +361,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.062152+00:00"
+      "archived_at": "2026-12-30T23:58:13.304533+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124637,
-      "message_link": "https://t.me/Mellig/124637",
-      "text": "🔴 #خبر_فوری\nشوک و بهت در خاورمیانه،\nآکسیوس به نقل از منابع آگاه:\nترامپ در حال بررسی این موضوع است که در 72 ساعت آینده عملیات نظامی گسترده علیه ایران را از سر بگیرد.",
+      "message_id": 124638,
+      "message_link": "https://t.me/Mellig/124638",
+      "text": "عرزشی ها از ترس دی ماه که دوباره ملت نریزن بیرون هرشب بیرون هستند بعد رجز هم میخوانند\n\nملت ایران با شما جانی ها قابل مقایسه نیستن خواهشن خود را ایرانی ندانید شما جیره خور و حرامی هستید\n\n\n@mellig",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "02:43:16",
-      "gregorian_utc": "2026-12-30T23:13:16+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.363893+00:00"
+      "tehran_time": "03:00:24",
+      "gregorian_utc": "2026-12-30T23:30:24+00:00",
+      "media_type": "video",
+      "media_size_bytes": 13436072,
+      "media_size_human": "12.81 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124638_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124638_video.mp4",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.692199+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,7 +397,7 @@
       "media_local_path": "media/zedTV_16991_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16991_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.445292+00:00"
+      "archived_at": "2026-12-30T23:58:12.536091+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_373822_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373822_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746163+00:00"
+      "archived_at": "2026-12-30T23:58:12.919825+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,25 +433,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.062291+00:00"
+      "archived_at": "2026-12-30T23:58:13.304776+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124636,
-      "message_link": "https://t.me/Mellig/124636",
-      "text": "🔴 فوری: آمریکا هشدار امنیتی صادر کرد و از تمام شهروندانش خواست فورا خاورمیانه رو به دلیل درگیری‌های رو پیش رو ترک کنن!\n\nهمچنین به گفته کان نیوز، ارتش اسرائیل به آماده باش کامل دراومد.\n\n@Mellig",
+      "message_id": 124637,
+      "message_link": "https://t.me/Mellig/124637",
+      "text": "🔴 #خبر_فوری\nشوک و بهت در خاورمیانه،\nآکسیوس به نقل از منابع آگاه:\nترامپ در حال بررسی این موضوع است که در 72 ساعت آینده عملیات نظامی گسترده علیه ایران را از سر بگیرد.",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "02:30:33",
-      "gregorian_utc": "2026-12-30T23:00:33+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 147689,
-      "media_size_human": "144.23 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124636_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124636_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.363928+00:00"
+      "tehran_time": "02:43:16",
+      "gregorian_utc": "2026-12-30T23:13:16+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692254+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,7 +469,7 @@
       "media_local_path": "media/zedTV_16990_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16990_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.445314+00:00"
+      "archived_at": "2026-12-30T23:58:12.536136+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_373821_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373821_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746304+00:00"
+      "archived_at": "2026-12-30T23:58:12.919987+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,25 +505,25 @@
       "media_local_path": "media/satlastnews_76990_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76990_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062323+00:00"
+      "archived_at": "2026-12-30T23:58:13.304843+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124635,
-      "message_link": "https://t.me/Mellig/124635",
-      "text": "سلام مبارز جان درود\nقشنگ اوضاع شبیه ۸ اسفند شده.\n\nارتش اسرائیل (IDF) به طور ناگهانی عملیات دفاعی داخلی علیه جمهوری اسلامی را آغاز کردخبرگزاری بین المللی وابسته به سپاه:\nدر ساعات اخیر جا به جایی‌ های گسترده مربوط به لانچر های موشک بالستیک در چندین منطقه از ایران مشاهده شده است.\nهمزمان با جلسه امنیت ملی ترامپ/ تحرکات هوایی آمریکا در حال تشدید غیرعادی است\n⏺ رادیو ارتش اسرائیل : تمامی سامانه های پدافندی و پایگاه های هوایی در اسرائیل به حالت آماده باش دراومدن،\nترامپ تا ساعاتی دیگه ممکنه دستور آغاز جنگ با ایران رو صادر کنه.\nالجزیره:\nگزارش‌ها حاکی از آن است که فرماندهی مرکزی ارتش آمریکا و ارتش اسرائیل در حال آماده‌سازی برای یک عملیات مشترک هوایی علیه رژیم ایران هستند که تأسیسات مهم استراتژیک، از جمله کوه کلنگ و مکان‌های مرتبط با تولید موشک‌های بالستیک را هدف قرار دهد،\n\nاین عملیات هوایی ممکن است 72 ساعت یا بیشتر طول بکشد.\nتصمیم حمله بزرگ به‌ جمهوری اسلامی ایران در کاخ سفید گرفته شد\nوزارت خارجه آمریکا مجددا برای شهروندانش در خاورمیانه هشدار امنیتی صادر کرد.\nتمامی مرخصی‌های سربازان ارتش اسرائیل (IDF) لغو شد\n🇮🇱 گزارش‌ها حاکی از باز شدن پناهگاه‌ها در سراسر شهر اورشلیم است.",
+      "message_id": 124636,
+      "message_link": "https://t.me/Mellig/124636",
+      "text": "🔴 فوری: آمریکا هشدار امنیتی صادر کرد و از تمام شهروندانش خواست فورا خاورمیانه رو به دلیل درگیری‌های رو پیش رو ترک کنن!\n\nهمچنین به گفته کان نیوز، ارتش اسرائیل به آماده باش کامل دراومد.\n\n@Mellig",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "02:21:52",
-      "gregorian_utc": "2026-12-30T22:51:52+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.363941+00:00"
+      "tehran_time": "02:30:33",
+      "gregorian_utc": "2026-12-30T23:00:33+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 147689,
+      "media_size_human": "144.23 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124636_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124636_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.692323+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445342+00:00"
+      "archived_at": "2026-12-30T23:58:12.536182+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_373820_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373820_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746349+00:00"
+      "archived_at": "2026-12-30T23:58:12.920058+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,25 +577,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.062455+00:00"
+      "archived_at": "2026-12-30T23:58:13.305062+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124634,
-      "message_link": "https://t.me/Mellig/124634",
-      "text": "کسانی که برای رژیم سلاح شیمیایی میساختند مشخص شدند.اخرین اخبار روز 9 دی 2585🖥",
+      "message_id": 124635,
+      "message_link": "https://t.me/Mellig/124635",
+      "text": "سلام مبارز جان درود\nقشنگ اوضاع شبیه ۸ اسفند شده.\n\nارتش اسرائیل (IDF) به طور ناگهانی عملیات دفاعی داخلی علیه جمهوری اسلامی را آغاز کردخبرگزاری بین المللی وابسته به سپاه:\nدر ساعات اخیر جا به جایی‌ های گسترده مربوط به لانچر های موشک بالستیک در چندین منطقه از ایران مشاهده شده است.\nهمزمان با جلسه امنیت ملی ترامپ/ تحرکات هوایی آمریکا در حال تشدید غیرعادی است\n⏺ رادیو ارتش اسرائیل : تمامی سامانه های پدافندی و پایگاه های هوایی در اسرائیل به حالت آماده باش دراومدن،\nترامپ تا ساعاتی دیگه ممکنه دستور آغاز جنگ با ایران رو صادر کنه.\nالجزیره:\nگزارش‌ها حاکی از آن است که فرماندهی مرکزی ارتش آمریکا و ارتش اسرائیل در حال آماده‌سازی برای یک عملیات مشترک هوایی علیه رژیم ایران هستند که تأسیسات مهم استراتژیک، از جمله کوه کلنگ و مکان‌های مرتبط با تولید موشک‌های بالستیک را هدف قرار دهد،\n\nاین عملیات هوایی ممکن است 72 ساعت یا بیشتر طول بکشد.\nتصمیم حمله بزرگ به‌ جمهوری اسلامی ایران در کاخ سفید گرفته شد\nوزارت خارجه آمریکا مجددا برای شهروندانش در خاورمیانه هشدار امنیتی صادر کرد.\nتمامی مرخصی‌های سربازان ارتش اسرائیل (IDF) لغو شد\n🇮🇱 گزارش‌ها حاکی از باز شدن پناهگاه‌ها در سراسر شهر اورشلیم است.",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "01:26:43",
-      "gregorian_utc": "2026-12-30T21:56:43+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 29655292,
-      "media_size_human": "28.28 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124634_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124634_audio.mp3",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.363971+00:00"
+      "tehran_time": "02:21:52",
+      "gregorian_utc": "2026-12-30T22:51:52+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692353+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445358+00:00"
+      "archived_at": "2026-12-30T23:58:12.536215+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_373819_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373819_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746413+00:00"
+      "archived_at": "2026-12-30T23:58:12.920130+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,25 +649,25 @@
       "media_local_path": "media/satlastnews_76988_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76988_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062475+00:00"
+      "archived_at": "2026-12-30T23:58:13.305104+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124633,
-      "message_link": "https://t.me/Mellig/124633",
-      "text": "مهدی جان هر روز عصر پت م را میبرم پارک و عملا چندسال هست با محیط و آدمهای توی پارک آشنا هستم ولی امروز ی سری آدم لباس شخصی ناشناس با نگاه های تیز  و چهره ی عرزشی توی پارک در حال رصد مردم بودند.\nفکر کنم برا ۱۸ و ۱۹ دیماه از حالا دارند تو محیط های عمومی برا رصد مردم مستقر میشند.\nلطفا به هموطن ها بگید بیشتر مراقب باشند. ممنون از شما 🙏",
+      "message_id": 124634,
+      "message_link": "https://t.me/Mellig/124634",
+      "text": "کسانی که برای رژیم سلاح شیمیایی میساختند مشخص شدند.اخرین اخبار روز 9 دی 2585🖥",
       "shamsi_date": "1405/10/10",
-      "tehran_time": "01:01:58",
-      "gregorian_utc": "2026-12-30T21:31:58+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.363984+00:00"
+      "tehran_time": "01:26:43",
+      "gregorian_utc": "2026-12-30T21:56:43+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 29655292,
+      "media_size_human": "28.28 MB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124634_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124634_audio.mp3",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.692409+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445383+00:00"
+      "archived_at": "2026-12-30T23:58:12.536242+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_373818_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373818_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746459+00:00"
+      "archived_at": "2026-12-30T23:58:12.920211+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,25 +721,25 @@
       "media_local_path": "media/satlastnews_76987_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76987_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062505+00:00"
+      "archived_at": "2026-12-30T23:58:13.305163+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124632,
-      "message_link": "https://t.me/Mellig/124632",
-      "text": "عکس موش پسر (موشتبا) رو دادم به جمنای ازش پرسیدم بررسی کن ببین AI هست یا نه؟\n\nگفت صد در صد ساختگیه، اصلا خودم ساختمش 🤣\n\nMellig.net",
-      "shamsi_date": "1405/10/09",
-      "tehran_time": "23:38:23",
-      "gregorian_utc": "2026-12-30T20:08:23+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 45703,
-      "media_size_human": "44.63 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124632_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124632_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.364013+00:00"
+      "message_id": 124633,
+      "message_link": "https://t.me/Mellig/124633",
+      "text": "مهدی جان هر روز عصر پت م را میبرم پارک و عملا چندسال هست با محیط و آدمهای توی پارک آشنا هستم ولی امروز ی سری آدم لباس شخصی ناشناس با نگاه های تیز  و چهره ی عرزشی توی پارک در حال رصد مردم بودند.\nفکر کنم برا ۱۸ و ۱۹ دیماه از حالا دارند تو محیط های عمومی برا رصد مردم مستقر میشند.\nلطفا به هموطن ها بگید بیشتر مراقب باشند. ممنون از شما 🙏",
+      "shamsi_date": "1405/10/10",
+      "tehran_time": "01:01:58",
+      "gregorian_utc": "2026-12-30T21:31:58+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692438+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,7 +757,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445397+00:00"
+      "archived_at": "2026-12-30T23:58:12.536277+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_373816_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373816_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746509+00:00"
+      "archived_at": "2026-12-30T23:58:12.920307+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,25 +793,25 @@
       "media_local_path": "media/satlastnews_76986_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76986_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062524+00:00"
+      "archived_at": "2026-12-30T23:58:13.305201+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124631,
-      "message_link": "https://t.me/Mellig/124631",
-      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:🔤🔤🔤\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب 🖥🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi/streams",
+      "message_id": 124632,
+      "message_link": "https://t.me/Mellig/124632",
+      "text": "عکس موش پسر (موشتبا) رو دادم به جمنای ازش پرسیدم بررسی کن ببین AI هست یا نه؟\n\nگفت صد در صد ساختگیه، اصلا خودم ساختمش 🤣\n\nMellig.net",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "22:37:27",
-      "gregorian_utc": "2026-12-30T19:07:27+00:00",
-      "media_type": "webpage",
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2026-12-30T23:50:49.364043+00:00"
+      "tehran_time": "23:38:23",
+      "gregorian_utc": "2026-12-30T20:08:23+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 45703,
+      "media_size_human": "44.63 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/Mellig_124632_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124632_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2026-12-30T23:58:13.692498+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,7 +829,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445412+00:00"
+      "archived_at": "2026-12-30T23:58:12.536305+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_373815_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373815_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746540+00:00"
+      "archived_at": "2026-12-30T23:58:12.920390+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,25 +865,25 @@
       "media_local_path": "media/satlastnews_76985_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76985_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062578+00:00"
+      "archived_at": "2026-12-30T23:58:13.305305+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124630,
-      "message_link": "https://t.me/Mellig/124630",
-      "text": "دورد این خبر پخش کنید \nشمال چالوس\n تمام تو شهرهای چالوس دوربین بکار گذاشتن هر سوارخ سمبه فکر کنید دوربین هست برای ۱۸ ۱۹ دی \nاستوری به همه بگید مواظب باشن این شامل‌ همه هستش",
+      "message_id": 124631,
+      "message_link": "https://t.me/Mellig/124631",
+      "text": "برنامه زنده آغاز شد بشتابید \n\nبرنامه زنده در پارسافای:🔤🔤🔤\n\nhttps://app.parsafy.com/fa/live/nastooh\n\nبرنامه زنده در یوتیوب 🖥🖥🖥\n\nhttps://www.youtube.com/@MehdiMirghaderi/streams",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "20:47:50",
-      "gregorian_utc": "2026-12-30T17:17:50+00:00",
-      "media_type": null,
+      "tehran_time": "22:37:27",
+      "gregorian_utc": "2026-12-30T19:07:27+00:00",
+      "media_type": "webpage",
       "media_size_bytes": 0,
       "media_size_human": null,
       "media_downloaded": false,
       "media_local_path": null,
       "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:49.364055+00:00"
+      "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
+      "archived_at": "2026-12-30T23:58:13.692583+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,7 +901,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445426+00:00"
+      "archived_at": "2026-12-30T23:58:12.536330+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_373814_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373814_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746565+00:00"
+      "archived_at": "2026-12-30T23:58:12.920442+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,25 +937,25 @@
       "media_local_path": "media/satlastnews_76981_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76981_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062681+00:00"
+      "archived_at": "2026-12-30T23:58:13.305521+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124629,
-      "message_link": "https://t.me/Mellig/124629",
-      "text": "وقتی با چت جی بیتی بحث کردی و سر و کله  زدی و ب بهش فحش دادی \n\nاون روزی که چت جی پی دی به قدرت می‌رسه😄😄😄",
+      "message_id": 124630,
+      "message_link": "https://t.me/Mellig/124630",
+      "text": "دورد این خبر پخش کنید \nشمال چالوس\n تمام تو شهرهای چالوس دوربین بکار گذاشتن هر سوارخ سمبه فکر کنید دوربین هست برای ۱۸ ۱۹ دی \nاستوری به همه بگید مواظب باشن این شامل‌ همه هستش",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "20:33:35",
-      "gregorian_utc": "2026-12-30T17:03:35+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2969366,
-      "media_size_human": "2.83 MB",
-      "media_downloaded": true,
-      "media_local_path": "media/Mellig_124629_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124629_video.mp4",
-      "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.364083+00:00"
+      "tehran_time": "20:47:50",
+      "gregorian_utc": "2026-12-30T17:17:50+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2026-12-30T23:58:13.692613+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,7 +973,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2026-12-30T23:50:48.445438+00:00"
+      "archived_at": "2026-12-30T23:58:12.536355+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_373813_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373813_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746583+00:00"
+      "archived_at": "2026-12-30T23:58:12.920487+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,25 +1009,25 @@
       "media_local_path": "media/satlastnews_76980_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76980_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062719+00:00"
+      "archived_at": "2026-12-30T23:58:13.305604+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124628,
-      "message_link": "https://t.me/Mellig/124628",
-      "text": "",
+      "message_id": 124629,
+      "message_link": "https://t.me/Mellig/124629",
+      "text": "وقتی با چت جی بیتی بحث کردی و سر و کله  زدی و ب بهش فحش دادی \n\nاون روزی که چت جی پی دی به قدرت می‌رسه😄😄😄",
       "shamsi_date": "1405/10/09",
-      "tehran_time": "20:09:57",
-      "gregorian_utc": "2026-12-30T16:39:57+00:00",
+      "tehran_time": "20:33:35",
+      "gregorian_utc": "2026-12-30T17:03:35+00:00",
       "media_type": "video",
-      "media_size_bytes": 4839088,
-      "media_size_human": "4.61 MB",
+      "media_size_bytes": 2969366,
+      "media_size_human": "2.83 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124628_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124628_video.mp4",
+      "media_local_path": "media/Mellig_124629_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124629_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.364104+00:00"
+      "archived_at": "2026-12-30T23:58:13.692672+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,7 +1045,7 @@
       "media_local_path": "media/zedTV_16982_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_16982_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.445460+00:00"
+      "archived_at": "2026-12-30T23:58:12.536399+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_373812_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_373812_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:48.746623+00:00"
+      "archived_at": "2026-12-30T23:58:12.920605+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,25 +1081,25 @@
       "media_local_path": "media/satlastnews_76979_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/satlastnews_76979_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.062819+00:00"
+      "archived_at": "2026-12-30T23:58:13.305798+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
       "channel_username": "Mellig",
-      "message_id": 124627,
-      "message_link": "https://t.me/Mellig/124627",
-      "text": "درود استاد میرقادری گــــــرامــــــــی\n\nامروز این تبلیغات عکس شاش قاسم و توی حیاط خونمون دیدم که عرزشی ها تبلیغات و پخش میکردن و روی شیشه ماشین ها و حیاط خانه ها میگذاشتن\n\nمن هم این تبلیغات شان را اتش زدم \n\nمیگویند مردم پشت ما هستند کدام مردم جز چندتا جیره خوار کی پشت شماست؟ \n\nما مردم دی ماه و انقلاب شیرخورشید ادامه داریم و از ته قلبم مان ارزوی نابوی این رژیم ✅اهریمنی را داریم\n\nمیان ما و جمهوری اسلامی دریای خون است\n\n👑از مشهد\n\n@Mellig",
+      "message_id": 124628,
+      "message_link": "https://t.me/Mellig/124628",
+      "text": "",
       "shamsi_date": "1405/10/09",
       "tehran_time": "20:09:57",
       "gregorian_utc": "2026-12-30T16:39:57+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 173318,
-      "media_size_human": "169.26 KB",
+      "media_type": "video",
+      "media_size_bytes": 4839088,
+      "media_size_human": "4.61 MB",
       "media_downloaded": true,
-      "media_local_path": "media/Mellig_124627_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124627_photo.jpg",
+      "media_local_path": "media/Mellig_124628_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124628_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2026-12-30T23:50:49.364149+00:00"
+      "archived_at": "2026-12-30T23:58:13.692716+00:00"
     }
   ]
 }
