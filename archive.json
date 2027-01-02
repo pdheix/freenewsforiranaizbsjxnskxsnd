@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T06:23:35.085785+00:00",
-  "shamsi_generated": "1405/10/12 06:23:35 تهران",
+  "generated_at": "2027-01-02T06:33:05.141658+00:00",
+  "shamsi_generated": "1405/10/12 06:33:05 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -24,20 +24,20 @@
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17077,
-      "message_link": "https://t.me/zedTV/17077",
-      "text": "",
+      "message_id": 17078,
+      "message_link": "https://t.me/zedTV/17078",
+      "text": "اطلاعات آمریکا: شتاب رژیم ایران در تولید کلاهک‌های شیمیایی و موشک‌های حامل.\nتخصیص منابع سنگین توسط جمهوری اسلامی برای ترور مقامات و نظامیان ایالات متحده.\nافشای طرح‌های تروریستی شامل استفاده از پهپاد، مواد بیولوژیک و بمب‌گذاری.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "07:57:04",
-      "gregorian_utc": "2027-01-02T04:27:04+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 176256,
-      "media_size_human": "172.12 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_17077_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17077_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582564+00:00"
+      "tehran_time": "09:59:51",
+      "gregorian_utc": "2027-01-02T06:29:51+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2027-01-02T06:30:40.118838+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -55,7 +55,7 @@
       "media_local_path": "media/IranintlTV_374183_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374183_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974767+00:00"
+      "archived_at": "2027-01-02T06:30:40.425221+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337660+00:00"
+      "archived_at": "2027-01-02T06:30:40.717007+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,25 +91,25 @@
       "media_local_path": "media/Mellig_124789_audio.mp3",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124789_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.766013+00:00"
+      "archived_at": "2027-01-02T06:30:41.202846+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17076,
-      "message_link": "https://t.me/zedTV/17076",
-      "text": "سعید جلیلی و علی باقری حذف شدند",
+      "message_id": 17077,
+      "message_link": "https://t.me/zedTV/17077",
+      "text": "",
       "shamsi_date": "1405/10/12",
       "tehran_time": "07:57:04",
       "gregorian_utc": "2027-01-02T04:27:04+00:00",
       "media_type": "photo",
-      "media_size_bytes": 169521,
-      "media_size_human": "165.55 KB",
+      "media_size_bytes": 176256,
+      "media_size_human": "172.12 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_17076_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17076_photo.jpg",
+      "media_local_path": "media/zedTV_17077_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17077_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582615+00:00"
+      "archived_at": "2027-01-02T06:30:40.118924+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -127,7 +127,7 @@
       "media_local_path": "media/IranintlTV_374182_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374182_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974824+00:00"
+      "archived_at": "2027-01-02T06:30:40.425274+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -145,7 +145,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337687+00:00"
+      "archived_at": "2027-01-02T06:30:40.717033+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,25 +163,25 @@
       "media_local_path": "media/Mellig_124788_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124788_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.766073+00:00"
+      "archived_at": "2027-01-02T06:30:41.202906+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17075,
-      "message_link": "https://t.me/zedTV/17075",
-      "text": "📡 شما همیشه میتوانید با ضد تی وی متصل بمانید!\nاین اطلاعات را با دوستان خود به اشتراک بگذارید! 🛰",
+      "message_id": 17076,
+      "message_link": "https://t.me/zedTV/17076",
+      "text": "سعید جلیلی و علی باقری حذف شدند",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "07:27:01",
-      "gregorian_utc": "2027-01-02T03:57:01+00:00",
+      "tehran_time": "07:57:04",
+      "gregorian_utc": "2027-01-02T04:27:04+00:00",
       "media_type": "photo",
-      "media_size_bytes": 91135,
-      "media_size_human": "89.00 KB",
+      "media_size_bytes": 169521,
+      "media_size_human": "165.55 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_17075_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17075_photo.jpg",
+      "media_local_path": "media/zedTV_17076_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17076_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582654+00:00"
+      "archived_at": "2027-01-02T06:30:40.118963+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -199,7 +199,7 @@
       "media_local_path": "media/IranintlTV_374181_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374181_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974859+00:00"
+      "archived_at": "2027-01-02T06:30:40.425308+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337706+00:00"
+      "archived_at": "2027-01-02T06:30:40.717057+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,25 +235,25 @@
       "media_local_path": "media/Mellig_124787_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124787_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774427+00:00"
+      "archived_at": "2027-01-02T06:30:41.224568+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17072,
-      "message_link": "https://t.me/zedTV/17072",
-      "text": "انفجارهای پیاپی و لرزش شدید ساختمان‌ها در اهواز.\nفعالیت گسترده سامانه‌های پدافند هوایی در آسمان تهران.\nگزارش‌های میدانی از تداوم حملات و وضعیت بحرانی در اهواز.",
+      "message_id": 17075,
+      "message_link": "https://t.me/zedTV/17075",
+      "text": "📡 شما همیشه میتوانید با ضد تی وی متصل بمانید!\nاین اطلاعات را با دوستان خود به اشتراک بگذارید! 🛰",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:36:57",
-      "gregorian_utc": "2027-01-02T03:06:57+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582683+00:00"
+      "tehran_time": "07:27:01",
+      "gregorian_utc": "2027-01-02T03:57:01+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 91135,
+      "media_size_human": "89.00 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_17075_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17075_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2027-01-02T06:30:40.119000+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -271,7 +271,7 @@
       "media_local_path": "media/IranintlTV_374180_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374180_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974909+00:00"
+      "archived_at": "2027-01-02T06:30:40.425364+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337723+00:00"
+      "archived_at": "2027-01-02T06:30:40.717075+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,17 +307,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.774499+00:00"
+      "archived_at": "2027-01-02T06:30:41.224705+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17071,
-      "message_link": "https://t.me/zedTV/17071",
-      "text": "وقوع دو انفجار مهیب در سواحل چابهار؛ لرزش شدید ساختمان‌ها در سراسر شهر.\nطنین صدای جنگنده‌ها در آسمان منطقه همزمان با شنیده شدن صداهای هولناک.\nگزارش‌های مردمی از دو اصابت پیاپی و لرزش خانه‌ها در مناطق ساحلی.",
+      "message_id": 17072,
+      "message_link": "https://t.me/zedTV/17072",
+      "text": "انفجارهای پیاپی و لرزش شدید ساختمان‌ها در اهواز.\nفعالیت گسترده سامانه‌های پدافند هوایی در آسمان تهران.\nگزارش‌های میدانی از تداوم حملات و وضعیت بحرانی در اهواز.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:36:49",
-      "gregorian_utc": "2027-01-02T03:06:49+00:00",
+      "tehran_time": "06:36:57",
+      "gregorian_utc": "2027-01-02T03:06:57+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -325,7 +325,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582703+00:00"
+      "archived_at": "2027-01-02T06:30:40.119020+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -343,7 +343,7 @@
       "media_local_path": "media/IranintlTV_374179_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374179_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974953+00:00"
+      "archived_at": "2027-01-02T06:30:40.425412+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -361,7 +361,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337739+00:00"
+      "archived_at": "2027-01-02T06:30:40.717092+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,25 +379,25 @@
       "media_local_path": "media/Mellig_124785_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124785_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774552+00:00"
+      "archived_at": "2027-01-02T06:30:41.224770+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17070,
-      "message_link": "https://t.me/zedTV/17070",
-      "text": "💥اژه‌ای هدف قرار گرفت و حذف شد.",
+      "message_id": 17071,
+      "message_link": "https://t.me/zedTV/17071",
+      "text": "وقوع دو انفجار مهیب در سواحل چابهار؛ لرزش شدید ساختمان‌ها در سراسر شهر.\nطنین صدای جنگنده‌ها در آسمان منطقه همزمان با شنیده شدن صداهای هولناک.\nگزارش‌های مردمی از دو اصابت پیاپی و لرزش خانه‌ها در مناطق ساحلی.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:15:35",
-      "gregorian_utc": "2027-01-02T02:45:35+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 61153,
-      "media_size_human": "59.72 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_17070_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17070_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582735+00:00"
+      "tehran_time": "06:36:49",
+      "gregorian_utc": "2027-01-02T03:06:49+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2027-01-02T06:30:40.119041+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -415,7 +415,7 @@
       "media_local_path": "media/IranintlTV_374178_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374178_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.974994+00:00"
+      "archived_at": "2027-01-02T06:30:40.425454+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -433,7 +433,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337755+00:00"
+      "archived_at": "2027-01-02T06:30:40.717110+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,25 +451,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.774580+00:00"
+      "archived_at": "2027-01-02T06:30:41.224797+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17069,
-      "message_link": "https://t.me/zedTV/17069",
-      "text": "در حالی که رهبر مفقود است، مدیریت حکومت به شورای موقت سه‌نفره انتقال یافت. اعضای این شورا عبارت‌اند از رئیس‌جمهور، رئیس قوه قضائیه و دبیر شورای عالی امنیت ملی.",
+      "message_id": 17070,
+      "message_link": "https://t.me/zedTV/17070",
+      "text": "💥اژه‌ای هدف قرار گرفت و حذف شد.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "05:54:22",
-      "gregorian_utc": "2027-01-02T02:24:22+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582755+00:00"
+      "tehran_time": "06:15:35",
+      "gregorian_utc": "2027-01-02T02:45:35+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 61153,
+      "media_size_human": "59.72 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_17070_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17070_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2027-01-02T06:30:40.119071+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -487,7 +487,7 @@
       "media_local_path": "media/IranintlTV_374177_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374177_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975067+00:00"
+      "archived_at": "2027-01-02T06:30:40.425508+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -505,7 +505,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337771+00:00"
+      "archived_at": "2027-01-02T06:30:40.717125+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,17 +523,17 @@
       "media_local_path": "media/Mellig_124783_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124783_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774619+00:00"
+      "archived_at": "2027-01-02T06:30:41.224844+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17068,
-      "message_link": "https://t.me/zedTV/17068",
-      "text": "تاکنون در میان مقامات ارشد حکومت، حال مجتبی و مسئولان دفترش معلوم نیست.",
+      "message_id": 17069,
+      "message_link": "https://t.me/zedTV/17069",
+      "text": "در حالی که رهبر مفقود است، مدیریت حکومت به شورای موقت سه‌نفره انتقال یافت. اعضای این شورا عبارت‌اند از رئیس‌جمهور، رئیس قوه قضائیه و دبیر شورای عالی امنیت ملی.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "05:33:40",
-      "gregorian_utc": "2027-01-02T02:03:40+00:00",
+      "tehran_time": "05:54:22",
+      "gregorian_utc": "2027-01-02T02:24:22+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -541,7 +541,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582790+00:00"
+      "archived_at": "2027-01-02T06:30:40.119105+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -559,7 +559,7 @@
       "media_local_path": "media/IranintlTV_374176_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374176_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975109+00:00"
+      "archived_at": "2027-01-02T06:30:40.425550+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -577,7 +577,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337789+00:00"
+      "archived_at": "2027-01-02T06:30:40.717141+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,17 +595,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.774649+00:00"
+      "archived_at": "2027-01-02T06:30:41.224875+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17067,
-      "message_link": "https://t.me/zedTV/17067",
-      "text": "مقامات ارشد شورای امنیت ملی اخطار داده‌اند که نیروی انسانی دفتر رهبری کاهش یافته و این دفتر آمادگی لازم برای تجدید جنگ را ندارد.",
+      "message_id": 17068,
+      "message_link": "https://t.me/zedTV/17068",
+      "text": "تاکنون در میان مقامات ارشد حکومت، حال مجتبی و مسئولان دفترش معلوم نیست.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "05:30:26",
-      "gregorian_utc": "2027-01-02T02:00:26+00:00",
+      "tehran_time": "05:33:40",
+      "gregorian_utc": "2027-01-02T02:03:40+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -613,7 +613,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582810+00:00"
+      "archived_at": "2027-01-02T06:30:40.119125+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -631,7 +631,7 @@
       "media_local_path": "media/IranintlTV_374175_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374175_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975151+00:00"
+      "archived_at": "2027-01-02T06:30:40.425606+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -649,7 +649,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337808+00:00"
+      "archived_at": "2027-01-02T06:30:40.717156+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,17 +667,17 @@
       "media_local_path": "media/Mellig_124781_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124781_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774686+00:00"
+      "archived_at": "2027-01-02T06:30:41.224923+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17066,
-      "message_link": "https://t.me/zedTV/17066",
-      "text": "منابع ارشد در ایران اطلاع می‌دهند که تماس با مجتبی و مقام های ارشد دفترش از دست رفته.",
+      "message_id": 17067,
+      "message_link": "https://t.me/zedTV/17067",
+      "text": "مقامات ارشد شورای امنیت ملی اخطار داده‌اند که نیروی انسانی دفتر رهبری کاهش یافته و این دفتر آمادگی لازم برای تجدید جنگ را ندارد.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "04:57:18",
-      "gregorian_utc": "2027-01-02T01:27:18+00:00",
+      "tehran_time": "05:30:26",
+      "gregorian_utc": "2027-01-02T02:00:26+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -685,7 +685,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582828+00:00"
+      "archived_at": "2027-01-02T06:30:40.119141+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -703,7 +703,7 @@
       "media_local_path": "media/IranintlTV_374174_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374174_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975209+00:00"
+      "archived_at": "2027-01-02T06:30:40.425672+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -721,7 +721,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337826+00:00"
+      "archived_at": "2027-01-02T06:30:40.717171+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,25 +739,25 @@
       "media_local_path": "media/Mellig_124780_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124780_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774716+00:00"
+      "archived_at": "2027-01-02T06:30:41.224958+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17065,
-      "message_link": "https://t.me/zedTV/17065",
-      "text": "نیویورک تایمز: منزلش هدف قرار گرفت.",
+      "message_id": 17066,
+      "message_link": "https://t.me/zedTV/17066",
+      "text": "منابع ارشد در ایران اطلاع می‌دهند که تماس با مجتبی و مقام های ارشد دفترش از دست رفته.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "04:52:20",
-      "gregorian_utc": "2027-01-02T01:22:20+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 15947,
-      "media_size_human": "15.57 KB",
-      "media_downloaded": true,
-      "media_local_path": "media/zedTV_17065_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17065_photo.jpg",
-      "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582853+00:00"
+      "tehran_time": "04:57:18",
+      "gregorian_utc": "2027-01-02T01:27:18+00:00",
+      "media_type": null,
+      "media_size_bytes": 0,
+      "media_size_human": null,
+      "media_downloaded": false,
+      "media_local_path": null,
+      "media_link": null,
+      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
+      "archived_at": "2027-01-02T06:30:40.119157+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -775,7 +775,7 @@
       "media_local_path": "media/IranintlTV_374173_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374173_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975253+00:00"
+      "archived_at": "2027-01-02T06:30:40.425717+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -793,7 +793,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337842+00:00"
+      "archived_at": "2027-01-02T06:30:40.717186+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,25 +811,25 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.774739+00:00"
+      "archived_at": "2027-01-02T06:30:41.224989+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17064,
-      "message_link": "https://t.me/zedTV/17064",
+      "message_id": 17065,
+      "message_link": "https://t.me/zedTV/17065",
       "text": "نیویورک تایمز: منزلش هدف قرار گرفت.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "04:49:18",
-      "gregorian_utc": "2027-01-02T01:19:18+00:00",
+      "tehran_time": "04:52:20",
+      "gregorian_utc": "2027-01-02T01:22:20+00:00",
       "media_type": "photo",
-      "media_size_bytes": 16010,
-      "media_size_human": "15.63 KB",
+      "media_size_bytes": 15947,
+      "media_size_human": "15.57 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_17064_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17064_photo.jpg",
+      "media_local_path": "media/zedTV_17065_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17065_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582880+00:00"
+      "archived_at": "2027-01-02T06:30:40.119186+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -847,7 +847,7 @@
       "media_local_path": "media/IranintlTV_374172_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374172_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975301+00:00"
+      "archived_at": "2027-01-02T06:30:40.425766+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -865,7 +865,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337857+00:00"
+      "archived_at": "2027-01-02T06:30:40.717200+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,25 +883,25 @@
       "media_local_path": "media/Mellig_124778_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124778_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774801+00:00"
+      "archived_at": "2027-01-02T06:30:41.225059+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17063,
-      "message_link": "https://t.me/zedTV/17063",
-      "text": "نیویورک تایمز: منزلش هدف قرار گرفت",
+      "message_id": 17064,
+      "message_link": "https://t.me/zedTV/17064",
+      "text": "نیویورک تایمز: منزلش هدف قرار گرفت.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "04:45:55",
-      "gregorian_utc": "2027-01-02T01:15:55+00:00",
+      "tehran_time": "04:49:18",
+      "gregorian_utc": "2027-01-02T01:19:18+00:00",
       "media_type": "photo",
-      "media_size_bytes": 43740,
-      "media_size_human": "42.71 KB",
+      "media_size_bytes": 16010,
+      "media_size_human": "15.63 KB",
       "media_downloaded": true,
-      "media_local_path": "media/zedTV_17063_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17063_photo.jpg",
+      "media_local_path": "media/zedTV_17064_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17064_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.582902+00:00"
+      "archived_at": "2027-01-02T06:30:40.119212+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -919,7 +919,7 @@
       "media_local_path": "media/IranintlTV_374171_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374171_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975346+00:00"
+      "archived_at": "2027-01-02T06:30:40.425900+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -937,7 +937,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337872+00:00"
+      "archived_at": "2027-01-02T06:30:40.717214+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,25 +955,25 @@
       "media_local_path": "media/Mellig_124777_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124777_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774825+00:00"
+      "archived_at": "2027-01-02T06:30:41.225090+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17062,
-      "message_link": "https://t.me/zedTV/17062",
-      "text": "نیویورک تایمز: منازل چهار مقام ارشد جمهوری اسلامی هدف حملات قرار گرفت.\nعارف، قالیباف، محسنی اژه‌ای و اسکندر مؤمنی در لیست اهداف این حملات هستند.\nگزارش‌ها از اصابت به محل اقامت این چهار مقام بلندپایه رژیم خبر می‌دهند.",
+      "message_id": 17063,
+      "message_link": "https://t.me/zedTV/17063",
+      "text": "نیویورک تایمز: منزلش هدف قرار گرفت",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "04:09:42",
-      "gregorian_utc": "2027-01-02T00:39:42+00:00",
-      "media_type": null,
-      "media_size_bytes": 0,
-      "media_size_human": null,
-      "media_downloaded": false,
-      "media_local_path": null,
-      "media_link": null,
-      "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582919+00:00"
+      "tehran_time": "04:45:55",
+      "gregorian_utc": "2027-01-02T01:15:55+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 43740,
+      "media_size_human": "42.71 KB",
+      "media_downloaded": true,
+      "media_local_path": "media/zedTV_17063_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17063_photo.jpg",
+      "no_media_reason": null,
+      "archived_at": "2027-01-02T06:30:40.119234+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -991,7 +991,7 @@
       "media_local_path": "media/IranintlTV_374170_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374170_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975416+00:00"
+      "archived_at": "2027-01-02T06:30:40.425973+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1009,7 +1009,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337887+00:00"
+      "archived_at": "2027-01-02T06:30:40.717229+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,17 +1027,17 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.774845+00:00"
+      "archived_at": "2027-01-02T06:30:41.225114+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
       "channel_username": "zedTV",
-      "message_id": 17061,
-      "message_link": "https://t.me/zedTV/17061",
-      "text": "طبق گزارش های منتشر شده هدف حمله به مشهد مجتبی خامنه ای بوده است.",
+      "message_id": 17062,
+      "message_link": "https://t.me/zedTV/17062",
+      "text": "نیویورک تایمز: منازل چهار مقام ارشد جمهوری اسلامی هدف حملات قرار گرفت.\nعارف، قالیباف، محسنی اژه‌ای و اسکندر مؤمنی در لیست اهداف این حملات هستند.\nگزارش‌ها از اصابت به محل اقامت این چهار مقام بلندپایه رژیم خبر می‌دهند.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "03:40:33",
-      "gregorian_utc": "2027-01-02T00:10:33+00:00",
+      "tehran_time": "04:09:42",
+      "gregorian_utc": "2027-01-02T00:39:42+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1045,7 +1045,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:31.582935+00:00"
+      "archived_at": "2027-01-02T06:30:40.119252+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
@@ -1063,7 +1063,7 @@
       "media_local_path": "media/IranintlTV_374169_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374169_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:31.975476+00:00"
+      "archived_at": "2027-01-02T06:30:40.426036+00:00"
     },
     {
       "channel_name": "Satellites Last News",
@@ -1081,7 +1081,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T06:20:32.337902+00:00"
+      "archived_at": "2027-01-02T06:30:40.717243+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124775_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124775_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T06:20:32.774885+00:00"
+      "archived_at": "2027-01-02T06:30:41.225163+00:00"
     }
   ]
 }
