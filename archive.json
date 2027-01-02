@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T19:43:18.096197+00:00",
-  "shamsi_generated": "1405/10/12 19:43:18 تهران",
+  "generated_at": "2027-01-02T19:54:00.051972+00:00",
+  "shamsi_generated": "1405/10/12 19:54:00 تهران",
   "channels": [
     {
       "username": "zedTV",
@@ -37,35 +37,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457827+00:00"
+      "archived_at": "2027-01-02T19:50:37.255664+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374311,
-      "message_link": "https://t.me/IranintlTV/374311",
-      "text": "عباس عراقچی، وزیر خارجه جمهوری اسلامی، عصر و شامگاه شنبه دوازدهم دی‌ماه، با وزرای خارجه قطر، آذربایجان، مصر، عربستان سعودی و روسیه به‌صورت تلفنی گفت‌وگو کرد.\n\nبر اساس اعلام کانال تلگرامی عباس عراقچی، وزیر خارجه جمهوری اسلامی در تماس با همتایان خود درباره آخرین تحولات منطقه و حملات آمریکا و اسرائیل به ایران رایزنی کرده است.\nhttps://iranintl.com/202701027586",
+      "message_id": 374313,
+      "message_link": "https://t.me/IranintlTV/374313",
+      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، گفت: «کشته شدن مجتبی خامنه‌ای و تضعیف توانمندی‌های جمهوری اسلامی نه‌تنها به سود اسرائیل و آمریکا، بلکه به نفع تمام جهان است.»\n@iranintltv",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:58:04",
-      "gregorian_utc": "2027-01-02T19:28:04+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 155516,
-      "media_size_human": "151.87 KB",
+      "tehran_time": "23:17:39",
+      "gregorian_utc": "2027-01-02T19:47:39+00:00",
+      "media_type": "video",
+      "media_size_bytes": 510565,
+      "media_size_human": "498.60 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374311_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374311_photo.jpg",
+      "media_local_path": "media/IranintlTV_374313_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374313_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.785228+00:00"
+      "archived_at": "2027-01-02T19:50:37.625018+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77087,
-      "message_link": "https://t.me/satlastnews/77087",
-      "text": "انفجار مهیب در بروجرد",
+      "message_id": 77089,
+      "message_link": "https://t.me/satlastnews/77089",
+      "text": "از حضور در خیابان، پشت‌بام و نزدیک پنجره‌ها اجتناب فرمایید",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "19:59:32",
-      "gregorian_utc": "2027-01-02T16:29:32+00:00",
+      "tehran_time": "23:19:57",
+      "gregorian_utc": "2027-01-02T19:49:57+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -73,7 +73,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131694+00:00"
+      "archived_at": "2027-01-02T19:50:38.042129+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -91,7 +91,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فقط شامل پیش‌نمایش لینک است (بدون فایل قابل دانلود).",
-      "archived_at": "2027-01-02T19:40:31.464246+00:00"
+      "archived_at": "2027-01-02T19:50:38.440379+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -109,35 +109,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457857+00:00"
+      "archived_at": "2027-01-02T19:50:37.255704+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374310,
-      "message_link": "https://t.me/IranintlTV/374310",
-      "text": "جمشید برزگر، روزنامه‌نگار و تحلیل‌گر سیاسی، گفت با کشته شدن مجتبی خامنه‌ای، احتمال دستیابی به اجماع در حاکمیت برای تعیین چهارمین رهبر جمهوری اسلامی در آینده قابل پیش‌بینی بسیار اندک است.\n@iranintltv",
+      "message_id": 374312,
+      "message_link": "https://t.me/IranintlTV/374312",
+      "text": "معاون سیاسی، امنیتی و اجتماعی استانداری مرکزی شامگاه شنبه دوازدهم دی‌ماه اعلام کرد که پتروشیمی شازند برای دومین بار مورد حمله قرار گرفت.\n\nپیش‌تر رسانه‌های ایران گزارش داده بودند که ظهر شنبه نیز سه واحد پتروشیمی شازند مورد حمله قرار گرفته بود.\nhttps://iranintl.com/202701023934",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:57:23",
-      "gregorian_utc": "2027-01-02T19:27:23+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2334783,
-      "media_size_human": "2.23 MB",
+      "tehran_time": "23:14:02",
+      "gregorian_utc": "2027-01-02T19:44:02+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 59460,
+      "media_size_human": "58.07 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374310_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374310_video.mp4",
+      "media_local_path": "media/IranintlTV_374312_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374312_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.785271+00:00"
+      "archived_at": "2027-01-02T19:50:37.625117+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77086,
-      "message_link": "https://t.me/satlastnews/77086",
-      "text": "اپلیکیشن و وبسایت همراه من از صبح امروز به طور کامل از دسترس خارج شده",
+      "message_id": 77088,
+      "message_link": "https://t.me/satlastnews/77088",
+      "text": "دوستان حالتون چطوره؟\nشهرتون محلتون امنه ؟",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "19:51:24",
-      "gregorian_utc": "2027-01-02T16:21:24+00:00",
+      "tehran_time": "23:19:49",
+      "gregorian_utc": "2027-01-02T19:49:49+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -145,7 +145,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131713+00:00"
+      "archived_at": "2027-01-02T19:50:38.042155+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -163,7 +163,7 @@
       "media_local_path": "media/Mellig_124857_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124857_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464281+00:00"
+      "archived_at": "2027-01-02T19:50:38.440438+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -181,35 +181,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457875+00:00"
+      "archived_at": "2027-01-02T19:50:37.255728+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374309,
-      "message_link": "https://t.me/IranintlTV/374309",
-      "text": "🎧نسخه صوتی چشم‌انداز: چرا آمریکا و اسرائیل دوباره به ایران حمله کردند؟\n@iranintlTV",
+      "message_id": 374311,
+      "message_link": "https://t.me/IranintlTV/374311",
+      "text": "عباس عراقچی، وزیر خارجه جمهوری اسلامی، عصر و شامگاه شنبه دوازدهم دی‌ماه، با وزرای خارجه قطر، آذربایجان، مصر، عربستان سعودی و روسیه به‌صورت تلفنی گفت‌وگو کرد.\n\nبر اساس اعلام کانال تلگرامی عباس عراقچی، وزیر خارجه جمهوری اسلامی در تماس با همتایان خود درباره آخرین تحولات منطقه و حملات آمریکا و اسرائیل به ایران رایزنی کرده است.\nhttps://iranintl.com/202701027586",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:50:38",
-      "gregorian_utc": "2027-01-02T19:20:38+00:00",
-      "media_type": "audio",
-      "media_size_bytes": 32351187,
-      "media_size_human": "30.85 MB",
+      "tehran_time": "22:58:04",
+      "gregorian_utc": "2027-01-02T19:28:04+00:00",
+      "media_type": "photo",
+      "media_size_bytes": 155516,
+      "media_size_human": "151.87 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374309_audio.mp3",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374309_audio.mp3",
+      "media_local_path": "media/IranintlTV_374311_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374311_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795356+00:00"
+      "archived_at": "2027-01-02T19:50:37.625197+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77085,
-      "message_link": "https://t.me/satlastnews/77085",
-      "text": "**یه جمله رو با خودمون تکرار کنیم: اینترنت نباید قطع باشد!\n\nاگر کسی هزینه کرده، VPN خریده، سیم کارت پرو داره یا به هر طریقی به خاطر امورات زندگیش خودشو به اینترنت رسونده رو سرزنش نکنیم ... !\n\nاینترنت نباید قطع باشد، مقصر مردم نیستند!**",
+      "message_id": 77087,
+      "message_link": "https://t.me/satlastnews/77087",
+      "text": "انفجار مهیب در بروجرد",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "18:14:29",
-      "gregorian_utc": "2027-01-02T14:44:29+00:00",
+      "tehran_time": "19:59:32",
+      "gregorian_utc": "2027-01-02T16:29:32+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -217,7 +217,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131750+00:00"
+      "archived_at": "2027-01-02T19:50:38.042173+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -235,7 +235,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464306+00:00"
+      "archived_at": "2027-01-02T19:50:38.440460+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -253,35 +253,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457893+00:00"
+      "archived_at": "2027-01-02T19:50:37.255753+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374308,
-      "message_link": "https://t.me/IranintlTV/374308",
-      "text": "خبرگزاری تسنیم، رسانه وابسته به سپاه، شامگاه شنبه دوازدهم دی‌ماه، از شنیده شدن صدای انفجار در تبریز خبر داد.\n\nاین خبرگزاری همچنین از شنیده شدن صدای انفجار در اهواز خبر داد.\nhttps://iranintl.com/202701025322",
+      "message_id": 374310,
+      "message_link": "https://t.me/IranintlTV/374310",
+      "text": "جمشید برزگر، روزنامه‌نگار و تحلیل‌گر سیاسی، گفت با کشته شدن مجتبی خامنه‌ای، احتمال دستیابی به اجماع در حاکمیت برای تعیین چهارمین رهبر جمهوری اسلامی در آینده قابل پیش‌بینی بسیار اندک است.\n@iranintltv",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:48:40",
-      "gregorian_utc": "2027-01-02T19:18:40+00:00",
-      "media_type": "photo",
-      "media_size_bytes": 61109,
-      "media_size_human": "59.68 KB",
+      "tehran_time": "22:57:23",
+      "gregorian_utc": "2027-01-02T19:27:23+00:00",
+      "media_type": "video",
+      "media_size_bytes": 2334783,
+      "media_size_human": "2.23 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374308_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374308_photo.jpg",
+      "media_local_path": "media/IranintlTV_374310_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374310_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795424+00:00"
+      "archived_at": "2027-01-02T19:50:37.625248+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77084,
-      "message_link": "https://t.me/satlastnews/77084",
-      "text": "اینترنت های پرو، که اون همه بابتشون هزینه از مردم گرفتن هم قطع کردن!",
+      "message_id": 77086,
+      "message_link": "https://t.me/satlastnews/77086",
+      "text": "اپلیکیشن و وبسایت همراه من از صبح امروز به طور کامل از دسترس خارج شده",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "16:58:55",
-      "gregorian_utc": "2027-01-02T13:28:55+00:00",
+      "tehran_time": "19:51:24",
+      "gregorian_utc": "2027-01-02T16:21:24+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -289,7 +289,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131766+00:00"
+      "archived_at": "2027-01-02T19:50:38.042193+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -307,7 +307,7 @@
       "media_local_path": "media/Mellig_124855_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124855_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464338+00:00"
+      "archived_at": "2027-01-02T19:50:38.440504+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -325,35 +325,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457909+00:00"
+      "archived_at": "2027-01-02T19:50:37.255776+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374307,
-      "message_link": "https://t.me/IranintlTV/374307",
-      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال در شامگاه شنبه ۱۲ دی، صدای انفجارهای پیاپی و فعالیت پدافند را در منطقه سه تهران نشان می‌دهد.",
+      "message_id": 374309,
+      "message_link": "https://t.me/IranintlTV/374309",
+      "text": "🎧نسخه صوتی چشم‌انداز: چرا آمریکا و اسرائیل دوباره به ایران حمله کردند؟\n@iranintlTV",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:48:37",
-      "gregorian_utc": "2027-01-02T19:18:37+00:00",
-      "media_type": "video",
-      "media_size_bytes": 2303349,
-      "media_size_human": "2.20 MB",
+      "tehran_time": "22:50:38",
+      "gregorian_utc": "2027-01-02T19:20:38+00:00",
+      "media_type": "audio",
+      "media_size_bytes": 32351187,
+      "media_size_human": "30.85 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374307_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374307_video.mp4",
+      "media_local_path": "media/IranintlTV_374309_audio.mp3",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374309_audio.mp3",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795449+00:00"
+      "archived_at": "2027-01-02T19:50:37.691664+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77083,
-      "message_link": "https://t.me/satlastnews/77083",
-      "text": "⭕️ فرکانس های شبکه های الجزایر در ماهواره بدر:\n\nAljazeera HD\nAljazeera English HD\nAljazeera Mubasher HD\nAljazeera Mubasher 2 HD\n\nBadr 26.0°E\n11045 H 27500 \n11604 H 27500\n\n@SatLastNews",
+      "message_id": 77085,
+      "message_link": "https://t.me/satlastnews/77085",
+      "text": "**یه جمله رو با خودمون تکرار کنیم: اینترنت نباید قطع باشد!\n\nاگر کسی هزینه کرده، VPN خریده، سیم کارت پرو داره یا به هر طریقی به خاطر امورات زندگیش خودشو به اینترنت رسونده رو سرزنش نکنیم ... !\n\nاینترنت نباید قطع باشد، مقصر مردم نیستند!**",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "15:40:10",
-      "gregorian_utc": "2027-01-02T12:10:10+00:00",
+      "tehran_time": "18:14:29",
+      "gregorian_utc": "2027-01-02T14:44:29+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -361,7 +361,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131793+00:00"
+      "archived_at": "2027-01-02T19:50:38.042248+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -379,7 +379,7 @@
       "media_local_path": "media/Mellig_124854_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124854_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464363+00:00"
+      "archived_at": "2027-01-02T19:50:38.440538+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -397,35 +397,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457925+00:00"
+      "archived_at": "2027-01-02T19:50:37.255798+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374306,
-      "message_link": "https://t.me/IranintlTV/374306",
-      "text": "آویگدور لیبرمن، وزیر دفاع اسرائیل، اعلام کرد در حملات اخیر به ایران، ۲۳ نفر از فرماندهان نظامی و افراد کلیدی مرتبط با برنامه‌های تسلیحات هسته‌ای و شیمیایی جمهوری اسلامی کشته شده‌اند.\n\nلیبرمن شنبه ۱۲ دی در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در پاسخ به پرسشی درباره کشته شدن مقام‌های ارشد جمهوری اسلامی هم‌زمان با حمله به مجتبی خامنه‌ای گفت این افراد در حوزه‌های فرماندهی نظامی و فعالیت‌های علمی مرتبط با توسعه تسلیحات نقش داشتند.\n\nاو گفت هر یک از ۲۳ فرد کشته‌شده، از چهره‌های دارای دانش تخصصی یا فرماندهان نظامی بودند که در پیشبرد برنامه‌های تسلیحاتی جمهوری اسلامی نقش داشتند.\nhttps://iranintl.com/202701027191",
+      "message_id": 374308,
+      "message_link": "https://t.me/IranintlTV/374308",
+      "text": "خبرگزاری تسنیم، رسانه وابسته به سپاه، شامگاه شنبه دوازدهم دی‌ماه، از شنیده شدن صدای انفجار در تبریز خبر داد.\n\nاین خبرگزاری همچنین از شنیده شدن صدای انفجار در اهواز خبر داد.\nhttps://iranintl.com/202701025322",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:46:50",
-      "gregorian_utc": "2027-01-02T19:16:50+00:00",
+      "tehran_time": "22:48:40",
+      "gregorian_utc": "2027-01-02T19:18:40+00:00",
       "media_type": "photo",
-      "media_size_bytes": 158650,
-      "media_size_human": "154.93 KB",
+      "media_size_bytes": 61109,
+      "media_size_human": "59.68 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374306_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374306_photo.jpg",
+      "media_local_path": "media/IranintlTV_374308_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374308_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795504+00:00"
+      "archived_at": "2027-01-02T19:50:37.691792+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77082,
-      "message_link": "https://t.me/satlastnews/77082",
-      "text": "اگر می تونید همدیگه رو برای اتصال راهنمایی کنید، زیر این پست کامنت بذارید",
+      "message_id": 77084,
+      "message_link": "https://t.me/satlastnews/77084",
+      "text": "اینترنت های پرو، که اون همه بابتشون هزینه از مردم گرفتن هم قطع کردن!",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "15:36:56",
-      "gregorian_utc": "2027-01-02T12:06:56+00:00",
+      "tehran_time": "16:58:55",
+      "gregorian_utc": "2027-01-02T13:28:55+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -433,7 +433,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131807+00:00"
+      "archived_at": "2027-01-02T19:50:38.042267+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -451,7 +451,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464377+00:00"
+      "archived_at": "2027-01-02T19:50:38.440557+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -469,35 +469,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457939+00:00"
+      "archived_at": "2027-01-02T19:50:37.255816+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374305,
-      "message_link": "https://t.me/IranintlTV/374305",
-      "text": "چرا آمریکا و اسرائیل دوباره به ایران حمله کردند؟\n\nچشم‌انداز با مهدی مهدوی‌آزاد\n\nhttps://youtu.be/DXGsGemIpVs\n@iranintltv",
+      "message_id": 374307,
+      "message_link": "https://t.me/IranintlTV/374307",
+      "text": "یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال در شامگاه شنبه ۱۲ دی، صدای انفجارهای پیاپی و فعالیت پدافند را در منطقه سه تهران نشان می‌دهد.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:45:39",
-      "gregorian_utc": "2027-01-02T19:15:39+00:00",
+      "tehran_time": "22:48:37",
+      "gregorian_utc": "2027-01-02T19:18:37+00:00",
       "media_type": "video",
-      "media_size_bytes": 6862413,
-      "media_size_human": "6.54 MB",
+      "media_size_bytes": 2303349,
+      "media_size_human": "2.20 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374305_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374305_video.mp4",
+      "media_local_path": "media/IranintlTV_374307_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374307_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795531+00:00"
+      "archived_at": "2027-01-02T19:50:37.691835+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77078,
-      "message_link": "https://t.me/satlastnews/77078",
-      "text": "خلاصه خبر ها:\n\n۵ ساعت پیش، دور سوم جنگ اسرائیل و آمریکا با ایران آغاز شد\n\nاین جنگ این بار با بمباران مشهد آغاز شد.\n\nبه بیش ده ها شهر ایران به شکل های مختلف حمله شده.\n\nخبر های رسمی و غیر رسمی از کشته شدن تعدادی از مقامات حکایت دارند.\n\nسپاه نیز اعلام کرده که مقرهای آمریکا در منطقه را مورد حمله قرار داده.",
+      "message_id": 77083,
+      "message_link": "https://t.me/satlastnews/77083",
+      "text": "⭕️ فرکانس های شبکه های الجزایر در ماهواره بدر:\n\nAljazeera HD\nAljazeera English HD\nAljazeera Mubasher HD\nAljazeera Mubasher 2 HD\n\nBadr 26.0°E\n11045 H 27500 \n11604 H 27500\n\n@SatLastNews",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "07:12:17",
-      "gregorian_utc": "2027-01-02T03:42:17+00:00",
+      "tehran_time": "15:40:10",
+      "gregorian_utc": "2027-01-02T12:10:10+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -505,7 +505,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131819+00:00"
+      "archived_at": "2027-01-02T19:50:38.042314+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -523,7 +523,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464401+00:00"
+      "archived_at": "2027-01-02T19:50:38.440585+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -541,35 +541,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457966+00:00"
+      "archived_at": "2027-01-02T19:50:37.255849+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374304,
-      "message_link": "https://t.me/IranintlTV/374304",
-      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، گفت جمهوری اسلامی هنوز در زمینه تسلیحات شیمیایی به توانایی لازم برای تهدید اسرائیل دست نیافته بود، اما پیشرفت تحقیقات و توسعه این تسلیحات، زنگ خطر را به صدا درآورد و اقدام نظامی را ضروری کرد.\n\nآیزنکوت شنبه ۱۲ دی در نشست خبری مشترک با آویگدور لیبرمن، وزیر دفاع اسرائیل، در پاسخ به پرسش خبرنگار شبکه ۱۲ گفت حدود دو ماه پیش از تحولات نگران‌کننده در برنامه تحقیق و توسعه تسلیحات شیمیایی جمهوری اسلامی مطلع شده بود.\n\nاو افزود: «هنوز توانایی‌ای وجود ندارد که اسرائیل را تهدید کند، اما همین تحقیقات و فعالیت‌های توسعه‌ای زنگ خطر را به صدا درآورد و اقدام را ضروری کرد.»\n\nنخست‌وزیر اسرائیل همچنین در پاسخ به پرسشی درباره انگیزه‌های سیاسی حمله به ایران گفت پیش‌تر نیز از عملیات نظامی علیه جمهوری اسلامی حمایت کرده و همواره معتقد بوده است که اسرائیل نباید به‌تنهایی وارد چنین عملیاتی شود.\nhttps://iranintl.com/202701022566",
+      "message_id": 374306,
+      "message_link": "https://t.me/IranintlTV/374306",
+      "text": "آویگدور لیبرمن، وزیر دفاع اسرائیل، اعلام کرد در حملات اخیر به ایران، ۲۳ نفر از فرماندهان نظامی و افراد کلیدی مرتبط با برنامه‌های تسلیحات هسته‌ای و شیمیایی جمهوری اسلامی کشته شده‌اند.\n\nلیبرمن شنبه ۱۲ دی در نشست خبری مشترک با گادی آیزنکوت، نخست‌وزیر اسرائیل، در پاسخ به پرسشی درباره کشته شدن مقام‌های ارشد جمهوری اسلامی هم‌زمان با حمله به مجتبی خامنه‌ای گفت این افراد در حوزه‌های فرماندهی نظامی و فعالیت‌های علمی مرتبط با توسعه تسلیحات نقش داشتند.\n\nاو گفت هر یک از ۲۳ فرد کشته‌شده، از چهره‌های دارای دانش تخصصی یا فرماندهان نظامی بودند که در پیشبرد برنامه‌های تسلیحاتی جمهوری اسلامی نقش داشتند.\nhttps://iranintl.com/202701027191",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:30:33",
-      "gregorian_utc": "2027-01-02T19:00:33+00:00",
+      "tehran_time": "22:46:50",
+      "gregorian_utc": "2027-01-02T19:16:50+00:00",
       "media_type": "photo",
-      "media_size_bytes": 201863,
-      "media_size_human": "197.13 KB",
+      "media_size_bytes": 158650,
+      "media_size_human": "154.93 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374304_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374304_photo.jpg",
+      "media_local_path": "media/IranintlTV_374306_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374306_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795595+00:00"
+      "archived_at": "2027-01-02T19:50:37.691928+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77077,
-      "message_link": "https://t.me/satlastnews/77077",
-      "text": "انفجار شدید در کرمانشاه",
+      "message_id": 77082,
+      "message_link": "https://t.me/satlastnews/77082",
+      "text": "اگر می تونید همدیگه رو برای اتصال راهنمایی کنید، زیر این پست کامنت بذارید",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:58:42",
-      "gregorian_utc": "2027-01-02T03:28:42+00:00",
+      "tehran_time": "15:36:56",
+      "gregorian_utc": "2027-01-02T12:06:56+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -577,7 +577,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131831+00:00"
+      "archived_at": "2027-01-02T19:50:38.042332+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -595,7 +595,7 @@
       "media_local_path": "media/Mellig_124851_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124851_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464437+00:00"
+      "archived_at": "2027-01-02T19:50:38.440636+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -613,35 +613,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457981+00:00"
+      "archived_at": "2027-01-02T19:50:37.255868+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374303,
-      "message_link": "https://t.me/IranintlTV/374303",
-      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال، گفت مجتبی خامنه‌ای رهبری بود که در مخفیگاه آغاز شد و در مخفیگاه به پایان رسید. او افزود کشته شدن پی‌درپی علی و مجتبی خامنه‌ای، نهاد رهبری و سپاه پاسداران را متزلزل می‌کند و روند فروپاشی جمهوری اسلامی را سرعت می‌بخشد.\n@iranintltv",
+      "message_id": 374305,
+      "message_link": "https://t.me/IranintlTV/374305",
+      "text": "چرا آمریکا و اسرائیل دوباره به ایران حمله کردند؟\n\nچشم‌انداز با مهدی مهدوی‌آزاد\n\nhttps://youtu.be/DXGsGemIpVs\n@iranintltv",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:24:58",
-      "gregorian_utc": "2027-01-02T18:54:58+00:00",
+      "tehran_time": "22:45:39",
+      "gregorian_utc": "2027-01-02T19:15:39+00:00",
       "media_type": "video",
-      "media_size_bytes": 4118414,
-      "media_size_human": "3.93 MB",
+      "media_size_bytes": 6862413,
+      "media_size_human": "6.54 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374303_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374303_video.mp4",
+      "media_local_path": "media/IranintlTV_374305_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374305_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795629+00:00"
+      "archived_at": "2027-01-02T19:50:37.691971+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77076,
-      "message_link": "https://t.me/satlastnews/77076",
-      "text": "انفجار مجدد در قم",
+      "message_id": 77078,
+      "message_link": "https://t.me/satlastnews/77078",
+      "text": "خلاصه خبر ها:\n\n۵ ساعت پیش، دور سوم جنگ اسرائیل و آمریکا با ایران آغاز شد\n\nاین جنگ این بار با بمباران مشهد آغاز شد.\n\nبه بیش ده ها شهر ایران به شکل های مختلف حمله شده.\n\nخبر های رسمی و غیر رسمی از کشته شدن تعدادی از مقامات حکایت دارند.\n\nسپاه نیز اعلام کرده که مقرهای آمریکا در منطقه را مورد حمله قرار داده.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:58:30",
-      "gregorian_utc": "2027-01-02T03:28:30+00:00",
+      "tehran_time": "07:12:17",
+      "gregorian_utc": "2027-01-02T03:42:17+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -649,7 +649,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131842+00:00"
+      "archived_at": "2027-01-02T19:50:38.042349+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -667,7 +667,7 @@
       "media_local_path": "media/Mellig_124850_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124850_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464463+00:00"
+      "archived_at": "2027-01-02T19:50:38.440675+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -685,35 +685,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.457994+00:00"
+      "archived_at": "2027-01-02T19:50:37.255885+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374302,
-      "message_link": "https://t.me/IranintlTV/374302",
-      "text": "وزارت دفاع عربستان سعودی اعلام کرد شرکت پتروشیمی «کیان» و مجتمع «شورون فیلیپس» در شهر صنعتی الجبیل، واقع در شرق این کشور، هدف حملاتی از مبدا ایران قرار گرفته‌اند.\n\nسخنگوی وزارت دفاع عربستان سعودی شنبه ۱۲ دی در دو پیام جداگانه در شبکه ایکس، حملات به این دو مجموعه پتروشیمی را محکوم کرد.\n\nوزارت دفاع عربستان سعودی در این پیام‌ها جزئیاتی درباره میزان خسارت‌های واردشده، تلفات احتمالی یا تاثیر حملات بر فعالیت این دو مجتمع ارائه نکرد.\nhttps://iranintl.com/202701020897",
+      "message_id": 374304,
+      "message_link": "https://t.me/IranintlTV/374304",
+      "text": "گادی آیزنکوت، نخست‌وزیر اسرائیل، گفت جمهوری اسلامی هنوز در زمینه تسلیحات شیمیایی به توانایی لازم برای تهدید اسرائیل دست نیافته بود، اما پیشرفت تحقیقات و توسعه این تسلیحات، زنگ خطر را به صدا درآورد و اقدام نظامی را ضروری کرد.\n\nآیزنکوت شنبه ۱۲ دی در نشست خبری مشترک با آویگدور لیبرمن، وزیر دفاع اسرائیل، در پاسخ به پرسش خبرنگار شبکه ۱۲ گفت حدود دو ماه پیش از تحولات نگران‌کننده در برنامه تحقیق و توسعه تسلیحات شیمیایی جمهوری اسلامی مطلع شده بود.\n\nاو افزود: «هنوز توانایی‌ای وجود ندارد که اسرائیل را تهدید کند، اما همین تحقیقات و فعالیت‌های توسعه‌ای زنگ خطر را به صدا درآورد و اقدام را ضروری کرد.»\n\nنخست‌وزیر اسرائیل همچنین در پاسخ به پرسشی درباره انگیزه‌های سیاسی حمله به ایران گفت پیش‌تر نیز از عملیات نظامی علیه جمهوری اسلامی حمایت کرده و همواره معتقد بوده است که اسرائیل نباید به‌تنهایی وارد چنین عملیاتی شود.\nhttps://iranintl.com/202701022566",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:14:45",
-      "gregorian_utc": "2027-01-02T18:44:45+00:00",
+      "tehran_time": "22:30:33",
+      "gregorian_utc": "2027-01-02T19:00:33+00:00",
       "media_type": "photo",
-      "media_size_bytes": 61032,
-      "media_size_human": "59.60 KB",
+      "media_size_bytes": 201863,
+      "media_size_human": "197.13 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374302_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374302_photo.jpg",
+      "media_local_path": "media/IranintlTV_374304_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374304_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795669+00:00"
+      "archived_at": "2027-01-02T19:50:37.692097+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77075,
-      "message_link": "https://t.me/satlastnews/77075",
-      "text": "انفجار مجدد در شیراز",
+      "message_id": 77077,
+      "message_link": "https://t.me/satlastnews/77077",
+      "text": "انفجار شدید در کرمانشاه",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:56:44",
-      "gregorian_utc": "2027-01-02T03:26:44+00:00",
+      "tehran_time": "06:58:42",
+      "gregorian_utc": "2027-01-02T03:28:42+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -721,7 +721,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131853+00:00"
+      "archived_at": "2027-01-02T19:50:38.042365+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -739,7 +739,7 @@
       "media_local_path": "media/Mellig_124849_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124849_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464481+00:00"
+      "archived_at": "2027-01-02T19:50:38.440699+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -757,35 +757,35 @@
       "media_local_path": "media/zedTV_17111_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17111_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.458042+00:00"
+      "archived_at": "2027-01-02T19:50:37.255944+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374301,
-      "message_link": "https://t.me/IranintlTV/374301",
-      "text": "نجات بهرامی، تحلیل‌گر سیاسی، گفت گستردگی حملات و هدف قرار گرفتن رهبر و مقام‌های ارشد جمهوری اسلامی نشان می‌دهد هدف آمریکا و اسرائیل فراتر از مهار برنامه هسته‌ای و در جهت فروپاشی جمهوری اسلامی است.\n\nاو احتمال نقش‌آفرینی اصلاح‌طلبان در ساختار قدرت پس از این حملات را بسیار ناچیز دانست.\n@iranintltv",
+      "message_id": 374303,
+      "message_link": "https://t.me/IranintlTV/374303",
+      "text": "مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال، گفت مجتبی خامنه‌ای رهبری بود که در مخفیگاه آغاز شد و در مخفیگاه به پایان رسید. او افزود کشته شدن پی‌درپی علی و مجتبی خامنه‌ای، نهاد رهبری و سپاه پاسداران را متزلزل می‌کند و روند فروپاشی جمهوری اسلامی را سرعت می‌بخشد.\n@iranintltv",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:13:55",
-      "gregorian_utc": "2027-01-02T18:43:55+00:00",
+      "tehran_time": "22:24:58",
+      "gregorian_utc": "2027-01-02T18:54:58+00:00",
       "media_type": "video",
-      "media_size_bytes": 3692630,
-      "media_size_human": "3.52 MB",
+      "media_size_bytes": 4118414,
+      "media_size_human": "3.93 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374301_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374301_video.mp4",
+      "media_local_path": "media/IranintlTV_374303_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374303_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795700+00:00"
+      "archived_at": "2027-01-02T19:50:37.692146+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77074,
-      "message_link": "https://t.me/satlastnews/77074",
-      "text": "شنیده شدن دوباره صدای انفجارها در غرب تهران",
+      "message_id": 77076,
+      "message_link": "https://t.me/satlastnews/77076",
+      "text": "انفجار مجدد در قم",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:53:43",
-      "gregorian_utc": "2027-01-02T03:23:43+00:00",
+      "tehran_time": "06:58:30",
+      "gregorian_utc": "2027-01-02T03:28:30+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -793,7 +793,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131863+00:00"
+      "archived_at": "2027-01-02T19:50:38.042380+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -811,7 +811,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464501+00:00"
+      "archived_at": "2027-01-02T19:50:38.440726+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -829,35 +829,35 @@
       "media_local_path": "media/zedTV_17110_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17110_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.458068+00:00"
+      "archived_at": "2027-01-02T19:50:37.255977+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374300,
-      "message_link": "https://t.me/IranintlTV/374300",
-      "text": "جمهوری آذربایجان به جمهوری اسلامی اعلام کرد در صورت تکرار ورود پهپادها از ایران به حریم هوایی این کشور، نیروهای مسلح آذربایجان اقدامات متقابل انجام خواهند داد.\n\nبه گزارش یک منبع در دفتر ریاست‌جمهوری جمهوری آذربایجان، باکو شنبه ۱۲ دی این پیام را به مقام‌های جمهوری اسلامی منتقل کرده است.\n\nاین موضع پس از آن اعلام شد که وزارت خارجه جمهوری آذربایجان از ورود پهپادهایی از سمت ایران به حریم هوایی این کشور و خنثی‌سازی پنج فروند از آن‌ها خبر داد.\nhttps://iranintl.com/202701025719",
+      "message_id": 374302,
+      "message_link": "https://t.me/IranintlTV/374302",
+      "text": "وزارت دفاع عربستان سعودی اعلام کرد شرکت پتروشیمی «کیان» و مجتمع «شورون فیلیپس» در شهر صنعتی الجبیل، واقع در شرق این کشور، هدف حملاتی از مبدا ایران قرار گرفته‌اند.\n\nسخنگوی وزارت دفاع عربستان سعودی شنبه ۱۲ دی در دو پیام جداگانه در شبکه ایکس، حملات به این دو مجموعه پتروشیمی را محکوم کرد.\n\nوزارت دفاع عربستان سعودی در این پیام‌ها جزئیاتی درباره میزان خسارت‌های واردشده، تلفات احتمالی یا تاثیر حملات بر فعالیت این دو مجتمع ارائه نکرد.\nhttps://iranintl.com/202701020897",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:09:48",
-      "gregorian_utc": "2027-01-02T18:39:48+00:00",
+      "tehran_time": "22:14:45",
+      "gregorian_utc": "2027-01-02T18:44:45+00:00",
       "media_type": "photo",
-      "media_size_bytes": 172168,
-      "media_size_human": "168.13 KB",
+      "media_size_bytes": 61032,
+      "media_size_human": "59.60 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374300_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374300_photo.jpg",
+      "media_local_path": "media/IranintlTV_374302_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374302_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795740+00:00"
+      "archived_at": "2027-01-02T19:50:37.692209+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77073,
-      "message_link": "https://t.me/satlastnews/77073",
-      "text": "صدای چندین انفجار در اهواز",
+      "message_id": 77075,
+      "message_link": "https://t.me/satlastnews/77075",
+      "text": "انفجار مجدد در شیراز",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:47:39",
-      "gregorian_utc": "2027-01-02T03:17:39+00:00",
+      "tehran_time": "06:56:44",
+      "gregorian_utc": "2027-01-02T03:26:44+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -865,7 +865,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131873+00:00"
+      "archived_at": "2027-01-02T19:50:38.042395+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -883,7 +883,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464520+00:00"
+      "archived_at": "2027-01-02T19:50:38.440754+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -901,35 +901,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام حاوی محتوای رسانه‌ای است اما به دلیل حجم بالا قابل دانلود نبود. (حجم: 116.03 MB)",
-      "archived_at": "2027-01-02T19:40:30.458089+00:00"
+      "archived_at": "2027-01-02T19:50:37.256029+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374299,
-      "message_link": "https://t.me/IranintlTV/374299",
-      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از ایرانیان مقیم اسپانیا شنبه ۱۲ دی پس از انتشار خبر کشته شدن مجتبی خامنه‌ای در خیابان‌های مادرید مشغول شادی هستند.",
+      "message_id": 374301,
+      "message_link": "https://t.me/IranintlTV/374301",
+      "text": "نجات بهرامی، تحلیل‌گر سیاسی، گفت گستردگی حملات و هدف قرار گرفتن رهبر و مقام‌های ارشد جمهوری اسلامی نشان می‌دهد هدف آمریکا و اسرائیل فراتر از مهار برنامه هسته‌ای و در جهت فروپاشی جمهوری اسلامی است.\n\nاو احتمال نقش‌آفرینی اصلاح‌طلبان در ساختار قدرت پس از این حملات را بسیار ناچیز دانست.\n@iranintltv",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:05:18",
-      "gregorian_utc": "2027-01-02T18:35:18+00:00",
+      "tehran_time": "22:13:55",
+      "gregorian_utc": "2027-01-02T18:43:55+00:00",
       "media_type": "video",
-      "media_size_bytes": 5372006,
-      "media_size_human": "5.12 MB",
+      "media_size_bytes": 3692630,
+      "media_size_human": "3.52 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374299_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374299_video.mp4",
+      "media_local_path": "media/IranintlTV_374301_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374301_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795757+00:00"
+      "archived_at": "2027-01-02T19:50:37.692258+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77072,
-      "message_link": "https://t.me/satlastnews/77072",
-      "text": "خبرگزاری مهر: سایت هسته‌ای فردو هدف حملات اسرائیل و آمریکا قرار گرفته\n\nصداوسیما: فعلاً نشونه‌ای از انتشار مواد رادیواکتیوی در آسمان محدوده‌ی تأسیسات فردو نداریم",
+      "message_id": 77074,
+      "message_link": "https://t.me/satlastnews/77074",
+      "text": "شنیده شدن دوباره صدای انفجارها در غرب تهران",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:44:51",
-      "gregorian_utc": "2027-01-02T03:14:51+00:00",
+      "tehran_time": "06:53:43",
+      "gregorian_utc": "2027-01-02T03:23:43+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -937,7 +937,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131884+00:00"
+      "archived_at": "2027-01-02T19:50:38.042409+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -955,7 +955,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.464569+00:00"
+      "archived_at": "2027-01-02T19:50:38.440829+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -973,35 +973,35 @@
       "media_local_path": "media/zedTV_17108_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/zedTV_17108_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.458110+00:00"
+      "archived_at": "2027-01-02T19:50:37.256061+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374298,
-      "message_link": "https://t.me/IranintlTV/374298",
-      "text": "خبرگزاری فارس، رسانه وابسته به سپاه پاسداران، شامگاه شنبه دوازدهم دی‌ماه نوشت که بنا بر اعلام شرکت فولاد خوزستان، بخش‌های احیا، فولادسازی و زمزم مورد اصابت قرار گرفته‌اند.\n\nرسانه‌های ایران تا لحظه انتشار این خبر جزئیات بیشتری منتشر نکرده‌اند.\nhttps://iranintl.com/202701026977",
+      "message_id": 374300,
+      "message_link": "https://t.me/IranintlTV/374300",
+      "text": "جمهوری آذربایجان به جمهوری اسلامی اعلام کرد در صورت تکرار ورود پهپادها از ایران به حریم هوایی این کشور، نیروهای مسلح آذربایجان اقدامات متقابل انجام خواهند داد.\n\nبه گزارش یک منبع در دفتر ریاست‌جمهوری جمهوری آذربایجان، باکو شنبه ۱۲ دی این پیام را به مقام‌های جمهوری اسلامی منتقل کرده است.\n\nاین موضع پس از آن اعلام شد که وزارت خارجه جمهوری آذربایجان از ورود پهپادهایی از سمت ایران به حریم هوایی این کشور و خنثی‌سازی پنج فروند از آن‌ها خبر داد.\nhttps://iranintl.com/202701025719",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:03:41",
-      "gregorian_utc": "2027-01-02T18:33:41+00:00",
+      "tehran_time": "22:09:48",
+      "gregorian_utc": "2027-01-02T18:39:48+00:00",
       "media_type": "photo",
-      "media_size_bytes": 73211,
-      "media_size_human": "71.50 KB",
+      "media_size_bytes": 172168,
+      "media_size_human": "168.13 KB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374298_photo.jpg",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374298_photo.jpg",
+      "media_local_path": "media/IranintlTV_374300_photo.jpg",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374300_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795788+00:00"
+      "archived_at": "2027-01-02T19:50:37.692323+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77071,
-      "message_link": "https://t.me/satlastnews/77071",
-      "text": "ده انفجار دیگر در دقایق پیش در تهران گزارش شده",
+      "message_id": 77073,
+      "message_link": "https://t.me/satlastnews/77073",
+      "text": "صدای چندین انفجار در اهواز",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:38:29",
-      "gregorian_utc": "2027-01-02T03:08:29+00:00",
+      "tehran_time": "06:47:39",
+      "gregorian_utc": "2027-01-02T03:17:39+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1009,7 +1009,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131895+00:00"
+      "archived_at": "2027-01-02T19:50:38.042423+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1027,7 +1027,7 @@
       "media_local_path": "media/Mellig_124845_photo.jpg",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124845_photo.jpg",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464596+00:00"
+      "archived_at": "2027-01-02T19:50:38.440866+00:00"
     },
     {
       "channel_name": "ZED TV - ضد تی وی",
@@ -1045,35 +1045,35 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:30.458123+00:00"
+      "archived_at": "2027-01-02T19:50:37.256083+00:00"
     },
     {
       "channel_name": "Iran International ایران اینترنشنال",
       "channel_username": "IranintlTV",
-      "message_id": 374297,
-      "message_link": "https://t.me/IranintlTV/374297",
-      "text": "ویدیوی رسیده به ایران‌اینترنشنال در شنبه ۱۲ دی، حملات هوایی و انفجارهای پی در پی را در پادگاه جم استان بوشهر نشان می‌دهد.",
+      "message_id": 374299,
+      "message_link": "https://t.me/IranintlTV/374299",
+      "text": "ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از ایرانیان مقیم اسپانیا شنبه ۱۲ دی پس از انتشار خبر کشته شدن مجتبی خامنه‌ای در خیابان‌های مادرید مشغول شادی هستند.",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "22:02:49",
-      "gregorian_utc": "2027-01-02T18:32:49+00:00",
+      "tehran_time": "22:05:18",
+      "gregorian_utc": "2027-01-02T18:35:18+00:00",
       "media_type": "video",
-      "media_size_bytes": 4095215,
-      "media_size_human": "3.91 MB",
+      "media_size_bytes": 5372006,
+      "media_size_human": "5.12 MB",
       "media_downloaded": true,
-      "media_local_path": "media/IranintlTV_374297_video.mp4",
-      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374297_video.mp4",
+      "media_local_path": "media/IranintlTV_374299_video.mp4",
+      "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/IranintlTV_374299_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:30.795803+00:00"
+      "archived_at": "2027-01-02T19:50:37.692346+00:00"
     },
     {
       "channel_name": "Satellites Last News",
       "channel_username": "satlastnews",
-      "message_id": 77069,
-      "message_link": "https://t.me/satlastnews/77069",
-      "text": "فعالیت شدید پدافندای غرب تهران",
+      "message_id": 77072,
+      "message_link": "https://t.me/satlastnews/77072",
+      "text": "خبرگزاری مهر: سایت هسته‌ای فردو هدف حملات اسرائیل و آمریکا قرار گرفته\n\nصداوسیما: فعلاً نشونه‌ای از انتشار مواد رادیواکتیوی در آسمان محدوده‌ی تأسیسات فردو نداریم",
       "shamsi_date": "1405/10/12",
-      "tehran_time": "06:29:19",
-      "gregorian_utc": "2027-01-02T02:59:19+00:00",
+      "tehran_time": "06:44:51",
+      "gregorian_utc": "2027-01-02T03:14:51+00:00",
       "media_type": null,
       "media_size_bytes": 0,
       "media_size_human": null,
@@ -1081,7 +1081,7 @@
       "media_local_path": null,
       "media_link": null,
       "no_media_reason": "پیام فاقد محتوای رسانه‌ای است.",
-      "archived_at": "2027-01-02T19:40:31.131906+00:00"
+      "archived_at": "2027-01-02T19:50:38.042437+00:00"
     },
     {
       "channel_name": "ملی‌ گرایان مردم‌ گرا",
@@ -1099,7 +1099,7 @@
       "media_local_path": "media/Mellig_124844_video.mp4",
       "media_link": "https://raw.githubusercontent.com/pdheix/freenewsforiranaizbsjxnskxsnd/main/media/Mellig_124844_video.mp4",
       "no_media_reason": null,
-      "archived_at": "2027-01-02T19:40:31.464612+00:00"
+      "archived_at": "2027-01-02T19:50:38.440889+00:00"
     }
   ]
 }
